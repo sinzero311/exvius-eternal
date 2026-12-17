@@ -25,6 +25,7 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 
 1. [What it is and what's new](#1-what-it-is-and-whats-new)
 2. [See the new units in action](#2-see-the-new-units-in-action)
+   - [Summon Banners](#summon-banners)
 3. [What you need](#3-what-you-need)
 4. [Download the APK](#4-download-the-apk)
 5. [Allow installs from unknown sources](#5-allow-installs-from-unknown-sources)
@@ -116,6 +117,45 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 <img src="docs/images/25-steamboat-pete-boss-feet-on-ground.png" alt="The Steamboat Pete boss standing on the ground" width="600">
 
 <sub>Units now stand with their feet on the podium, and the Steamboat Pete boss stands on the ground.</sub>
+
+### Summon Banners
+
+The redesigned summon banners for the Vision units and the Steamboat Pete Raid coin summon. These banners are shown here with the owner's approval.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/banners/lion-o.png" alt="Lion-O summon banner" width="320"><br><b>Lion-O</b></td>
+    <td align="center"><img src="docs/banners/steamboat-mickey.png" alt="Steamboat Mickey summon banner" width="320"><br><b>Steamboat Mickey</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/popeye.png" alt="Popeye summon banner" width="320"><br><b>Popeye</b></td>
+    <td align="center"><img src="docs/banners/duke.png" alt="Duke summon banner" width="320"><br><b>Duke</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/snake-eyes.png" alt="Snake Eyes summon banner" width="320"><br><b>Snake Eyes</b></td>
+    <td align="center"><img src="docs/banners/voltron.png" alt="Voltron summon banner" width="320"><br><b>Voltron</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/scarlett.png" alt="Scarlett summon banner" width="320"><br><b>Scarlett</b></td>
+    <td align="center"><img src="docs/banners/sgt-slaughter.png" alt="Sgt. Slaughter summon banner" width="320"><br><b>Sgt. Slaughter</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/steamboat-pete-raid-coin-summon.png" alt="Steamboat Pete Raid Coin Summon banner" width="320"><br><b>Steamboat Pete Raid Coin Summon</b></td>
+    <td align="center"><img src="docs/banners/pinky-and-the-brain.png" alt="Pinky and the Brain summon banner" width="320"><br><b>Pinky and the Brain</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/he-man.png" alt="He-Man summon banner" width="320"><br><b>He-Man</b></td>
+    <td align="center"><img src="docs/banners/skeletor.png" alt="Skeletor summon banner" width="320"><br><b>Skeletor</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/she-ra.png" alt="She-Ra summon banner" width="320"><br><b>She-Ra</b></td>
+    <td align="center"><img src="docs/banners/cobra-commander.png" alt="Cobra Commander summon banner" width="320"><br><b>Cobra Commander</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/beavis.png" alt="Beavis summon banner" width="320"><br><b>Beavis</b></td>
+    <td align="center"><img src="docs/banners/butt-head.png" alt="Butt-Head summon banner" width="320"><br><b>Butt-Head</b></td>
+  </tr>
+</table>
 
 ### Brave Shift and Duo Visions
 
