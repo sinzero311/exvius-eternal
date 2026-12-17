@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/01-steamboat-pete-battle.gif" alt="Steamboat Mickey, Popeye and Pooh Bear taking turns against Steamboat Pete" width="560">
+  <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis and Butt-Head against Steamboat Pete, then Beavis Brave Shifts into the Great Cornholio" width="560">
 </p>
 
 ## A note from me
