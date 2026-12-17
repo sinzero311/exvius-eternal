@@ -72,6 +72,16 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 
 <sub>These animations are drawn from the Vision Pack's own battle sprite files on an FFBE battle background. They are not a phone screen recording.</sub>
 
+**New in the latest Vision Pack: new animations for Pooh Bear, Beavis and the Great Cornholio**
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/26-pooh-bear-new-magic-animation.gif" alt="Pooh Bear's new magic animation" width="260"><br><b>Pooh Bear</b><br>New magic animation</td>
+    <td align="center"><img src="docs/images/27-beavis-new-attack-animation.gif" alt="Beavis's new attack animation" width="260"><br><b>Beavis</b><br>New attack animation</td>
+    <td align="center"><img src="docs/images/28-great-cornholio-new-limit-burst.gif" alt="The Great Cornholio's new Limit Burst" width="260"><br><b>The Great Cornholio</b><br>New Limit Burst</td>
+  </tr>
+</table>
+
 **The new units' summon art**
 
 <img src="docs/images/05-new-units-summon-art.png" alt="Summon art for Steamboat Mickey, Pooh Bear and Popeye" width="720">
@@ -93,6 +103,20 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 
 <sub>The two animations are drawn from the Vision Pack's own battle sprite files on an FFBE battle background. They are not a phone screen recording. The pixel art is made for this project.</sub>
 
+**New in the latest Vision Pack: unit list icons on pedestals**
+
+<img src="docs/images/23-unit-list-icons-on-pedestals.png" alt="Unit list icons standing on pedestals" width="760">
+
+<sub>The new units' icons in the unit list, each standing on a pedestal.</sub>
+
+**New in the latest Vision Pack: units stand on their podium**
+
+<img src="docs/images/24-units-standing-on-their-podium.png" alt="Units standing with their feet on the podium" width="760">
+
+<img src="docs/images/25-steamboat-pete-boss-feet-on-ground.png" alt="The Steamboat Pete boss standing on the ground" width="600">
+
+<sub>Units now stand with their feet on the podium, and the Steamboat Pete boss stands on the ground.</sub>
+
 ### Brave Shift and Duo Visions
 
 - **Brave Shift (BS).** A Vision with a Brave Shift can change into a second form for a few turns in battle, then changes back. The shift unlocks once the unit is EX+1. **Beavis** is the Brave Shift Vision: in battle he can turn into **the Great Cornholio**, as shown above.
@@ -101,6 +125,10 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 **The Steamboat Pete events**
 
 <img src="docs/images/07-steamboat-pete-events.png" alt="Event tiles: Steamboat Pete Raid, Clash of Wills, Steamboat Showdown and Riverboat Rumble" width="720">
+
+**New in the latest Vision Pack: redesigned Steamboat Pete event tiles**
+
+<img src="docs/images/21-steamboat-pete-event-tiles-redesigned.png" alt="Redesigned event tiles: Steamboat Showdown, Riverboat Rumble, Clash of Wills: Steamboat Pete and Steamboat Pete Raid" width="480">
 
 The newest Vision Pack also adds more Visions and the Serpent & Skull Raid. You can see art for the rest of the Visions in the [Assets folder](https://github.com/sinzero311/exvius-eternal/tree/main/Assets).
 
