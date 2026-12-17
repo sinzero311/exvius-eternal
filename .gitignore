@@ -1,0 +1,12 @@
+keys-private/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore-password.txt
+.env
+work/
+releases/
+__pycache__/
+*.pyc

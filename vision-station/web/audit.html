@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="assets/ui/star.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Creation Station · Missing-asset check</title>
+<link rel="stylesheet" href="css/vf.css">
+<style>
+ body { background: #0b1430 url('assets/ui/bg.png') center top/cover fixed; margin: 0; }
+ #wrap { max-width: 640px; margin: 0 auto; padding: 8px 10px 40px; }
+ .sum { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; margin: 6px 0 4px; }
+ .sum div { background: rgba(10,25,70,.75); border: 1px solid #3c5fae; border-radius: 6px; padding: 6px 2px; }
+ .sum b { display: block; font-size: 22px; font-weight: normal; } .sum span { font-size: 12px; color: #9fb2d8; }
+ .row { display: grid; grid-template-columns: 22px 1fr; gap: 6px; padding: 5px 2px; border-bottom: 1px solid rgba(80,110,180,.35); font-size: 13px; }
+ .row img { width: 20px; height: 20px; margin-top: 2px; }
+ .f { color: #ffe9a8; word-break: break-all; } .w { color: #9fb2d8; font-size: 12px; word-break: break-all; }
+ .tags span { display: inline-block; font-size: 11px; padding: 1px 6px; margin: 2px 3px 0 0; border-radius: 8px; background: #1d3270; color: #cfe0ff; }
+ .tags span.no { background: #5a1d2b; color: #ffb3b3; }
+ .miss { background: rgba(110,20,35,.55); border: 1px solid #c4475c; border-radius: 6px; padding: 6px 8px; margin: 6px 0; font-size: 13px; }
+</style></head><body><div id="wrap"><div class="note">Loading…</div></div>
+<script type="module">
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const q = new URLSearchParams(location.search), name = q.get('pack') || '';
+const r = await (await fetch('/api/audit/' + encodeURIComponent(name))).json();
+const ok = r.missing === 0, UI = 'assets/ui/';
+const groups = {}; for (const x of r.rows || []) (groups[x.group] = groups[x.group] || []).push(x);
+document.getElementById('wrap').innerHTML = r.error ? '<div class="win"><h3 class="o">Missing-asset check</h3><p class="note">' + esc(r.error) + '</p></div>' :
+  '<div class="win" style="margin-top:6px"><h3 class="o">' + (ok ? 'Every Asset Found' : 'Missing Assets') + '</h3>' +
+  '<p class="note">Pack: ' + esc(r.pack) + '<br>Checked against the real game data (exvius-offline v0.2.11, data r54): every file the client looks up for the banner and units must be shipped or already in the game, and registered where the client finds it. Otherwise it tries to download and fails.</p>' +
+  '<div class="sum"><div><b>' + r.total + '</b><span>looked up</span></div><div><b>' + r.shipped + '</b><span>shipped</span></div><div><b>' + r.local + '</b><span>in the game</span></div><div><b>' + r.registered + '</b><span>registered</span></div><div><b class="' + (ok ? 'green' : 'red') + '">' + r.missing + '</b><span>missing</span></div></div>' +
+  (r.missing_items.length ? '<div class="sect o">What is missing</div>' + r.missing_items.map(m => '<div class="miss"><span class="f">' + esc(m.file) + '</span> · ' + esc(m.group) + '<br><span class="w">' + esc(m.used_by) + '</span><br>' + esc(m.note) + '</div>').join('') : '') +
+  Object.entries(groups).map(([g, rows]) => '<div class="sect o" id="g-' + g.replace(/\W/g, '') + '">' + esc(g) + ' · ' + rows.filter(x => x.ok).length + '/' + rows.length + ' ok</div>' +
+    rows.map(x => '<div class="row"><img src="' + UI + (x.ok ? 'check_on' : 'check_off') + '.png"><div><span class="f">' + esc(x.file) + '</span> <span class="w">· ' + esc(x.used_by) + '</span>' +
+      '<div class="w">' + esc(x.device_path) + '</div><div class="tags"><span class="' + (x.shipped ? '' : 'no') + '">shipped: ' + esc(x.shipped || 'no') + '</span><span class="' + (x.local ? '' : 'no') + '">local: ' + esc(x.local || 'no') + '</span>' +
+      '<span class="' + (x.registered ? '' : 'no') + '">registered: ' + esc(x.registered ? x.registered_where : 'no') + '</span></div></div></div>').join('')).join('') +
+  '<p class="note">tools/asset_audit.py · made by sinzero311 · personal use</p></div>';
+document.body.dataset.ready = '1';
+</script></body></html>

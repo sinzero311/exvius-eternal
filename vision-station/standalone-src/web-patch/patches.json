@@ -1,0 +1,92 @@
+[
+ [
+  "js/main.js",
+  "import * as AW from './awakened.js';",
+  "import * as AW from './awakened.js';\nimport * as APP from './app-shell.js';"
+ ],
+ [
+  "js/main.js",
+  "library: viewLibrary, backup: viewBackup, editor: viewEditor }[S.screen]",
+  "library: viewLibrary, backup: viewBackup, editor: viewEditor, mypack: APP.viewMyPack }[S.screen]"
+ ],
+ [
+  "js/main.js",
+  "frame({ title: 'Vision Creation Station', sub: 'The Vision maker · Exvius Ultimate · sinzero311', back: false, body:",
+  "frame({ title: 'Vision Maker', sub: 'Exvius Ultimate · sinzero311', back: false, body:"
+ ],
+ [
+  "js/main.js",
+  "'<button class=\"btn big f\" data-act=\"backup\">Back Up / Restore</button></div>' +",
+  "'<button class=\"btn big f\" data-act=\"backup\">Back Up / Restore</button></div>' + APP.homeHtml() +"
+ ],
+ [
+  "js/main.js",
+  "4. Press <b class=\"gold\">Send to Game</b> on the Finish tab.",
+  "4. Press <b class=\"gold\">Make Vision Pack</b> on the Finish tab.<br>5. Install \"Vision Pack.zip\" in the game (lightning button, then Install a pack)."
+ ],
+ [
+  "js/main.js",
+  "'<p class=\"note red\">The helper program is not running, so \"Send to Game\" is off. Everything else works.</p>'",
+  "'<p class=\"note red\">The game data could not be loaded, so \"Make Vision Pack\" is off. Close Vision Maker and open it again.</p>'"
+ ],
+ [
+  "js/main.js",
+  "'<button class=\"btn big f\" data-act=\"export\"' + (ready && S.server ? '' : ' disabled') + '>Send to Game</button>' +",
+  "'<button class=\"btn big f\" data-act=\"export\"' + (ready && S.server ? '' : ' disabled') + '>Make Vision Pack</button>' +"
+ ],
+ [
+  "js/main.js",
+  "'<button class=\"btn wide f\" data-act=\"dlpack\"' + (ready && S.server ? '' : ' disabled') + '>Download \"' + esc(packFileName(S.c.name)) + '\"</button>' +\n",
+  ""
+ ],
+ [
+  "js/main.js",
+  "'<p class=\"note\">\"Send to Game\" builds the files the game reads and checks them against the real game tables. Re:BORN\\'s loader adds them when the game starts. Your story progress is never touched.</p>' +",
+  "'<p class=\"note\">\"Make Vision Pack\" puts this unit and every unit in My Units into your Vision Pack, next to the units already in it, checks everything against the real game data and saves \"Vision Pack.zip\" in your Downloads folder. Your story progress is never touched.</p>' +"
+ ],
+ [
+  "js/main.js",
+  "(r.ok ? 'Every check against the real game tables passed. Re:BORN\\'s loader can add this unit.' : 'The files were saved but some checks failed, so the loader would refuse them.')",
+  "(r.ok ? 'Every check against the real game data passed. The game can add your units.' : 'Some checks did not pass, so nothing was saved.')"
+ ],
+ [
+  "js/main.js",
+  "'<p class=\"note\">Saved as: <span class=\"gold\">' + esc(res.readable || '') + '</span> (in your Vision Forge exports folder)</p>",
+  "APP.savedHtml(res) + '"
+ ],
+ [
+  "js/main.js",
+  "const acts = {\n",
+  "const acts = {\n  ...APP.acts,\n"
+ ],
+ [
+  "js/main.js",
+  "if (S.lib.some(x => x.no === c.no)) c.no = await store.nextNo();",
+  "if (S.lib.some(x => x.no === c.no) || (window.VM_BASE_NOS || []).includes(c.no)) c.no = await store.nextNo();"
+ ],
+ [
+  "js/main.js",
+  "  S.lib = await store.listAll();\n  initPad(",
+  "  S.lib = await store.listAll();\n  await APP.setup({ S, frame, esc, go, sound, toast, store, render, openOv, closeOv, api, openCreation, showReport, UI });\n  initPad("
+ ],
+ [
+  "js/store.js",
+  "export async function nextNo() { const all = await listAll(); return all.reduce((m, c) => Math.max(m, c.no), 0) + 1; }",
+  "export async function nextNo() { const all = await listAll(); return Math.max(all.reduce((m, c) => Math.max(m, c.no), 0), ...(window.VM_BASE_NOS || [])) + 1; }   // Vision Maker: never reuse a number already in the Vision Pack"
+ ],
+ [
+  "index.html",
+  "<title>Vision Creation Station</title>",
+  "<title>Vision Maker</title>"
+ ],
+ [
+  "js/main.js",
+  "function showReport(res) {\n  const r = res.report;",
+  "function showReport(res) {\n  const r = res.report; clearTimeout(toast.h); $('.toast').style.display = 'none';"
+ ],
+ [
+  "js/exporter.js",
+  "  // One summon banner per creation (its own id, name and pictures), so a pack can hold several creations: Lion-O 7770002, ...",
+  "  // One summon banner per creation (its own id, name and pictures), so a pack can hold several creations: Lion-O 7770002, ..."
+ ]
+]

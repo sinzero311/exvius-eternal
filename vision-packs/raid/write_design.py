@@ -1,0 +1,195 @@
+import json
+d = json.load(open('/workspace/vision-forge/raid/pete_raid.json'))
+L = []
+w = L.append
+def fmt(n): return f"{n:,}"
+def rname(r): return f"{r['name']} x{fmt(r['count'])}"
+
+w("# Steamboat Pete Raid: design")
+w("")
+w("Vision Forge, Dec 16, 2026 (ET). Design only: nothing here has been built into a pack, and nothing in /workspace/ffbe-fork was changed.")
+w("Machine-readable copy: raid/pete_raid.json. /workspace/ffbe-fork/docs/VISION-RAID-PACK-SPEC.md did not exist when this was written (the fork has no docs folder), so the JSON is a neutral design format to convert once Re:BORN's loader v15 spec lands.")
+w("")
+w("## Real raids this is modeled on")
+w("")
+w("| Real raid | Event id | What was taken from it |")
+w("|---|---|---|")
+w("| March on Ifrit | 722 | Difficulty names INT / ADV / PRO / ELT, recommended levels 5 / 28 / 50 / 85, base points 800 / 1,500 / 2,400 / 7,000, boss HP 55,000 / 250,000 / 1,500,000 / 4,000,000, 1 orb per fight |")
+w("| Destroy the Machine Lifeform (2022) | 9913 | The 59 milestone thresholds (500 to 3,750,000 points) and its 7 raid coin refunds; its box summon 9609913 (5 boxes, 400 coins per draw, 300 / 300 / 500 / 500 / 500 prizes) |")
+w("")
+w("Sources: the installed game's raid rules (raid_archive.json, 109 raids), the r54 summon rules (rules/summon/full, 65 box banners), the decoded base-game item tables, the Vision Pack (7ad56ace), and the offline raid code server/exvius_raid_progress.py. Copies of the rule files are in raid/src-copy/. Wiki notes in /workspace/research/banners-raids/ are used only where marked 'wiki'.")
+w("")
+w("Pete's existing bosses already use the March on Ifrit HP curve (parts 773501010 to 773501040: HP 55,000 / 250,000 / 1,500,000 / 4,000,000), and Steamboat Showdown (773601101 to 773601104) already uses the raid mission settings (recommended level 5 / 28 / 50 / 85, cost 1 orb). So the raid reuses those four boss parts unchanged.")
+w("")
+w("## Proposed ids")
+w("")
+w("| Thing | Id | Note |")
+w("|---|---|---|")
+w("| Event area | 773604000 | Event block 04, the next free block after 01, 02, 03 and 10 |")
+w("| Event dungeon | 773604100 | |")
+w("| Missions INT / ADV / PRO / ELT | 773604101 / 773604102 / 773604103 / 773604104 | |")
+w("| Pete Raid Coin | 776900001 | F_ITEM_MST; 7769xxxxx sits above the per-creation items 776 SSSS 0T |")
+w("| Coin summon banner | 7770011 (detail 77700111) | Next free after the unit banners 7770002 to 7770010 |")
+w("| Exchange shop | 773604500 | Proposed; the shop id format depends on the loader spec |")
+w("| Boss parts (reused) | 773501010, 773501020, 773501030, 773501040 | AI 773501000, art 773501400 |")
+w("")
+w("Every proposed id was checked against the installed game rules, the r54 rules and Vision Pack 7ad56ace: 0 hits for each.")
+w("")
+w("## 1. Difficulty levels")
+w("")
+w("| # | Level | Mission | Recommended level | Cost | Pete HP | Base points (full damage) | Base coins at raid level 1 |")
+w("|---|---|---|---|---|---|---|---|")
+for x in d['difficulties']:
+    w(f"| {x['n']} | {x['label']} | {x['mission_id']} | {x['recommended_level']} | 1 orb | {fmt(x['boss_hp'])} | {fmt(x['base_points_full_damage'])} | {x['base_coins_full_damage_level1']} |")
+w("")
+w("Cost: 1 orb, with the same mission cost fields as real raid missions (B6kyCQ9M = 1, CQN15Hgr = 1, gQR24kST = 2). The offline code maps cost account 1 to its own orb family, kept apart from stamina. The wiki says real raids gave 5 raid orbs, 1 per hour, with a full refill for 100 Lapis or on rank up; the offline orb caps are local settings, so this design does not claim a cap.")
+w("")
+w("Later option: later raids, such as Destroy the Machine Lifeform (2022), use three levels, BGN / ADV / LGD (recommended 10 / 50 / 100, base points 800 / 2,400 / 7,000, boss HP 4,000,000 / 20,000,000 / 100,000,000). That would need three new Pete parts; 773501050, 773501060 and 773501070 are free. The four-level set is the default because it reuses Pete's existing parts.")
+w("")
+w("## 2. Points and coins")
+w("")
+w("The offline raid code scores a fight like this:")
+w("")
+w("- Base points = the level's base points x damage dealt / Pete's HP. Damage past Pete's HP does not count, and a lost fight still earns points for the damage done.")
+w("- Level bonus = base points x (raid level - 1) x 8%. Points = base + level bonus.")
+w("- Pete Raid Coins = points / 10, rounded down.")
+w("- Raid level: in the offline game the shared damage is counted solo, and the level goes up every 40,000,000 shared damage. That number is marked as a local pacing choice in the code, not a historical value.")
+w("")
+w("| Level | Raid level 1 | Raid level 5 | Raid level 10 |")
+w("|---|---|---|---|")
+for x in d['difficulties']:
+    b = x['base_points_full_damage']
+    cells = []
+    for lv in (1, 5, 10):
+        p = b + b * (lv - 1) * 8 // 100
+        cells.append(f"{fmt(p)} pts / {fmt(p // 10)} coins")
+    w(f"| {x['label']} | " + " | ".join(cells) + " |")
+w("")
+w("Bonus units: real later raids gave bonus units. The wiki for Destroy the Machine Lifeform (2022) lists +60% for that series' NV units, +30% for its 5-star units, and +40% for other NV units; the bonuses add up across the party, and a friend companion counts. Proposal: Steamboat Mickey (777000317 / 777000327) gives +50% coins (a design choice). The offline raid code has no party bonus-unit logic today, so this needs loader support; until then the raid works without it.")
+w("")
+w("## 3. Pete Raid Coin")
+w("")
+c = d['coin']
+w(f"- Item id **{c['item_id']}**, name **{c['name']}**, F_ITEM_MST, stack limit {fmt(c['stack_limit'])} (same as the Ifrit and Engels raid coins).")
+w("- Row copied from Ifrit Raid Coin 106301000. Icon: reuse the Ifrit Raid Coin icon unless a coin icon is drawn.")
+w(f"- Short description: '{c['short_description']}'")
+w(f"- Long description: '{c['long_description']}'")
+w("- Spent in the Pete Raid Coin Summon and the Pete Raid Exchange.")
+w("")
+w("## 4. Milestone rewards")
+w("")
+m = d['milestones']
+w(f"{m['count']} steps. The thresholds are exactly those of Destroy the Machine Lifeform (2022), and the seven Pete Raid Coin refunds use its amounts. Rewards are mailed, titled 'Steamboat Pete Raid: <threshold> points', as the offline raid code does.")
+w("")
+w("| Points | Reward |")
+w("|---|---|")
+for s in m['steps']:
+    w(f"| {fmt(s['points'])} | {rname(s['reward'])} |")
+w("")
+tot_coin = sum(s['reward']['count'] for s in m['steps'] if s['reward']['id'] == c['item_id'])
+tot_mick = sum(s['reward']['count'] for s in m['steps'] if s['reward']['id'] == '776000304')
+w(f"Totals across all milestones: {fmt(tot_coin)} Pete Raid Coins refunded, {tot_mick} Mickey's Shards.")
+w("")
+w("The wiki says that after 3,750,000 points, that raid gave 5,000 raid coins for every 250,000 more points, up to 10,000,000. The installed milestone data stops at 3,750,000, so this repeat is listed as optional and depends on loader support.")
+w("")
+w("Pete himself has no shard: he is a boss only, and the pack has no Pete unit or Pete shard item. So no Pete shards are given. If a Pete Vision unit is made later, its shard can replace some filler prizes.")
+w("")
+cs = d['coin_summon']
+w("## 5. Pete Raid Coin Summon (raid boxes)")
+w("")
+w(f"Banner {cs['banner_id']}, {cs['cost_per_draw']['amount']} Pete Raid Coins per draw, 5 boxes. Real box summons: 65 in the r54 rules, 62 of them at 400 coins and 3 at 200; the most common layout is 5 boxes of 300 / 300 / 500 / 500 / 500 prizes.")
+w("")
+w("Rules (from the offline box code, server/gacha_box.py and raid_summon.py):")
+w("")
+for r in cs['rules']:
+    w(f"- {r}")
+w(f"- Batch draws: up to {cs['batch_limit_in_boxes']} per batch inside the boxes, up to {cs['standard_batch_limit']} in the standard pool.")
+w("")
+for b in cs['boxes']:
+    w(f"### Box {b['box']}: {b['prizes']} prizes, {fmt(b['cost_to_empty'])} coins to empty")
+    w("")
+    w("| Prize | Copies | Featured |")
+    w("|---|---|---|")
+    for e in b['contents']:
+        w(f"| {rname(e['reward'])} | {e['copies']} | {'yes' if e['featured'] else ''} |")
+    w("")
+tot_empty = sum(b['cost_to_empty'] for b in cs['boxes'])
+w(f"Emptying all five boxes costs {fmt(tot_empty)} Pete Raid Coins, the same as the real 2022 layout.")
+w("")
+mick_boxes = 0
+for b in cs['boxes']:
+    for e in b['contents']:
+        if e['reward']['id'] == '776000304':
+            mick_boxes += e['reward']['count'] * e['copies']
+w(f"Mickey's Shards in the five boxes: {fmt(mick_boxes)}. NV EX ranks cost 50 / 100 / 200 shards (350 total per unit), so the boxes plus milestones cover Mickey's EX ranks with room to spare.")
+w("")
+w("### Standard pool (after box 5, unlimited)")
+w("")
+w("Rates are a local even split across the entries, not a published rate (the real standard-pool rates in the data are also marked as local estimates).")
+w("")
+w("| Prize |")
+w("|---|")
+for e in cs['standard_pool']['entries']:
+    w(f"| {rname(e)} |")
+w("")
+sh = d['exchange_shop']
+w("## 6. Pete Raid Exchange (shop with buy limits)")
+w("")
+w(f"Shop id {sh['shop_id']} (proposed). {sh['note']}")
+w("")
+w("| # | Item | Price (Pete Raid Coins) | Buy limit |")
+w("|---|---|---|---|")
+for s in sh['items']:
+    w(f"| {s['slot']} | {rname(s['item'])} | {fmt(s['price_coins'])} | {s['buy_limit']} |")
+w("")
+w(f"Buy limits never reset (permanent event). Buying every slot out costs {fmt(sum(s['price_coins']*s['buy_limit'] for s in sh['items']))} coins.")
+w("")
+w("Shard items used: Mickey's Shard 776000304, Lion-O's Shard 776000204, Pooh's Shard 776000404, Popeye's Shard 776000504, Snake Eyes's Shard 776000704, Scarlett's Shard 776000904. Voltron and Duke use the real Imperial Shield Wilhelm Fragment 310001250, and Sgt. Slaughter uses the real Winged Officer Celeste Fragment 310001210, so those two fragments stand in for their shards.")
+w("")
+w("## 7. Raid banner art")
+w("")
+w("| File | Size | Use |")
+w("|---|---|---|")
+w("| raid/art/vision_event_773604000.png | 640x240 | Event tile, same style as the existing Pete event tiles (grayscale riverboat, Pete on the right, white title with black outline) |")
+w("| raid/art/vision_banner_7770011.png | 640x160 | Coin summon list banner, same style as the Vision summon banners |")
+w("| raid/art/vision_banner_7770011_1.png | 640x392 | Coin summon detail banner, same style, with story text |")
+w("")
+w("Pete is the 1928 Steamboat Willie design from pd-units/pete/src/pete_cutout.png: two legs and boots, no peg leg. The later peg-leg drawing pete_sprite_src_a.jpg was not used. On the right side of the art Pete is mirrored to face left into the picture, as the existing Pete tiles do. Made by raid/art/make_raid_art.py. Banner text is original.")
+w("")
+g = d['per_unit_generation']
+w("## 8. Making raids automatically for any created unit or enemy")
+w("")
+w("the owner wants 'Add a Raid' and 'Add a Clash of Wills' checkboxes in the maker later. This design is split into fields that change per subject and fields that stay fixed, so a generator can fill it in for any created unit or enemy.")
+w("")
+w("### Per-subject fields")
+w("")
+w("| Field | What the generator fills in | Pete value |")
+w("|---|---|---|")
+pv = {
+ 'subject.kind': 'enemy (boss)', 'subject.name': 'Steamboat Pete', 'subject.boss_parts': '773501010 to 773501040',
+ 'subject.boss_hp': '55,000 / 250,000 / 1,500,000 / 4,000,000', 'subject.art': 'pete_cutout.png, faces right, mirrored on the right side',
+ 'ids.event_no': '04 (773604xxx)', 'ids.coin_item': '776900001', 'ids.coin_banner': '7770011',
+ 'names.event': 'Steamboat Pete Raid', 'names.coin': 'Pete Raid Coin', 'names.shop': 'Pete Raid Exchange',
+ 'bonus_units': 'Steamboat Mickey 777000317 / 777000327, +50%', 'featured_shards': "Mickey's Shard 776000304 first; other Vision shards as filler",
+ 'featured_gear': 'Riverboat Rhythm 776000301, Riverboat Cutlass 776000302, Quickstep Heart 776000306', 'text.descriptions': 'coin and banner text above',
+ 'art.tile/art.banner': 'raid/art/*.png'}
+for k, v in g['per_subject'].items():
+    w(f"| {k} | {v} | {pv.get(k, '')} |")
+w("")
+w("### Fixed template fields")
+w("")
+for f in g['fixed_template']:
+    w(f"- {f}")
+w("")
+w("Id allocation for new subjects: take the next free event block 7736 EE (05 onward), the next free coin 776900002 onward, and the next free banner 7770012 onward, each checked against the game and the pack.")
+w("")
+w(f"Clash of Wills: {g['clash_of_wills']}")
+w("")
+w("## Open points")
+w("")
+w("- The loader v15 raid pack format is not published yet; the JSON will be converted to it when it is.")
+w("- Bonus units and the repeating coin reward after 3,750,000 points need loader support that does not exist today.")
+w("- The exchange shop is a design addition; no raid-coin shop exists in the real data, so loader support is unknown.")
+w("")
+open('/workspace/vision-forge/raid/Steamboat Pete Raid design.md', 'w').write("\n".join(L))
+print('written', len(L))

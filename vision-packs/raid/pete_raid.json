@@ -1,0 +1,5673 @@
+{
+ "schema": "vision-raid-design/1",
+ "status": "design only, not a pack. Follows /workspace/ffbe-fork/docs/VISION-RAID-PACK-SPEC.md (DRAFT, loader 16 / u21, appeared Dec 16 2026 7:05 PM ET): see pack_files.",
+ "made_by": "Vision Forge (sinzero311)",
+ "event": {
+  "event_no": 4,
+  "name": "Steamboat Pete Raid",
+  "tile_title": "STEAMBOAT PETE RAID",
+  "tile_sub": "Raid Boss: Steamboat Pete",
+  "area_id": "773604000",
+  "dungeon_id": "773604100",
+  "duration": "permanent (personal use; authored)",
+  "boss": {
+   "name": "Steamboat Pete",
+   "ai": "773501000",
+   "art": "773501400",
+   "skills": [
+    "773501101",
+    "773501102",
+    "773501103",
+    "773501104",
+    "773501105"
+   ],
+   "reused_from": "Clash of Wills: Steamboat Pete (event 773603000) and Steamboat Showdown (event 773601000)"
+  },
+  "tile_art": "raid/art/vision_event_773604000.png"
+ },
+ "modeled_on": [
+  {
+   "event_id": "722",
+   "name": "March on Ifrit",
+   "used_for": "difficulty names INT/ADV/PRO/ELT, recommended levels 5/28/50/85, base points 800/1500/2400/7000, boss HP 55,000/250,000/1,500,000/4,000,000, 1 orb per fight"
+  },
+  {
+   "event_id": "9913",
+   "name": "Destroy the Machine Lifeform (2022)",
+   "used_for": "milestone thresholds (59 steps, 500 to 3,750,000) and coin refunds; box summon 9609913: 5 boxes, 400 coins per draw, 300/300/500/500/500 prizes"
+  }
+ ],
+ "difficulties": [
+  {
+   "n": 1,
+   "label": "INT",
+   "mission_id": "773604101",
+   "mission_name": "Steamboat Pete Raid - INT",
+   "recommended_level": 5,
+   "cost": {
+    "amount": 1,
+    "account": "clsm (F_MISSION_MST CQN15Hgr=1, B6kyCQ9M=1, gQR24kST=2, same as real raid missions)"
+   },
+   "boss_part": "773501010",
+   "boss_name": "Steamboat Pete",
+   "boss_hp": 55000,
+   "battle_bg": "100021",
+   "base_points_full_damage": 800,
+   "base_coins_full_damage_level1": 80,
+   "template_mission": "7220101"
+  },
+  {
+   "n": 2,
+   "label": "ADV",
+   "mission_id": "773604102",
+   "mission_name": "Steamboat Pete Raid - ADV",
+   "recommended_level": 28,
+   "cost": {
+    "amount": 1,
+    "account": "clsm (F_MISSION_MST CQN15Hgr=1, B6kyCQ9M=1, gQR24kST=2, same as real raid missions)"
+   },
+   "boss_part": "773501020",
+   "boss_name": "Steamboat Pete",
+   "boss_hp": 250000,
+   "battle_bg": "100021",
+   "base_points_full_damage": 1500,
+   "base_coins_full_damage_level1": 150,
+   "template_mission": "7220102"
+  },
+  {
+   "n": 3,
+   "label": "PRO",
+   "mission_id": "773604103",
+   "mission_name": "Steamboat Pete Raid - PRO",
+   "recommended_level": 50,
+   "cost": {
+    "amount": 1,
+    "account": "clsm (F_MISSION_MST CQN15Hgr=1, B6kyCQ9M=1, gQR24kST=2, same as real raid missions)"
+   },
+   "boss_part": "773501030",
+   "boss_name": "Steamboat Pete",
+   "boss_hp": 1500000,
+   "battle_bg": "100021",
+   "base_points_full_damage": 2400,
+   "base_coins_full_damage_level1": 240,
+   "template_mission": "7220103"
+  },
+  {
+   "n": 4,
+   "label": "ELT",
+   "mission_id": "773604104",
+   "mission_name": "Steamboat Pete Raid - ELT",
+   "recommended_level": 85,
+   "cost": {
+    "amount": 1,
+    "account": "clsm (F_MISSION_MST CQN15Hgr=1, B6kyCQ9M=1, gQR24kST=2, same as real raid missions)"
+   },
+   "boss_part": "773501040",
+   "boss_name": "Steamboat Pete",
+   "boss_hp": 4000000,
+   "battle_bg": "100021",
+   "base_points_full_damage": 7000,
+   "base_coins_full_damage_level1": 700,
+   "template_mission": "7220104"
+  }
+ ],
+ "points": {
+  "formula": "base = mission base points x min(damage, boss HP) / boss HP; bonus = base x (level - 1) x 8 / 100; points = base + bonus; coins = points // 10",
+  "source": "server/exvius_raid_progress.py (offline raid logic) and raid_archive.json: points_per_coin 10, level_bonus_percent 8",
+  "loss_still_scores": true,
+  "overkill_capped_at_boss_hp": true,
+  "points_per_coin": 10,
+  "level_bonus_percent": 8,
+  "solo_level": {
+   "shared_hp_per_level": 40000000,
+   "authored": true,
+   "note": "offline solo pacing used by every installed raid; a local choice, not a historical value"
+  },
+  "bonus_units": {
+   "proposed": [
+    {
+     "unit_ids": [
+      "777000317",
+      "777000327"
+     ],
+     "name": "Steamboat Mickey",
+     "coin_bonus_percent": 50
+    }
+   ],
+   "real_reference": "Destroy the Machine Lifeform (2022) wiki: featured-series NV +60%, 5-star +30%; other NV +40%; bonus units multiply currency, cumulative, friend companion counts",
+   "loader_support": "none today: the offline raid scoring has no party bonus-unit logic, so this needs loader v15 support or stays inactive"
+  }
+ },
+ "coin": {
+  "item_id": "776900001",
+  "name": "Pete Raid Coin",
+  "table": "F_ITEM_MST",
+  "row_template": {
+   "copied_from": "106301000 (Ifrit Raid Coin)",
+   "note": "same item row shape; icon: reuse the Ifrit Raid Coin icon 106301000 unless a coin icon is drawn"
+  },
+  "short_description": "A brass coin stamped with a riverboat wheel.",
+  "long_description": "Earned by fighting Steamboat Pete in the Steamboat Pete Raid. Spend it in the Pete Raid Coin Summon or the Pete Raid Exchange.",
+  "stack_limit": 99999,
+  "id_note": "Raid coins sit in 7769xxxxx, above the per-creation items 776 SSSS 0T (creation 9999 ends at 776999909). Collision check: 0 hits in installed game rules, r54 rules and Vision Pack 7ad56ace."
+ },
+ "milestones": {
+  "count": 59,
+  "delivery": "mailbox, titled \"<event name>: <threshold> points\" (as the offline raid code does)",
+  "threshold_source": "Destroy the Machine Lifeform (2022) 9913 personal milestones",
+  "steps": [
+   {
+    "points": 500,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 3000
+    }
+   },
+   {
+    "points": 625,
+    "reward": {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 3
+    }
+   },
+   {
+    "points": 1250,
+    "reward": {
+     "kind": 20,
+     "id": "106200100",
+     "name": "Star Quartz",
+     "count": 3
+    }
+   },
+   {
+    "points": 1875,
+    "reward": {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 3
+    }
+   },
+   {
+    "points": 2500,
+    "reward": {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 5
+    }
+   },
+   {
+    "points": 3750,
+    "reward": {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 5000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 4500
+    }
+   },
+   {
+    "points": 7500,
+    "reward": {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 5
+    }
+   },
+   {
+    "points": 10000,
+    "reward": {
+     "kind": 20,
+     "id": "106200100",
+     "name": "Star Quartz",
+     "count": 5
+    }
+   },
+   {
+    "points": 15000,
+    "reward": {
+     "kind": 10,
+     "id": "900020401",
+     "name": "King Metal Minituar",
+     "count": 3
+    }
+   },
+   {
+    "points": 20000,
+    "reward": {
+     "kind": 20,
+     "id": "776000204",
+     "name": "Lion-O's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 27500,
+    "reward": {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 35000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 5000
+    }
+   },
+   {
+    "points": 45000,
+    "reward": {
+     "kind": 20,
+     "id": "776000404",
+     "name": "Pooh's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 55000,
+    "reward": {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 70000,
+    "reward": {
+     "kind": 20,
+     "id": "776000504",
+     "name": "Popeye's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 85000,
+    "reward": {
+     "kind": 20,
+     "id": "776000704",
+     "name": "Snake Eyes's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 100000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 5500
+    }
+   },
+   {
+    "points": 125000,
+    "reward": {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 150000,
+    "reward": {
+     "kind": 20,
+     "id": "776000904",
+     "name": "Scarlett's Shard",
+     "count": 5
+    }
+   },
+   {
+    "points": 175000,
+    "reward": {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 200000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 7000
+    }
+   },
+   {
+    "points": 225000,
+    "reward": {
+     "kind": 10,
+     "id": "900020401",
+     "name": "King Metal Minituar",
+     "count": 10
+    }
+   },
+   {
+    "points": 250000,
+    "reward": {
+     "kind": 20,
+     "id": "310001250",
+     "name": "Imperial Shield Wilhelm Fragment",
+     "count": 5
+    }
+   },
+   {
+    "points": 275000,
+    "reward": {
+     "kind": 20,
+     "id": "310001210",
+     "name": "Winged Officer Celeste Fragment",
+     "count": 5
+    }
+   },
+   {
+    "points": 300000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 8000
+    }
+   },
+   {
+    "points": 325000,
+    "reward": {
+     "kind": 10,
+     "id": "900020401",
+     "name": "King Metal Minituar",
+     "count": 5
+    }
+   },
+   {
+    "points": 355000,
+    "reward": {
+     "kind": 20,
+     "id": "776900001",
+     "name": "Pete Raid Coin",
+     "count": 12000
+    }
+   },
+   {
+    "points": 385000,
+    "reward": {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 10
+    }
+   },
+   {
+    "points": 420000,
+    "reward": {
+     "kind": 22,
+     "id": "776000306",
+     "name": "Quickstep Heart",
+     "count": 1
+    }
+   },
+   {
+    "points": 455000,
+    "reward": {
+     "kind": 20,
+     "id": "106200100",
+     "name": "Star Quartz",
+     "count": 10
+    }
+   },
+   {
+    "points": 500000,
+    "reward": {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 10
+    }
+   },
+   {
+    "points": 545000,
+    "reward": {
+     "kind": 10,
+     "id": "900000301",
+     "name": "King Tough Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 600000,
+    "reward": {
+     "kind": 10,
+     "id": "900001301",
+     "name": "King Magi Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 650000,
+    "reward": {
+     "kind": 10,
+     "id": "900002301",
+     "name": "King Power Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 700000,
+    "reward": {
+     "kind": 22,
+     "id": "776000301",
+     "name": "Riverboat Rhythm",
+     "count": 1
+    }
+   },
+   {
+    "points": 725000,
+    "reward": {
+     "kind": 10,
+     "id": "900003301",
+     "name": "King Shield Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 750000,
+    "reward": {
+     "kind": 10,
+     "id": "900004301",
+     "name": "King Smart Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 800000,
+    "reward": {
+     "kind": 10,
+     "id": "900005301",
+     "name": "King Soul Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 850000,
+    "reward": {
+     "kind": 10,
+     "id": "905000104",
+     "name": "King Burst Pot",
+     "count": 4
+    }
+   },
+   {
+    "points": 900000,
+    "reward": {
+     "kind": 10,
+     "id": "904000105",
+     "name": "Trust Moogle (10% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 950000,
+    "reward": {
+     "kind": 10,
+     "id": "900000301",
+     "name": "King Tough Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1000000,
+    "reward": {
+     "kind": 10,
+     "id": "900001301",
+     "name": "King Magi Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1050000,
+    "reward": {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 20
+    }
+   },
+   {
+    "points": 1100000,
+    "reward": {
+     "kind": 10,
+     "id": "900002301",
+     "name": "King Power Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1150000,
+    "reward": {
+     "kind": 10,
+     "id": "904000105",
+     "name": "Trust Moogle (10% All)",
+     "count": 1
+    }
+   },
+   {
+    "points": 1200000,
+    "reward": {
+     "kind": 10,
+     "id": "900003301",
+     "name": "King Shield Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1300000,
+    "reward": {
+     "kind": 10,
+     "id": "900004301",
+     "name": "King Smart Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1400000,
+    "reward": {
+     "kind": 21,
+     "id": "776000302",
+     "name": "Riverboat Cutlass",
+     "count": 1
+    }
+   },
+   {
+    "points": 1500000,
+    "reward": {
+     "kind": 20,
+     "id": "776000204",
+     "name": "Lion-O's Shard",
+     "count": 10
+    }
+   },
+   {
+    "points": 1600000,
+    "reward": {
+     "kind": 10,
+     "id": "900005301",
+     "name": "King Soul Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1750000,
+    "reward": {
+     "kind": 10,
+     "id": "905000104",
+     "name": "King Burst Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 1950000,
+    "reward": {
+     "kind": 10,
+     "id": "900000301",
+     "name": "King Tough Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 2250000,
+    "reward": {
+     "kind": 10,
+     "id": "900001301",
+     "name": "King Magi Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 2550000,
+    "reward": {
+     "kind": 10,
+     "id": "900002301",
+     "name": "King Power Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 2850000,
+    "reward": {
+     "kind": 10,
+     "id": "900003301",
+     "name": "King Shield Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 3150000,
+    "reward": {
+     "kind": 10,
+     "id": "900004301",
+     "name": "King Smart Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 3450000,
+    "reward": {
+     "kind": 10,
+     "id": "900005301",
+     "name": "King Soul Pot",
+     "count": 1
+    }
+   },
+   {
+    "points": 3750000,
+    "reward": {
+     "kind": 10,
+     "id": "905000104",
+     "name": "King Burst Pot",
+     "count": 1
+    }
+   }
+  ],
+  "repeat_after_last": {
+   "proposed": true,
+   "every_points": 250000,
+   "reward": {
+    "kind": 20,
+    "id": "776900001",
+    "name": "Pete Raid Coin",
+    "count": 5000
+   },
+   "until_points": 10000000,
+   "source": "wiki for 9913 only; not in the installed raid_rewards.json, so loader support is unknown"
+  }
+ },
+ "coin_summon": {
+  "banner_id": "7770011",
+  "detail_id": "77700111",
+  "name": "Steamboat Pete Raid Coin Summon",
+  "art": {
+   "banner": "raid/art/vision_banner_7770011.png",
+   "detail_banner": "raid/art/vision_banner_7770011_1.png"
+  },
+  "cost_per_draw": {
+   "item_id": "776900001",
+   "amount": 400
+  },
+  "draws": 1,
+  "batch_limit_in_boxes": 50,
+  "standard_batch_limit": 500,
+  "rules": [
+   "Prizes are drawn without replacement.",
+   "You may move to the next box once every featured prize of the current box has been drawn; moving on is optional.",
+   "No going back to an earlier box.",
+   "After the last box an unlimited standard pool opens (same price per draw).",
+   "Boxes do not reset; the standard pool never runs out."
+  ],
+  "rules_source": "server/gacha_box.py and raid_summon.py; box sizes and 400-coin price from the 65 real box banners in r54 rules/summon/full (62 cost 400, 3 cost 200)",
+  "boxes": [
+   {
+    "box": 1,
+    "prizes": 300,
+    "cost_to_empty": 120000,
+    "contents": [
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 10
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "906000103",
+       "name": "Super Trust Moogle",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000302",
+       "name": "Riverboat Cutlass",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000301",
+       "name": "Riverboat Rhythm",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "900000001",
+       "name": "Omniprism",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "293000100",
+       "name": "Transcension Pearl",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900000301",
+       "name": "King Tough Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900001301",
+       "name": "King Magi Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900002301",
+       "name": "King Power Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900003301",
+       "name": "King Shield Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900004301",
+       "name": "King Smart Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900005301",
+       "name": "King Soul Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "905000104",
+       "name": "King Burst Pot",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900020401",
+       "name": "King Metal Minituar",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "904000104",
+       "name": "Trust Moogle (5% All)",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "106200100",
+       "name": "Star Quartz",
+       "count": 5
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "101002100",
+       "name": "Elixir",
+       "count": 3
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000504",
+       "name": "Popeye's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000904",
+       "name": "Scarlett's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001250",
+       "name": "Imperial Shield Wilhelm Fragment",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001210",
+       "name": "Winged Officer Celeste Fragment",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 5
+      },
+      "copies": 98,
+      "featured": false
+     }
+    ]
+   },
+   {
+    "box": 2,
+    "prizes": 300,
+    "cost_to_empty": 120000,
+    "contents": [
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 20
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000306",
+       "name": "Quickstep Heart",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000201",
+       "name": "Lionmane Saber",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000202",
+       "name": "Pridebound Greatblade",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "293000100",
+       "name": "Transcension Pearl",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "904000105",
+       "name": "Trust Moogle (10% All)",
+       "count": 1
+      },
+      "copies": 3,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "905000104",
+       "name": "King Burst Pot",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900000301",
+       "name": "King Tough Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900001301",
+       "name": "King Magi Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900002301",
+       "name": "King Power Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900003301",
+       "name": "King Shield Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900004301",
+       "name": "King Smart Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900005301",
+       "name": "King Soul Pot",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900020401",
+       "name": "King Metal Minituar",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "106200100",
+       "name": "Star Quartz",
+       "count": 5
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000504",
+       "name": "Popeye's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000904",
+       "name": "Scarlett's Shard",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001250",
+       "name": "Imperial Shield Wilhelm Fragment",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001210",
+       "name": "Winged Officer Celeste Fragment",
+       "count": 5
+      },
+      "copies": 20,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 5
+      },
+      "copies": 92,
+      "featured": false
+     }
+    ]
+   },
+   {
+    "box": 3,
+    "prizes": 500,
+    "cost_to_empty": 200000,
+    "contents": [
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 20
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 30
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000401",
+       "name": "Little Hum of Hope",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000402",
+       "name": "Honeycomb Bonnet",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000501",
+       "name": "Whiffle Hen Feather",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000502",
+       "name": "Old Salt's Brawn",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000601",
+       "name": "Commander's Field Ring",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000602",
+       "name": "Veteran's Combat Drills",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000701",
+       "name": "Shadow Katana",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000702",
+       "name": "Night Ops Armor",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000801",
+       "name": "Lionguard Plating",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000802",
+       "name": "Blazing Sword",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000901",
+       "name": "Scarlett's Crossbow",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000902",
+       "name": "Scarlet Field Coat",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776001001",
+       "name": "Swagger Stick Blade",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776001002",
+       "name": "Drill Instructor's Wings",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "293000100",
+       "name": "Transcension Pearl",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "906000103",
+       "name": "Super Trust Moogle",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "905000104",
+       "name": "King Burst Pot",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900000301",
+       "name": "King Tough Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900001301",
+       "name": "King Magi Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900002301",
+       "name": "King Power Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900003301",
+       "name": "King Shield Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900004301",
+       "name": "King Smart Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900005301",
+       "name": "King Soul Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "904000105",
+       "name": "Trust Moogle (10% All)",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900020401",
+       "name": "King Metal Minituar",
+       "count": 1
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "106200100",
+       "name": "Star Quartz",
+       "count": 5
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "101002100",
+       "name": "Elixir",
+       "count": 3
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000504",
+       "name": "Popeye's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000904",
+       "name": "Scarlett's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001250",
+       "name": "Imperial Shield Wilhelm Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001210",
+       "name": "Winged Officer Celeste Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 5
+      },
+      "copies": 164,
+      "featured": false
+     }
+    ]
+   },
+   {
+    "box": 4,
+    "prizes": 500,
+    "cost_to_empty": 200000,
+    "contents": [
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 20
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 30
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000401",
+       "name": "Little Hum of Hope",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000402",
+       "name": "Honeycomb Bonnet",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000501",
+       "name": "Whiffle Hen Feather",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000502",
+       "name": "Old Salt's Brawn",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000601",
+       "name": "Commander's Field Ring",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000602",
+       "name": "Veteran's Combat Drills",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000701",
+       "name": "Shadow Katana",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000702",
+       "name": "Night Ops Armor",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000801",
+       "name": "Lionguard Plating",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000802",
+       "name": "Blazing Sword",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000901",
+       "name": "Scarlett's Crossbow",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000902",
+       "name": "Scarlet Field Coat",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776001001",
+       "name": "Swagger Stick Blade",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776001002",
+       "name": "Drill Instructor's Wings",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "293000100",
+       "name": "Transcension Pearl",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "906000103",
+       "name": "Super Trust Moogle",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "905000104",
+       "name": "King Burst Pot",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900000301",
+       "name": "King Tough Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900001301",
+       "name": "King Magi Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900002301",
+       "name": "King Power Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900003301",
+       "name": "King Shield Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900004301",
+       "name": "King Smart Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900005301",
+       "name": "King Soul Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "904000105",
+       "name": "Trust Moogle (10% All)",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900020401",
+       "name": "King Metal Minituar",
+       "count": 1
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "106200100",
+       "name": "Star Quartz",
+       "count": 5
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "101002100",
+       "name": "Elixir",
+       "count": 3
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000504",
+       "name": "Popeye's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000904",
+       "name": "Scarlett's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001250",
+       "name": "Imperial Shield Wilhelm Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001210",
+       "name": "Winged Officer Celeste Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 5
+      },
+      "copies": 164,
+      "featured": false
+     }
+    ]
+   },
+   {
+    "box": 5,
+    "prizes": 500,
+    "cost_to_empty": 200000,
+    "contents": [
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 20
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 30
+      },
+      "copies": 1,
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000401",
+       "name": "Little Hum of Hope",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000402",
+       "name": "Honeycomb Bonnet",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000501",
+       "name": "Whiffle Hen Feather",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000502",
+       "name": "Old Salt's Brawn",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000601",
+       "name": "Commander's Field Ring",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776000602",
+       "name": "Veteran's Combat Drills",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000701",
+       "name": "Shadow Katana",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000702",
+       "name": "Night Ops Armor",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000801",
+       "name": "Lionguard Plating",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000802",
+       "name": "Blazing Sword",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000901",
+       "name": "Scarlett's Crossbow",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776000902",
+       "name": "Scarlet Field Coat",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": "776001001",
+       "name": "Swagger Stick Blade",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": "776001002",
+       "name": "Drill Instructor's Wings",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "293000100",
+       "name": "Transcension Pearl",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "906000103",
+       "name": "Super Trust Moogle",
+       "count": 1
+      },
+      "copies": 1,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "905000104",
+       "name": "King Burst Pot",
+       "count": 1
+      },
+      "copies": 10,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900000301",
+       "name": "King Tough Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900001301",
+       "name": "King Magi Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900002301",
+       "name": "King Power Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900003301",
+       "name": "King Shield Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900004301",
+       "name": "King Smart Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900005301",
+       "name": "King Soul Pot",
+       "count": 1
+      },
+      "copies": 8,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "904000105",
+       "name": "Trust Moogle (10% All)",
+       "count": 1
+      },
+      "copies": 5,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": "900020401",
+       "name": "King Metal Minituar",
+       "count": 1
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "106200100",
+       "name": "Star Quartz",
+       "count": 5
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "101002100",
+       "name": "Elixir",
+       "count": 3
+      },
+      "copies": 15,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000204",
+       "name": "Lion-O's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000404",
+       "name": "Pooh's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000504",
+       "name": "Popeye's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000704",
+       "name": "Snake Eyes's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000904",
+       "name": "Scarlett's Shard",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001250",
+       "name": "Imperial Shield Wilhelm Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "310001210",
+       "name": "Winged Officer Celeste Fragment",
+       "count": 5
+      },
+      "copies": 30,
+      "featured": false
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": "776000304",
+       "name": "Mickey's Shard",
+       "count": 5
+      },
+      "copies": 164,
+      "featured": false
+     }
+    ]
+   }
+  ],
+  "standard_pool": {
+   "note": "rates are a local even split, not a published rate",
+   "entries": [
+    {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "776000204",
+     "name": "Lion-O's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "776000404",
+     "name": "Pooh's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "776000504",
+     "name": "Popeye's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "776000704",
+     "name": "Snake Eyes's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "776000904",
+     "name": "Scarlett's Shard",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "310001250",
+     "name": "Imperial Shield Wilhelm Fragment",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "310001210",
+     "name": "Winged Officer Celeste Fragment",
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900020401",
+     "name": "King Metal Minituar",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "904000101",
+     "name": "Trust Moogle",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "106200100",
+     "name": "Star Quartz",
+     "count": 3,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900000301",
+     "name": "King Tough Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900001301",
+     "name": "King Magi Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900002301",
+     "name": "King Power Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900003301",
+     "name": "King Shield Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900004301",
+     "name": "King Smart Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "900005301",
+     "name": "King Soul Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": "905000104",
+     "name": "King Burst Pot",
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": "293000100",
+     "name": "Transcension Pearl",
+     "count": 1,
+     "rate": 0.047619
+    }
+   ]
+  }
+ },
+ "exchange_shop": {
+  "name": "Pete Raid Exchange",
+  "currency_item_id": "776900001",
+  "note": "No raid-coin exchange shop was found in the game data (real raids spent coins in raid summons). Prices and limits are design choices; the price + buy limit shape follows the permanent exchange shops (EX Coin Shop, Special Exchange). The loader 16 spec supports pack shops paid with a pack coin (rules/vision_shops.json).",
+  "limit_reset": "never (permanent event)",
+  "items": [
+   {
+    "slot": 1,
+    "item": {
+     "kind": 20,
+     "id": "776000304",
+     "name": "Mickey's Shard",
+     "count": 10
+    },
+    "price_coins": 1500,
+    "buy_limit": 35
+   },
+   {
+    "slot": 2,
+    "item": {
+     "kind": 20,
+     "id": "776000204",
+     "name": "Lion-O's Shard",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 3,
+    "item": {
+     "kind": 20,
+     "id": "776000404",
+     "name": "Pooh's Shard",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 4,
+    "item": {
+     "kind": 20,
+     "id": "776000504",
+     "name": "Popeye's Shard",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 5,
+    "item": {
+     "kind": 20,
+     "id": "776000704",
+     "name": "Snake Eyes's Shard",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 6,
+    "item": {
+     "kind": 20,
+     "id": "776000904",
+     "name": "Scarlett's Shard",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 7,
+    "item": {
+     "kind": 20,
+     "id": "310001250",
+     "name": "Imperial Shield Wilhelm Fragment",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 8,
+    "item": {
+     "kind": 20,
+     "id": "310001210",
+     "name": "Winged Officer Celeste Fragment",
+     "count": 10
+    },
+    "price_coins": 2000,
+    "buy_limit": 25
+   },
+   {
+    "slot": 9,
+    "item": {
+     "kind": 20,
+     "id": "293000100",
+     "name": "Transcension Pearl",
+     "count": 1
+    },
+    "price_coins": 20000,
+    "buy_limit": 3
+   },
+   {
+    "slot": 10,
+    "item": {
+     "kind": 10,
+     "id": "906000103",
+     "name": "Super Trust Moogle",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 2
+   },
+   {
+    "slot": 11,
+    "item": {
+     "kind": 10,
+     "id": "904000105",
+     "name": "Trust Moogle (10% All)",
+     "count": 1
+    },
+    "price_coins": 3000,
+    "buy_limit": 10
+   },
+   {
+    "slot": 12,
+    "item": {
+     "kind": 10,
+     "id": "904000104",
+     "name": "Trust Moogle (5% All)",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 13,
+    "item": {
+     "kind": 10,
+     "id": "900000301",
+     "name": "King Tough Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 14,
+    "item": {
+     "kind": 10,
+     "id": "900001301",
+     "name": "King Magi Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 15,
+    "item": {
+     "kind": 10,
+     "id": "900002301",
+     "name": "King Power Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 16,
+    "item": {
+     "kind": 10,
+     "id": "900003301",
+     "name": "King Shield Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 17,
+    "item": {
+     "kind": 10,
+     "id": "900004301",
+     "name": "King Smart Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 18,
+    "item": {
+     "kind": 10,
+     "id": "900005301",
+     "name": "King Soul Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 19,
+    "item": {
+     "kind": 10,
+     "id": "905000104",
+     "name": "King Burst Pot",
+     "count": 1
+    },
+    "price_coins": 1500,
+    "buy_limit": 10
+   },
+   {
+    "slot": 20,
+    "item": {
+     "kind": 10,
+     "id": "900020401",
+     "name": "King Metal Minituar",
+     "count": 5
+    },
+    "price_coins": 2000,
+    "buy_limit": 10
+   },
+   {
+    "slot": 21,
+    "item": {
+     "kind": 20,
+     "id": "106200100",
+     "name": "Star Quartz",
+     "count": 10
+    },
+    "price_coins": 1000,
+    "buy_limit": 20
+   },
+   {
+    "slot": 22,
+    "item": {
+     "kind": 20,
+     "id": "101002100",
+     "name": "Elixir",
+     "count": 5
+    },
+    "price_coins": 300,
+    "buy_limit": 30
+   },
+   {
+    "slot": 23,
+    "item": {
+     "kind": 22,
+     "id": "776000301",
+     "name": "Riverboat Rhythm",
+     "count": 1
+    },
+    "price_coins": 10000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 24,
+    "item": {
+     "kind": 21,
+     "id": "776000302",
+     "name": "Riverboat Cutlass",
+     "count": 1
+    },
+    "price_coins": 20000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 25,
+    "item": {
+     "kind": 22,
+     "id": "776000306",
+     "name": "Quickstep Heart",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 26,
+    "item": {
+     "kind": 21,
+     "id": "776000201",
+     "name": "Lionmane Saber",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 27,
+    "item": {
+     "kind": 21,
+     "id": "776000202",
+     "name": "Pridebound Greatblade",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 28,
+    "item": {
+     "kind": 22,
+     "id": "776000401",
+     "name": "Little Hum of Hope",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 29,
+    "item": {
+     "kind": 21,
+     "id": "776000402",
+     "name": "Honeycomb Bonnet",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 30,
+    "item": {
+     "kind": 21,
+     "id": "776000501",
+     "name": "Whiffle Hen Feather",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 31,
+    "item": {
+     "kind": 22,
+     "id": "776000502",
+     "name": "Old Salt's Brawn",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 32,
+    "item": {
+     "kind": 21,
+     "id": "776000601",
+     "name": "Commander's Field Ring",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 33,
+    "item": {
+     "kind": 22,
+     "id": "776000602",
+     "name": "Veteran's Combat Drills",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 34,
+    "item": {
+     "kind": 21,
+     "id": "776000701",
+     "name": "Shadow Katana",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 35,
+    "item": {
+     "kind": 21,
+     "id": "776000702",
+     "name": "Night Ops Armor",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 36,
+    "item": {
+     "kind": 21,
+     "id": "776000801",
+     "name": "Lionguard Plating",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 37,
+    "item": {
+     "kind": 21,
+     "id": "776000802",
+     "name": "Blazing Sword",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 38,
+    "item": {
+     "kind": 21,
+     "id": "776000901",
+     "name": "Scarlett's Crossbow",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 39,
+    "item": {
+     "kind": 21,
+     "id": "776000902",
+     "name": "Scarlet Field Coat",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 40,
+    "item": {
+     "kind": 21,
+     "id": "776001001",
+     "name": "Swagger Stick Blade",
+     "count": 1
+    },
+    "price_coins": 15000,
+    "buy_limit": 1
+   },
+   {
+    "slot": 41,
+    "item": {
+     "kind": 22,
+     "id": "776001002",
+     "name": "Drill Instructor's Wings",
+     "count": 1
+    },
+    "price_coins": 25000,
+    "buy_limit": 1
+   }
+  ]
+ },
+ "per_unit_generation": {
+  "purpose": "Fields a future maker fills when \"Add a Raid\" is ticked for any created unit or enemy. Everything not listed is fixed template data.",
+  "per_subject": {
+   "subject.kind": "unit or enemy",
+   "subject.name": "display name",
+   "subject.boss_parts": "existing boss tier parts, or a boss built from the unit",
+   "subject.boss_hp": "per difficulty (reuse tier HP when it matches a real curve)",
+   "subject.art": "figure/cutout for banner and tile, facing",
+   "ids.event_no": "next free 7736 EE block",
+   "ids.coin_item": "next free 776 9xxxxN",
+   "ids.coin_banner": "next free 777xxxx",
+   "names.event": "\"<Name> Raid\"",
+   "names.coin": "\"<Name> Raid Coin\"",
+   "names.shop": "\"<Name> Raid Exchange\"",
+   "bonus_units": "linked created unit(s) and bonus %",
+   "featured_shards": "shard item ids of linked units (own 776 SSSS 04 or the real fragment the unit uses)",
+   "featured_gear": "TMR/STMR item ids of linked units",
+   "text.descriptions": "coin and banner text",
+   "art.tile/art.banner": "generated from subject art"
+  },
+  "fixed_template": [
+   "difficulty labels, recommended levels, orb cost",
+   "base points per difficulty",
+   "points_per_coin 10, level bonus 8%",
+   "milestone thresholds",
+   "box count, box sizes, 400 coins per draw, advance rules",
+   "shop slot layout, prices and buy limits"
+  ],
+  "clash_of_wills": "Separate checkbox. Existing model: Clash of Wills: Steamboat Pete, event 773603000, 5 tiers, cost kind 50, recommended levels 100/125/150/175/200. Not part of this raid design."
+ },
+ "pack_files": {
+  "spec": "/workspace/ffbe-fork/docs/VISION-RAID-PACK-SPEC.md",
+  "manifest": {
+   "min_loader": 16,
+   "banners_add": [
+    "7770011"
+   ],
+   "banner_art_index_add": [
+    "vision_banner_7770011.png",
+    "vision_banner_7770011_1.png"
+   ]
+  },
+  "rules/vision_raid_archive.json": {
+   "events": [
+    {
+     "event_id": "773604000",
+     "dungeon_id": "773604100",
+     "dungeon_ids": [
+      "773604100"
+     ],
+     "name": "Steamboat Pete Raid",
+     "menu_background": "vision_event_773604000.png",
+     "reward_banner_id": "977360400",
+     "mission_points": {
+      "773604101": 800,
+      "773604102": 1500,
+      "773604103": 2400,
+      "773604104": 7000
+     },
+     "raid_coin": {
+      "kind": 20,
+      "id": 776900001
+     },
+     "points_per_coin": 10,
+     "level_bonus_percent": 8,
+     "solo_pacing": {
+      "shared_hp_per_level": 40000000,
+      "authored": true
+     },
+     "personal_milestones": [
+      {
+       "points": 500,
+       "label": "Pete Raid Coin x3000",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "points": 625,
+       "label": "Elixir x3",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 101002100,
+         "count": 3
+        }
+       ]
+      },
+      {
+       "points": 1250,
+       "label": "Star Quartz x3",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 106200100,
+         "count": 3
+        }
+       ]
+      },
+      {
+       "points": 1875,
+       "label": "Elixir x3",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 101002100,
+         "count": 3
+        }
+       ]
+      },
+      {
+       "points": 2500,
+       "label": "Elixir x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 101002100,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 3750,
+       "label": "Mickey's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000304,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 5000,
+       "label": "Pete Raid Coin x4500",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "points": 7500,
+       "label": "Elixir x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 101002100,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 10000,
+       "label": "Star Quartz x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 106200100,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 15000,
+       "label": "King Metal Minituar x3",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900020401,
+         "count": 3
+        }
+       ]
+      },
+      {
+       "points": 20000,
+       "label": "Lion-O's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000204,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 27500,
+       "label": "Trust Moogle (5% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000104,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 35000,
+       "label": "Pete Raid Coin x5000",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 5000
+        }
+       ]
+      },
+      {
+       "points": 45000,
+       "label": "Pooh's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000404,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 55000,
+       "label": "Trust Moogle (5% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000104,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 70000,
+       "label": "Popeye's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000504,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 85000,
+       "label": "Snake Eyes's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000704,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 100000,
+       "label": "Pete Raid Coin x5500",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 5500
+        }
+       ]
+      },
+      {
+       "points": 125000,
+       "label": "Trust Moogle (5% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000104,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 150000,
+       "label": "Scarlett's Shard x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000904,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 175000,
+       "label": "Trust Moogle (5% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000104,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 200000,
+       "label": "Pete Raid Coin x7000",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 7000
+        }
+       ]
+      },
+      {
+       "points": 225000,
+       "label": "King Metal Minituar x10",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900020401,
+         "count": 10
+        }
+       ]
+      },
+      {
+       "points": 250000,
+       "label": "Imperial Shield Wilhelm Fragment x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 310001250,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 275000,
+       "label": "Winged Officer Celeste Fragment x5",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 310001210,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 300000,
+       "label": "Pete Raid Coin x8000",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 8000
+        }
+       ]
+      },
+      {
+       "points": 325000,
+       "label": "King Metal Minituar x5",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900020401,
+         "count": 5
+        }
+       ]
+      },
+      {
+       "points": 355000,
+       "label": "Pete Raid Coin x12000",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776900001,
+         "count": 12000
+        }
+       ]
+      },
+      {
+       "points": 385000,
+       "label": "Mickey's Shard x10",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000304,
+         "count": 10
+        }
+       ]
+      },
+      {
+       "points": 420000,
+       "label": "Quickstep Heart x1",
+       "rewards": [
+        {
+         "kind": 22,
+         "id": 776000306,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 455000,
+       "label": "Star Quartz x10",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 106200100,
+         "count": 10
+        }
+       ]
+      },
+      {
+       "points": 500000,
+       "label": "Mickey's Shard x10",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000304,
+         "count": 10
+        }
+       ]
+      },
+      {
+       "points": 545000,
+       "label": "King Tough Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900000301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 600000,
+       "label": "King Magi Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900001301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 650000,
+       "label": "King Power Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900002301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 700000,
+       "label": "Riverboat Rhythm x1",
+       "rewards": [
+        {
+         "kind": 22,
+         "id": 776000301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 725000,
+       "label": "King Shield Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900003301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 750000,
+       "label": "King Smart Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900004301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 800000,
+       "label": "King Soul Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900005301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 850000,
+       "label": "King Burst Pot x4",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 905000104,
+         "count": 4
+        }
+       ]
+      },
+      {
+       "points": 900000,
+       "label": "Trust Moogle (10% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000105,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 950000,
+       "label": "King Tough Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900000301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1000000,
+       "label": "King Magi Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900001301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1050000,
+       "label": "Mickey's Shard x20",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000304,
+         "count": 20
+        }
+       ]
+      },
+      {
+       "points": 1100000,
+       "label": "King Power Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900002301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1150000,
+       "label": "Trust Moogle (10% All) x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 904000105,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1200000,
+       "label": "King Shield Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900003301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1300000,
+       "label": "King Smart Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900004301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1400000,
+       "label": "Riverboat Cutlass x1",
+       "rewards": [
+        {
+         "kind": 21,
+         "id": 776000302,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1500000,
+       "label": "Lion-O's Shard x10",
+       "rewards": [
+        {
+         "kind": 20,
+         "id": 776000204,
+         "count": 10
+        }
+       ]
+      },
+      {
+       "points": 1600000,
+       "label": "King Soul Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900005301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1750000,
+       "label": "King Burst Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 905000104,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 1950000,
+       "label": "King Tough Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900000301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 2250000,
+       "label": "King Magi Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900001301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 2550000,
+       "label": "King Power Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900002301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 2850000,
+       "label": "King Shield Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900003301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 3150000,
+       "label": "King Smart Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900004301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 3450000,
+       "label": "King Soul Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 900005301,
+         "count": 1
+        }
+       ]
+      },
+      {
+       "points": 3750000,
+       "label": "King Burst Pot x1",
+       "rewards": [
+        {
+         "kind": 10,
+         "id": 905000104,
+         "count": 1
+        }
+       ]
+      }
+     ],
+     "status": "Vision Forge design: Steamboat Pete Raid (personal use)"
+    }
+   ]
+  },
+  "rules/vision_event_archive.json (entry to add)": {
+   "area": "773604000",
+   "name": "Steamboat Pete Raid",
+   "group": "permanent",
+   "release": "2026-12-16",
+   "kind": "vision boss",
+   "collaboration": null,
+   "dungeons": [
+    "773604100"
+   ],
+   "missions": [
+    "773604101",
+    "773604102",
+    "773604103",
+    "773604104"
+   ],
+   "first_dungeon": "773604100",
+   "first_mission": "773604101",
+   "banner_title": "Steamboat Pete Raid",
+   "filename": "vision_event_773604000.png",
+   "source_page": null,
+   "date_source": null,
+   "vortex_tab": 0,
+   "vortex_category": "event"
+  },
+  "rules/vision_raid_summon_links.json": {
+   "links": [
+    {
+     "event_id": "773604000",
+     "dungeon_id": "773604100",
+     "gacha_id": "7770011",
+     "banner_id": "7770011",
+     "name": "Steamboat Pete Raid Coin Summon"
+    }
+   ]
+  },
+  "rules/vision_raid_summon_offers.json": {
+   "currencies": {
+    "776900001": {
+     "box": {
+      "single_cost": 400,
+      "batch_limit": 50,
+      "standard_cost": 400,
+      "standard_batch_limit": 500
+     }
+    }
+   }
+  },
+  "rules/summon/full/7770011.json": {
+   "id": "7770011",
+   "detail_id": "77700111",
+   "type": "box",
+   "name": "Steamboat Pete Raid Coin Summon",
+   "name_override": true,
+   "exe_type": "primary",
+   "draws": 1,
+   "tab": "limited",
+   "season": "vision",
+   "schedule": {
+    "disp_order": 7770011,
+    "banner_type": 0,
+    "window": {
+     "from": "2026-01-01 00:00:00",
+     "to": "2099-12-31 23:59:59"
+    }
+   },
+   "art": {
+    "banner": "vision_banner_7770011.png",
+    "detail_banner": "vision_banner_7770011_1.png",
+    "anime_file": "gacha_animation",
+    "anime_name": "gacha_moogle_normal/anime"
+   },
+   "cost": {
+    "kind": "item",
+    "item_id": 776900001,
+    "amount": 400,
+    "is_coin": true
+   },
+   "reward_pool": [
+    {
+     "kind": 20,
+     "id": 776000304,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 776000204,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 776000404,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 776000504,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 776000704,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 776000904,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 310001250,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 310001210,
+     "count": 2,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900020401,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 904000101,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 904000104,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 106200100,
+     "count": 3,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 101002100,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900000301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900001301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900002301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900003301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900004301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 900005301,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 10,
+     "id": 905000104,
+     "count": 1,
+     "rate": 0.047619
+    },
+    {
+     "kind": 20,
+     "id": 293000100,
+     "count": 1,
+     "rate": 0.047619
+    }
+   ],
+   "rate_notice": "LOCAL EVEN SPLIT for the standard pool; finite box slots use the designed quantities.",
+   "box_base_id": 77700110,
+   "boxes": [
+    [
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 10
+      },
+      "copies": 1,
+      "label": "Mickey's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 906000103,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Super Trust Moogle",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000302,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Riverboat Cutlass"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000301,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Riverboat Rhythm"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 900000001,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Omniprism"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 293000100,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Transcension Pearl"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900000301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Tough Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900001301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Magi Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900002301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Power Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900003301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Shield Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900004301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Smart Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900005301,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Soul Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 905000104,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "King Burst Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900020401,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Metal Minituar"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 904000104,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "Trust Moogle (5% All)"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 106200100,
+       "count": 5
+      },
+      "copies": 10,
+      "label": "Star Quartz"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 101002100,
+       "count": 3
+      },
+      "copies": 10,
+      "label": "Elixir"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Lion-O's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Pooh's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000504,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Popeye's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Snake Eyes's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000904,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Scarlett's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001250,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Imperial Shield Wilhelm Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001210,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Winged Officer Celeste Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 5
+      },
+      "copies": 98,
+      "label": "Mickey's Shard"
+     }
+    ],
+    [
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 20
+      },
+      "copies": 1,
+      "label": "Mickey's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000306,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Quickstep Heart",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000201,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Lionmane Saber"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000202,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Pridebound Greatblade"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 293000100,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Transcension Pearl"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 904000105,
+       "count": 1
+      },
+      "copies": 3,
+      "label": "Trust Moogle (10% All)"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 905000104,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Burst Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900000301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Tough Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900001301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Magi Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900002301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Power Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900003301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Shield Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900004301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Smart Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900005301,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "King Soul Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900020401,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Metal Minituar"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 106200100,
+       "count": 5
+      },
+      "copies": 10,
+      "label": "Star Quartz"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Lion-O's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Pooh's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000504,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Popeye's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Snake Eyes's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000904,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Scarlett's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001250,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Imperial Shield Wilhelm Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001210,
+       "count": 5
+      },
+      "copies": 20,
+      "label": "Winged Officer Celeste Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 5
+      },
+      "copies": 92,
+      "label": "Mickey's Shard"
+     }
+    ],
+    [
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 20
+      },
+      "copies": 1,
+      "label": "Lion-O's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 30
+      },
+      "copies": 1,
+      "label": "Mickey's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000401,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Little Hum of Hope"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000402,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Honeycomb Bonnet"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000501,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Whiffle Hen Feather"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000502,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Old Salt's Brawn"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000601,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Commander's Field Ring"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000602,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Veteran's Combat Drills"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000701,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Shadow Katana"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000702,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Night Ops Armor"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000801,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Lionguard Plating"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000802,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Blazing Sword"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000901,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlett's Crossbow"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000902,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlet Field Coat"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776001001,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Swagger Stick Blade"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776001002,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Drill Instructor's Wings"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 293000100,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Transcension Pearl"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 906000103,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Super Trust Moogle"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 905000104,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Burst Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900000301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Tough Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900001301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Magi Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900002301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Power Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900003301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Shield Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900004301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Smart Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900005301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Soul Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 904000105,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "Trust Moogle (10% All)"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900020401,
+       "count": 1
+      },
+      "copies": 15,
+      "label": "King Metal Minituar"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 106200100,
+       "count": 5
+      },
+      "copies": 15,
+      "label": "Star Quartz"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 101002100,
+       "count": 3
+      },
+      "copies": 15,
+      "label": "Elixir"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Lion-O's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Pooh's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000504,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Popeye's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Snake Eyes's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000904,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Scarlett's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001250,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Imperial Shield Wilhelm Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001210,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Winged Officer Celeste Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 5
+      },
+      "copies": 164,
+      "label": "Mickey's Shard"
+     }
+    ],
+    [
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 20
+      },
+      "copies": 1,
+      "label": "Pooh's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 30
+      },
+      "copies": 1,
+      "label": "Mickey's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000401,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Little Hum of Hope"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000402,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Honeycomb Bonnet"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000501,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Whiffle Hen Feather"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000502,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Old Salt's Brawn"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000601,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Commander's Field Ring"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000602,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Veteran's Combat Drills"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000701,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Shadow Katana"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000702,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Night Ops Armor"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000801,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Lionguard Plating"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000802,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Blazing Sword"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000901,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlett's Crossbow"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000902,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlet Field Coat"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776001001,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Swagger Stick Blade"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776001002,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Drill Instructor's Wings"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 293000100,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Transcension Pearl"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 906000103,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Super Trust Moogle"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 905000104,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Burst Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900000301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Tough Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900001301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Magi Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900002301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Power Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900003301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Shield Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900004301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Smart Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900005301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Soul Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 904000105,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "Trust Moogle (10% All)"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900020401,
+       "count": 1
+      },
+      "copies": 15,
+      "label": "King Metal Minituar"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 106200100,
+       "count": 5
+      },
+      "copies": 15,
+      "label": "Star Quartz"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 101002100,
+       "count": 3
+      },
+      "copies": 15,
+      "label": "Elixir"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Lion-O's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Pooh's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000504,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Popeye's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Snake Eyes's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000904,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Scarlett's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001250,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Imperial Shield Wilhelm Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001210,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Winged Officer Celeste Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 5
+      },
+      "copies": 164,
+      "label": "Mickey's Shard"
+     }
+    ],
+    [
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 20
+      },
+      "copies": 1,
+      "label": "Snake Eyes's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 30
+      },
+      "copies": 1,
+      "label": "Mickey's Shard",
+      "featured": true
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000401,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Little Hum of Hope"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000402,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Honeycomb Bonnet"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000501,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Whiffle Hen Feather"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000502,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Old Salt's Brawn"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000601,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Commander's Field Ring"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776000602,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Veteran's Combat Drills"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000701,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Shadow Katana"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000702,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Night Ops Armor"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000801,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Lionguard Plating"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000802,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Blazing Sword"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000901,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlett's Crossbow"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776000902,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Scarlet Field Coat"
+     },
+     {
+      "reward": {
+       "kind": 21,
+       "id": 776001001,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Swagger Stick Blade"
+     },
+     {
+      "reward": {
+       "kind": 22,
+       "id": 776001002,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Drill Instructor's Wings"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 293000100,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Transcension Pearl"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 906000103,
+       "count": 1
+      },
+      "copies": 1,
+      "label": "Super Trust Moogle"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 905000104,
+       "count": 1
+      },
+      "copies": 10,
+      "label": "King Burst Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900000301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Tough Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900001301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Magi Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900002301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Power Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900003301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Shield Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900004301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Smart Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900005301,
+       "count": 1
+      },
+      "copies": 8,
+      "label": "King Soul Pot"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 904000105,
+       "count": 1
+      },
+      "copies": 5,
+      "label": "Trust Moogle (10% All)"
+     },
+     {
+      "reward": {
+       "kind": 10,
+       "id": 900020401,
+       "count": 1
+      },
+      "copies": 15,
+      "label": "King Metal Minituar"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 106200100,
+       "count": 5
+      },
+      "copies": 15,
+      "label": "Star Quartz"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 101002100,
+       "count": 3
+      },
+      "copies": 15,
+      "label": "Elixir"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000204,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Lion-O's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000404,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Pooh's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000504,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Popeye's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000704,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Snake Eyes's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000904,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Scarlett's Shard"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001250,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Imperial Shield Wilhelm Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 310001210,
+       "count": 5
+      },
+      "copies": 30,
+      "label": "Winged Officer Celeste Fragment"
+     },
+     {
+      "reward": {
+       "kind": 20,
+       "id": 776000304,
+       "count": 5
+      },
+      "copies": 164,
+      "label": "Mickey's Shard"
+     }
+    ]
+   ],
+   "raid_event_id": "773604000",
+   "raid_currency_id": 776900001,
+   "source": "vision-creation-station",
+   "provenance": "Vision Forge raid design (personal use, sinzero311)"
+  },
+  "rules/vision_shops.json": {
+   "shops": [
+    {
+     "name": "Pete Raid Exchange",
+     "category": 5,
+     "currency": [
+      20,
+      "776900001"
+     ],
+     "reset_months": 0,
+     "products": [
+      {
+       "price": 1500,
+       "limit": 35,
+       "reward": "20:776000304:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:776000204:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:776000404:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:776000504:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:776000704:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:776000904:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:310001250:10"
+      },
+      {
+       "price": 2000,
+       "limit": 25,
+       "reward": "20:310001210:10"
+      },
+      {
+       "price": 20000,
+       "limit": 3,
+       "reward": "20:293000100:1"
+      },
+      {
+       "price": 15000,
+       "limit": 2,
+       "reward": "10:906000103:1"
+      },
+      {
+       "price": 3000,
+       "limit": 10,
+       "reward": "10:904000105:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:904000104:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900000301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900001301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900002301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900003301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900004301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:900005301:1"
+      },
+      {
+       "price": 1500,
+       "limit": 10,
+       "reward": "10:905000104:1"
+      },
+      {
+       "price": 2000,
+       "limit": 10,
+       "reward": "10:900020401:5"
+      },
+      {
+       "price": 1000,
+       "limit": 20,
+       "reward": "20:106200100:10"
+      },
+      {
+       "price": 300,
+       "limit": 30,
+       "reward": "20:101002100:5"
+      },
+      {
+       "price": 10000,
+       "limit": 1,
+       "reward": "22:776000301:1"
+      },
+      {
+       "price": 20000,
+       "limit": 1,
+       "reward": "21:776000302:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "22:776000306:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000201:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "21:776000202:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "22:776000401:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "21:776000402:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000501:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "22:776000502:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000601:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "22:776000602:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000701:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "21:776000702:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000801:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "21:776000802:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776000901:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "21:776000902:1"
+      },
+      {
+       "price": 15000,
+       "limit": 1,
+       "reward": "21:776001001:1"
+      },
+      {
+       "price": 25000,
+       "limit": 1,
+       "reward": "22:776001002:1"
+      }
+     ]
+    }
+   ]
+  },
+  "coin_item_rows": {
+   "tables/engine/F_ITEM_MST.ndjson": {
+    "tL6G9egd": "776900001",
+    "G4L0YIB2": "Pete Raid Coin",
+    "52KBR9qV": "8",
+    "Z0EN6jSh": "35900",
+    "H27Vr9UD": "3",
+    "2odVXyT8": "0",
+    "pv9q8khF": "0,0,0,0,0,0",
+    "a4hXTIm0": "0",
+    "oPD4yL58": "0",
+    "u2I6pR9T": "",
+    "2kq0BpnD": "",
+    "PI18xnkD": "",
+    "Ha9G5sCS": "",
+    "s98Ku6GP": "",
+    "T9HbA3g6": "",
+    "9J6uRe8f": "99999",
+    "DnCP52Jk": "0",
+    "m23vY65S": "0",
+    "AegvG91P": "0,0",
+    "E61qF5Lp": "0",
+    "bz6RS3pI": "0",
+    "0HUPxDf1": "250033800",
+    "A86KwrGh": "1",
+    "QLfe23bu": "35900",
+    "6ZEyK95f": ""
+   },
+   "tables/client/F_ITEM_MST.rows.json": {
+    "tL6G9egd": "776900001",
+    "G4L0YIB2": "Pete Raid Coin",
+    "52KBR9qV": "8",
+    "Z0EN6jSh": "35900",
+    "H27Vr9UD": "3",
+    "2odVXyT8": "0",
+    "pv9q8khF": "0,0,0,0,0,0",
+    "a4hXTIm0": "0",
+    "oPD4yL58": "0",
+    "u2I6pR9T": "",
+    "2kq0BpnD": "",
+    "PI18xnkD": "",
+    "Ha9G5sCS": "",
+    "s98Ku6GP": "",
+    "T9HbA3g6": "",
+    "9J6uRe8f": "99999",
+    "DnCP52Jk": "0",
+    "m23vY65S": "0",
+    "AegvG91P": "0,0",
+    "E61qF5Lp": "0",
+    "bz6RS3pI": "0",
+    "0HUPxDf1": "250033800",
+    "A86KwrGh": "1",
+    "QLfe23bu": "35900",
+    "6ZEyK95f": ""
+   },
+   "tables/engine/F_ITEM_EXPLAIN_MST.ndjson": {
+    "tL6G9egd": "776900001",
+    "T7aEx3Mj": "Earned by fighting Steamboat Pete in the Steamboat Pete Raid. Spend it in the Pete Raid Coin Summon or the Pete Raid Exchange.",
+    "VC9F3eJn": "Earned by fighting Steamboat Pete in the Steamboat Pete Raid. Spend it in the Pete Raid Coin Summon or the Pete Raid Exchange."
+   },
+   "text/F_TEXT_ITEM_NAME.ndjson": {
+    "key": "MST_ITEM_NAME_776900001",
+    "v": [
+     "Pete Raid Coin",
+     "Pete Raid Coin"
+    ]
+   },
+   "text/F_TEXT_ITEM_EXPLAIN_SHORT.ndjson": {
+    "key": "MST_ITEM_SHORTDESCRIPTION_776900001",
+    "v": [
+     "A brass coin stamped with a riverboat wheel.",
+     "A brass coin stamped with a riverboat wheel."
+    ]
+   },
+   "text/F_TEXT_ITEM_EXPLAIN_LONG.ndjson": {
+    "key": "MST_ITEM_LONGDESCRIPTION_776900001",
+    "v": [
+     "Earned by fighting Steamboat Pete in the Steamboat Pete Raid. Spend it in the Pete Raid Coin Summon or the Pete Raid Exchange.",
+     "Earned by fighting Steamboat Pete in the Steamboat Pete Raid. Spend it in the Pete Raid Coin Summon or the Pete Raid Exchange."
+    ]
+   },
+   "note": "Row copied from Mickey Shard 776000304 (a pack F_ITEM_MST row). Icon 0HUPxDf1 is the shard icon for now; swap in a coin icon if one is drawn. Sort/index 35900 is a design choice. Client text files (text/client/F_TEXT_ITEM_*__*.txt) get the same lines with ^ separators."
+  },
+  "art": {
+   "native/en/sd/area/vision_event_773604000.png": "raid/art/vision_event_773604000.png",
+   "rules/assets/banner_art/vision_banner_7770011.png": "raid/art/vision_banner_7770011.png",
+   "rules/assets/banner_art/vision_banner_7770011_1.png": "raid/art/vision_banner_7770011_1.png"
+  },
+  "event_rows_needed": "The raid needs its own Vision boss event 773604000/773604100 with missions 773604101-104 (tables, vision_encounters, vision_event_art), built like Steamboat Showdown 773601xxx but pointing at the same Pete parts 773501010-040. Not generated here (design only).",
+  "spec_gaps": [
+   "The spec text shows offers as {\"normal\": {...}}; the u21 fixture coin summon is a normal banner. Real box summons use a \"box\" offer (single_cost, batch_limit, standard_cost, standard_batch_limit) and banner type \"box\" with boxes + box_base_id (server/gacha_box.py, raid_summon.py). Box support for pack banners is not confirmed by the spec.",
+   "Fallback if box banners are not supported for packs: a normal coin summon on 7770011 with the standard pool as its pool, offers {\"normal\": {\"single_cost\": 400, \"batch_limit\": 50}}.",
+   "reward_banner_id 977360400 follows the u21 fixture pattern (9 + event id without its last digit: 977360300 for 773603000); free in game, r54, pack and fixture.",
+   "Shop: category 5 and reset_months 0 (0 = no reset, used by 84 of 86 permanent shops). Spec: category must be 4 or 5; shops are appended.",
+   "The u21 test fixture uses coin 776999001 \"Pete Raid Coin\" and banner 7770099 on event 773603000. The fixture is a test only; if it were ever installed next to this raid, the two coins would share a name."
+  ]
+ }
+}
