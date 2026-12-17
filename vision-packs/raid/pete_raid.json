@@ -277,8 +277,8 @@
     "points": 45000,
     "reward": {
      "kind": 20,
-     "id": "776000404",
-     "name": "Pooh's Shard",
+     "id": "776000504",
+     "name": "Popeye's Shard",
      "count": 5
     }
    },
@@ -913,16 +913,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
-       "count": 5
-      },
-      "copies": 20,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": "776000504",
        "name": "Popeye's Shard",
        "count": 5
@@ -977,7 +967,7 @@
        "name": "Mickey's Shard",
        "count": 5
       },
-      "copies": 98,
+      "copies": 118,
       "featured": false
      }
     ]
@@ -1150,16 +1140,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
-       "count": 5
-      },
-      "copies": 20,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": "776000504",
        "name": "Popeye's Shard",
        "count": 5
@@ -1214,7 +1194,7 @@
        "name": "Mickey's Shard",
        "count": 5
       },
-      "copies": 92,
+      "copies": 112,
       "featured": false
      }
     ]
@@ -1246,26 +1226,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": "776000401",
-       "name": "Little Hum of Hope",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": "776000402",
-       "name": "Honeycomb Bonnet",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": "776000501",
        "name": "Whiffle Hen Feather",
@@ -1527,16 +1487,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
-       "count": 5
-      },
-      "copies": 30,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": "776000504",
        "name": "Popeye's Shard",
        "count": 5
@@ -1591,7 +1541,7 @@
        "name": "Mickey's Shard",
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "featured": false
      }
     ]
@@ -1604,8 +1554,8 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
+       "id": "776000504",
+       "name": "Popeye's Shard",
        "count": 20
       },
       "copies": 1,
@@ -1623,26 +1573,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": "776000401",
-       "name": "Little Hum of Hope",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": "776000402",
-       "name": "Honeycomb Bonnet",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": "776000501",
        "name": "Whiffle Hen Feather",
@@ -1904,16 +1834,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
-       "count": 5
-      },
-      "copies": 30,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": "776000504",
        "name": "Popeye's Shard",
        "count": 5
@@ -1968,7 +1888,7 @@
        "name": "Mickey's Shard",
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "featured": false
      }
     ]
@@ -2000,26 +1920,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": "776000401",
-       "name": "Little Hum of Hope",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": "776000402",
-       "name": "Honeycomb Bonnet",
-       "count": 1
-      },
-      "copies": 1,
-      "featured": false
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": "776000501",
        "name": "Whiffle Hen Feather",
@@ -2281,16 +2181,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": "776000404",
-       "name": "Pooh's Shard",
-       "count": 5
-      },
-      "copies": 30,
-      "featured": false
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": "776000504",
        "name": "Popeye's Shard",
        "count": 5
@@ -2345,7 +2235,7 @@
        "name": "Mickey's Shard",
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "featured": false
      }
     ]
@@ -2359,147 +2249,140 @@
      "id": "776000304",
      "name": "Mickey's Shard",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "776000204",
      "name": "Lion-O's Shard",
      "count": 2,
-     "rate": 0.047619
-    },
-    {
-     "kind": 20,
-     "id": "776000404",
-     "name": "Pooh's Shard",
-     "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "776000504",
      "name": "Popeye's Shard",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "776000704",
      "name": "Snake Eyes's Shard",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "776000904",
      "name": "Scarlett's Shard",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "310001250",
      "name": "Imperial Shield Wilhelm Fragment",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "310001210",
      "name": "Winged Officer Celeste Fragment",
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900020401",
      "name": "King Metal Minituar",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "904000101",
      "name": "Trust Moogle",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "904000104",
      "name": "Trust Moogle (5% All)",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "106200100",
      "name": "Star Quartz",
      "count": 3,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "101002100",
      "name": "Elixir",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900000301",
      "name": "King Tough Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900001301",
      "name": "King Magi Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900002301",
      "name": "King Power Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900003301",
      "name": "King Shield Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900004301",
      "name": "King Smart Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "900005301",
      "name": "King Soul Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": "905000104",
      "name": "King Burst Pot",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": "293000100",
      "name": "Transcension Pearl",
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     }
    ]
   }
@@ -2536,17 +2419,6 @@
     "slot": 3,
     "item": {
      "kind": 20,
-     "id": "776000404",
-     "name": "Pooh's Shard",
-     "count": 10
-    },
-    "price_coins": 2000,
-    "buy_limit": 25
-   },
-   {
-    "slot": 4,
-    "item": {
-     "kind": 20,
      "id": "776000504",
      "name": "Popeye's Shard",
      "count": 10
@@ -2555,7 +2427,7 @@
     "buy_limit": 25
    },
    {
-    "slot": 5,
+    "slot": 4,
     "item": {
      "kind": 20,
      "id": "776000704",
@@ -2566,7 +2438,7 @@
     "buy_limit": 25
    },
    {
-    "slot": 6,
+    "slot": 5,
     "item": {
      "kind": 20,
      "id": "776000904",
@@ -2577,7 +2449,7 @@
     "buy_limit": 25
    },
    {
-    "slot": 7,
+    "slot": 6,
     "item": {
      "kind": 20,
      "id": "310001250",
@@ -2588,7 +2460,7 @@
     "buy_limit": 25
    },
    {
-    "slot": 8,
+    "slot": 7,
     "item": {
      "kind": 20,
      "id": "310001210",
@@ -2599,7 +2471,7 @@
     "buy_limit": 25
    },
    {
-    "slot": 9,
+    "slot": 8,
     "item": {
      "kind": 20,
      "id": "293000100",
@@ -2610,7 +2482,7 @@
     "buy_limit": 3
    },
    {
-    "slot": 10,
+    "slot": 9,
     "item": {
      "kind": 10,
      "id": "906000103",
@@ -2621,7 +2493,7 @@
     "buy_limit": 2
    },
    {
-    "slot": 11,
+    "slot": 10,
     "item": {
      "kind": 10,
      "id": "904000105",
@@ -2632,7 +2504,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 12,
+    "slot": 11,
     "item": {
      "kind": 10,
      "id": "904000104",
@@ -2643,7 +2515,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 13,
+    "slot": 12,
     "item": {
      "kind": 10,
      "id": "900000301",
@@ -2654,7 +2526,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 14,
+    "slot": 13,
     "item": {
      "kind": 10,
      "id": "900001301",
@@ -2665,7 +2537,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 15,
+    "slot": 14,
     "item": {
      "kind": 10,
      "id": "900002301",
@@ -2676,7 +2548,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 16,
+    "slot": 15,
     "item": {
      "kind": 10,
      "id": "900003301",
@@ -2687,7 +2559,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 17,
+    "slot": 16,
     "item": {
      "kind": 10,
      "id": "900004301",
@@ -2698,7 +2570,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 18,
+    "slot": 17,
     "item": {
      "kind": 10,
      "id": "900005301",
@@ -2709,7 +2581,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 19,
+    "slot": 18,
     "item": {
      "kind": 10,
      "id": "905000104",
@@ -2720,7 +2592,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 20,
+    "slot": 19,
     "item": {
      "kind": 10,
      "id": "900020401",
@@ -2731,7 +2603,7 @@
     "buy_limit": 10
    },
    {
-    "slot": 21,
+    "slot": 20,
     "item": {
      "kind": 20,
      "id": "106200100",
@@ -2742,7 +2614,7 @@
     "buy_limit": 20
    },
    {
-    "slot": 22,
+    "slot": 21,
     "item": {
      "kind": 20,
      "id": "101002100",
@@ -2753,7 +2625,7 @@
     "buy_limit": 30
    },
    {
-    "slot": 23,
+    "slot": 22,
     "item": {
      "kind": 22,
      "id": "776000301",
@@ -2764,7 +2636,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 24,
+    "slot": 23,
     "item": {
      "kind": 21,
      "id": "776000302",
@@ -2775,7 +2647,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 25,
+    "slot": 24,
     "item": {
      "kind": 22,
      "id": "776000306",
@@ -2786,7 +2658,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 26,
+    "slot": 25,
     "item": {
      "kind": 21,
      "id": "776000201",
@@ -2797,7 +2669,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 27,
+    "slot": 26,
     "item": {
      "kind": 21,
      "id": "776000202",
@@ -2808,29 +2680,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 28,
-    "item": {
-     "kind": 22,
-     "id": "776000401",
-     "name": "Little Hum of Hope",
-     "count": 1
-    },
-    "price_coins": 15000,
-    "buy_limit": 1
-   },
-   {
-    "slot": 29,
-    "item": {
-     "kind": 21,
-     "id": "776000402",
-     "name": "Honeycomb Bonnet",
-     "count": 1
-    },
-    "price_coins": 25000,
-    "buy_limit": 1
-   },
-   {
-    "slot": 30,
+    "slot": 27,
     "item": {
      "kind": 21,
      "id": "776000501",
@@ -2841,7 +2691,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 31,
+    "slot": 28,
     "item": {
      "kind": 22,
      "id": "776000502",
@@ -2852,7 +2702,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 32,
+    "slot": 29,
     "item": {
      "kind": 21,
      "id": "776000601",
@@ -2863,7 +2713,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 33,
+    "slot": 30,
     "item": {
      "kind": 22,
      "id": "776000602",
@@ -2874,7 +2724,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 34,
+    "slot": 31,
     "item": {
      "kind": 21,
      "id": "776000701",
@@ -2885,7 +2735,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 35,
+    "slot": 32,
     "item": {
      "kind": 21,
      "id": "776000702",
@@ -2896,7 +2746,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 36,
+    "slot": 33,
     "item": {
      "kind": 21,
      "id": "776000801",
@@ -2907,7 +2757,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 37,
+    "slot": 34,
     "item": {
      "kind": 21,
      "id": "776000802",
@@ -2918,7 +2768,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 38,
+    "slot": 35,
     "item": {
      "kind": 21,
      "id": "776000901",
@@ -2929,7 +2779,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 39,
+    "slot": 36,
     "item": {
      "kind": 21,
      "id": "776000902",
@@ -2940,7 +2790,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 40,
+    "slot": 37,
     "item": {
      "kind": 21,
      "id": "776001001",
@@ -2951,7 +2801,7 @@
     "buy_limit": 1
    },
    {
-    "slot": 41,
+    "slot": 38,
     "item": {
      "kind": 22,
      "id": "776001002",
@@ -3178,11 +3028,11 @@
       },
       {
        "points": 45000,
-       "label": "Pooh's Shard x5",
+       "label": "Popeye's Shard x5",
        "rewards": [
         {
          "kind": 20,
-         "id": 776000404,
+         "id": 776000504,
          "count": 5
         }
        ]
@@ -3770,127 +3620,121 @@
      "kind": 20,
      "id": 776000304,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 776000204,
      "count": 2,
-     "rate": 0.047619
-    },
-    {
-     "kind": 20,
-     "id": 776000404,
-     "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 776000504,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 776000704,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 776000904,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 310001250,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 310001210,
      "count": 2,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900020401,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 904000101,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 904000104,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 106200100,
      "count": 3,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 101002100,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900000301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900001301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900002301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900003301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900004301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 900005301,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 10,
      "id": 905000104,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     },
     {
      "kind": 20,
      "id": 293000100,
      "count": 1,
-     "rate": 0.047619
+     "rate": 0.05
     }
    ],
    "rate_notice": "LOCAL EVEN SPLIT for the standard pool; finite box slots use the designed quantities.",
@@ -4064,15 +3908,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
-       "count": 5
-      },
-      "copies": 20,
-      "label": "Pooh's Shard"
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": 776000504,
        "count": 5
       },
@@ -4121,7 +3956,7 @@
        "id": 776000304,
        "count": 5
       },
-      "copies": 98,
+      "copies": 118,
       "label": "Mickey's Shard"
      }
     ],
@@ -4275,15 +4110,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
-       "count": 5
-      },
-      "copies": 20,
-      "label": "Pooh's Shard"
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": 776000504,
        "count": 5
       },
@@ -4332,7 +4158,7 @@
        "id": 776000304,
        "count": 5
       },
-      "copies": 92,
+      "copies": 112,
       "label": "Mickey's Shard"
      }
     ],
@@ -4359,24 +4185,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": 776000401,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Little Hum of Hope"
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": 776000402,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Honeycomb Bonnet"
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": 776000501,
        "count": 1
@@ -4612,15 +4420,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
-       "count": 5
-      },
-      "copies": 30,
-      "label": "Pooh's Shard"
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": 776000504,
        "count": 5
       },
@@ -4669,7 +4468,7 @@
        "id": 776000304,
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "label": "Mickey's Shard"
      }
     ],
@@ -4677,11 +4476,11 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
+       "id": 776000504,
        "count": 20
       },
       "copies": 1,
-      "label": "Pooh's Shard",
+      "label": "Popeye's Shard x20",
       "featured": true
      },
      {
@@ -4696,24 +4495,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": 776000401,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Little Hum of Hope"
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": 776000402,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Honeycomb Bonnet"
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": 776000501,
        "count": 1
@@ -4949,15 +4730,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
-       "count": 5
-      },
-      "copies": 30,
-      "label": "Pooh's Shard"
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": 776000504,
        "count": 5
       },
@@ -5006,7 +4778,7 @@
        "id": 776000304,
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "label": "Mickey's Shard"
      }
     ],
@@ -5033,24 +4805,6 @@
      },
      {
       "reward": {
-       "kind": 22,
-       "id": 776000401,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Little Hum of Hope"
-     },
-     {
-      "reward": {
-       "kind": 21,
-       "id": 776000402,
-       "count": 1
-      },
-      "copies": 1,
-      "label": "Honeycomb Bonnet"
-     },
-     {
-      "reward": {
        "kind": 21,
        "id": 776000501,
        "count": 1
@@ -5286,15 +5040,6 @@
      {
       "reward": {
        "kind": 20,
-       "id": 776000404,
-       "count": 5
-      },
-      "copies": 30,
-      "label": "Pooh's Shard"
-     },
-     {
-      "reward": {
-       "kind": 20,
        "id": 776000504,
        "count": 5
       },
@@ -5343,7 +5088,7 @@
        "id": 776000304,
        "count": 5
       },
-      "copies": 164,
+      "copies": 196,
       "label": "Mickey's Shard"
      }
     ]
@@ -5373,11 +5118,6 @@
        "price": 2000,
        "limit": 25,
        "reward": "20:776000204:10"
-      },
-      {
-       "price": 2000,
-       "limit": 25,
-       "reward": "20:776000404:10"
       },
       {
        "price": 2000,
@@ -5498,16 +5238,6 @@
        "price": 25000,
        "limit": 1,
        "reward": "21:776000202:1"
-      },
-      {
-       "price": 15000,
-       "limit": 1,
-       "reward": "22:776000401:1"
-      },
-      {
-       "price": 25000,
-       "limit": 1,
-       "reward": "21:776000402:1"
       },
       {
        "price": 15000,

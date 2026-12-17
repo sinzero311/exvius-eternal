@@ -26,6 +26,7 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 1. [What it is and what's new](#1-what-it-is-and-whats-new)
 2. [See the new units in action](#2-see-the-new-units-in-action)
    - [Summon Banners](#summon-banners)
+   - [Public Domain Cartoons](#public-domain-cartoons)
 3. [What you need](#3-what-you-need)
 4. [Download the APK](#4-download-the-apk)
 5. [Allow installs from unknown sources](#5-allow-installs-from-unknown-sources)
@@ -63,33 +64,15 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 
 ## 2. See the new units in action
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/images/02-steamboat-mickey-limit-burst.gif" alt="Steamboat Mickey's Limit Burst" width="260"><br><b>Steamboat Mickey</b><br>Limit Burst</td>
-    <td align="center"><img src="docs/images/03-popeye-limit-burst.gif" alt="Popeye's Limit Burst" width="260"><br><b>Popeye</b><br>Limit Burst</td>
-    <td align="center"><img src="docs/images/04-pooh-bear-magic.gif" alt="Pooh Bear casting magic" width="260"><br><b>Pooh Bear</b><br>Casting magic</td>
-  </tr>
-</table>
-
-<sub>These animations are drawn from the Vision Pack's own battle sprite files on an FFBE battle background. They are not a phone screen recording.</sub>
-
-**New in the latest Vision Pack: new animations for Pooh Bear, Beavis and the Great Cornholio**
+**New in the latest Vision Pack: new animations for Beavis and the Great Cornholio**
 
 <table>
   <tr>
-    <td align="center"><img src="docs/images/26-pooh-bear-new-magic-animation.gif" alt="Pooh Bear's new magic animation" width="260"><br><b>Pooh Bear</b><br>New magic animation</td>
     <td align="center"><img src="docs/images/27-beavis-new-attack-animation.gif" alt="Beavis's new attack animation" width="260"><br><b>Beavis</b><br>New attack animation</td>
     <td align="center"><img src="docs/images/28-great-cornholio-new-limit-burst.gif" alt="The Great Cornholio's new Limit Burst" width="260"><br><b>The Great Cornholio</b><br>New Limit Burst</td>
   </tr>
 </table>
 
-**The new units' summon art**
-
-<img src="docs/images/05-new-units-summon-art.png" alt="Summon art for Steamboat Mickey, Pooh Bear and Popeye" width="720">
-
-**Their summon banners, including the Steamboat Pete Raid coin summon**
-
-<img src="docs/images/06-summon-banners.png" alt="Summon banners for Steamboat Mickey, Pooh Bear, Popeye and the Steamboat Pete Raid" width="520">
 
 **Beavis, before and after his Brave Shift into the Great Cornholio**
 
@@ -120,15 +103,11 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 
 ### Summon Banners
 
-The redesigned summon banners for the Vision units and the Steamboat Pete Raid coin summon. These banners are shown here with the owner's approval.
+The redesigned summon banners for the Vision units. These banners are shown here with the owner's approval.
 
 <table>
   <tr>
     <td align="center"><img src="docs/banners/lion-o.png" alt="Lion-O summon banner" width="320"><br><b>Lion-O</b></td>
-    <td align="center"><img src="docs/banners/steamboat-mickey.png" alt="Steamboat Mickey summon banner" width="320"><br><b>Steamboat Mickey</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/banners/popeye.png" alt="Popeye summon banner" width="320"><br><b>Popeye</b></td>
     <td align="center"><img src="docs/banners/duke.png" alt="Duke summon banner" width="320"><br><b>Duke</b></td>
   </tr>
   <tr>
@@ -140,20 +119,48 @@ The redesigned summon banners for the Vision units and the Steamboat Pete Raid c
     <td align="center"><img src="docs/banners/sgt-slaughter.png" alt="Sgt. Slaughter summon banner" width="320"><br><b>Sgt. Slaughter</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/banners/steamboat-pete-raid-coin-summon.png" alt="Steamboat Pete Raid Coin Summon banner" width="320"><br><b>Steamboat Pete Raid Coin Summon</b></td>
     <td align="center"><img src="docs/banners/pinky-and-the-brain.png" alt="Pinky and the Brain summon banner" width="320"><br><b>Pinky and the Brain</b></td>
-  </tr>
-  <tr>
     <td align="center"><img src="docs/banners/he-man.png" alt="He-Man summon banner" width="320"><br><b>He-Man</b></td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/banners/skeletor.png" alt="Skeletor summon banner" width="320"><br><b>Skeletor</b></td>
-  </tr>
-  <tr>
     <td align="center"><img src="docs/banners/she-ra.png" alt="She-Ra summon banner" width="320"><br><b>She-Ra</b></td>
-    <td align="center"><img src="docs/banners/cobra-commander.png" alt="Cobra Commander summon banner" width="320"><br><b>Cobra Commander</b></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/banners/cobra-commander.png" alt="Cobra Commander summon banner" width="320"><br><b>Cobra Commander</b></td>
     <td align="center"><img src="docs/banners/beavis.png" alt="Beavis summon banner" width="320"><br><b>Beavis</b></td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/banners/butt-head.png" alt="Butt-Head summon banner" width="320"><br><b>Butt-Head</b></td>
+  </tr>
+</table>
+
+### Public Domain Cartoons
+
+Steamboat Mickey, Steamboat Pete and Popeye use their 1928–1929 classic designs, which are in the public domain.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/02-steamboat-mickey-limit-burst.gif" alt="Steamboat Mickey's Limit Burst" width="260"><br><b>Steamboat Mickey</b><br>Limit Burst</td>
+    <td align="center"><img src="docs/images/03-popeye-limit-burst.gif" alt="Popeye's Limit Burst" width="260"><br><b>Popeye</b><br>Limit Burst</td>
+  </tr>
+</table>
+
+<sub>These animations are drawn from the Vision Pack's own battle sprite files on an FFBE battle background. They are not a phone screen recording.</sub>
+
+**Their summon art**
+
+<img src="docs/images/05-steamboat-mickey-and-popeye-summon-art.png" alt="Summon art for Steamboat Mickey and Popeye" width="480">
+
+**Their summon banners, including the Steamboat Pete Raid coin summon**
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/banners/steamboat-mickey.png" alt="Steamboat Mickey summon banner" width="320"><br><b>Steamboat Mickey</b></td>
+    <td align="center"><img src="docs/banners/popeye.png" alt="Popeye summon banner" width="320"><br><b>Popeye</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/banners/steamboat-pete-raid-coin-summon.png" alt="Steamboat Pete Raid Coin Summon banner" width="320"><br><b>Steamboat Pete Raid Coin Summon</b></td>
   </tr>
 </table>
 
@@ -500,11 +507,11 @@ No signing keys are included. An APK signed with a different key can't update an
 - **[Elvlin](https://github.com/Elvlin/exvius-offline)** for Exvius Offline, the base game and all the work behind it. Thank you!
 - **Exvius Eternal, Vision Maker and Exvius Save Forge:** sinzero311, built with the help of Grok Bots.
 - Final Fantasy Brave Exvius game art and data: © SQUARE ENIX.
-- Steamboat Mickey and Pete (1928), Winnie-the-Pooh and Popeye are used in their original designs, which are in the public domain in the US.
+- Steamboat Mickey and Pete (1928) and Popeye are used in their original designs, which are in the public domain in the US.
 - Logo lettering: the Cinzel font (SIL Open Font License, included in `mod/icon/`).
 
 ## 19. Disclaimer
 
 Exvius Eternal is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Square Enix or gumi. Final Fantasy Brave Exvius and all related names, art and content belong to Square Enix and gumi.
 
-The outside characters referenced by the Vision units and raids, such as Lion-O and the Thundercats, Voltron, GI Joe, Popeye, Mickey Mouse and Winnie the Pooh, belong to their respective owners. This project is a non-commercial fan tribute and claims no rights to them.
+The outside characters referenced by the Vision units and raids, such as Lion-O and the Thundercats, Voltron, GI Joe, Popeye and Mickey Mouse, belong to their respective owners. This project is a non-commercial fan tribute and claims no rights to them.

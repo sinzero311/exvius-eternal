@@ -14,7 +14,6 @@ EXTRA = {  # series: [(real id, real unit, name)]  all at EX 0 (NV and NV+)
  '777000317': [('229017', 'PNK-2', 'Lullaby Bop'), ('202610', 'Thief', 'Anchor Drop'),
                ('241840', 'Roca', 'Full Steam Whistle'), ('1820000286', "Chosen King's Guidance", 'Deckhand First Aid'),
                ('1800018629', 'Kukuri', 'Paddlewheel Shield'), ('912082', 'Myra', 'Galley Soup Break')],
- '777000417': [('1800018629', 'Kukuri', 'Cozy Blanket Fort'), ('241840', 'Roca', 'Hunny for Everyone')],
  '777000517': [('1800006099', 'Rain -Revenge of the Lost Nation-', 'Spinach Showdown'), ('1800021028', 'Lucio, Light of Brilliance', 'Knockout Wallop'),
                ('229017', 'PNK-2', 'Lights-Out Haymaker'), ('830000830', 'Albert', 'Pipe Smoke Screen')],
  '777000917': [('1800020035', 'A Shield to Protect Friends', 'Suppressive Fire'), ('830000830', 'Albert', 'Flare Bolt'),
@@ -26,7 +25,7 @@ EXTRA = {  # series: [(real id, real unit, name)]  all at EX 0 (NV and NV+)
 }
 LSFIT = {  # series: (ATK, DEF, MAG, SPR, wording)
  '777000217': (1500, 200, 0, 200), '777000317': (1700, 200, 0, 200), '777000517': (1500, 200, 0, 200), '777000717': (1500, 200, 0, 200),
- '777000917': (1700, 200, 0, 200), '777000617': (1250, 750, 0, 750), '777000817': (1250, 750, 0, 750), '777000417': (0, 200, 2000, 200),
+ '777000917': (1700, 200, 0, 200), '777000617': (1250, 750, 0, 750), '777000817': (1250, 750, 0, 750),
  '777001017': (1500, 750, 1500, 750)}
 TYPE_TXT = {  # used only where the real text is "Refer to long description" or Japanese: plain wording of each real effect type
  '89': 'Boost stats by a flat amount', '103': 'At the start of battle: activate a bonus effect', '149': 'Boost elemental damage', '95': 'Add an element to attacks',
@@ -95,7 +94,7 @@ def main(src, dst):
                 if k in ms: ms[k]['v'] = [e, e]
                 fixed.append((r['QV1HE7Wq'], e[:60]))
     log['descriptions_fixed'] = len(fixed)
-    # 2. Pooh killer names, Lion-O Eye of Thundera (ATK/DEF +500 instead of ATK/MAG +500)
+    # 2. Killer names, Lion-O Eye of Thundera (ATK/DEF +500 instead of ATK/MAG +500)
     for k, r in NAME.items():
         if r['v'][0].startswith('Honey Guard vs '):
             n = r['v'][0].replace('Honey Guard vs ', 'Honey-Powered vs '); setname(k[len('MST_ABILITY_NAME_'):], n)

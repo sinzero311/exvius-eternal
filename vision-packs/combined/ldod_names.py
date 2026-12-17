@@ -18,16 +18,6 @@ NAMES = {
  'Thief\'s Secret Art - Lightning': 'Spark Plug Gag', 'Thief\'s Secret Art - Wind': 'Steam Gust Gag', 'Thief\'s Territory': 'Captain of the Deck',
  'Triple Ability': 'Three-Gag Routine', 'Two-Handed Attacker (ATK)': 'Two-Handed Deck Swab', 'Warring Spirit': 'Whistle Blast Start',
  'Wind/Light Ultimate Burst': 'Steam and Lantern Finale'},
-'777000417': {  # Pooh Bear: honey, hums, the quiet wood
- 'Attack': 'Honey Pot Bonk', 'Aura of Surging Waves': 'Rainy Day Hum', 'Azure Lotus Bloom': 'Bluebell Patch', 'Azure Veil': 'Blue Balloon Veil',
- 'Beast Killer+ III': 'Honey Guard vs Beasts III', 'Bird Killer+ III': 'Honey Guard vs Birds III', 'Blinding Light Aura': 'Sunny Honey Glow',
- 'Blue Lotus Morning Dew': 'Morning Dew Sip', 'Boost Skill': 'Second Helping', 'Bow Mastery': 'Twig Bow Know-How', 'Cyclone Arrow': 'Blustery Day Arrow',
- 'Daughter of the Will of Light': 'Bear of Little Brain, Big Heart', 'Demon Killer+ III': 'Honey Guard vs Demons III', 'Diminish Guard': 'Sticky Honey Slow',
- 'Dragon Killer+ III': 'Honey Guard vs Dragons III', 'Earth Arrow': 'Pinecone Arrow', 'Elemental Blessing': 'Honeycomb Blessing', 'Fill LB': 'Smackerel Snack',
- 'LB Regen I': 'Little Something', 'Light\'s Blessing': 'Warm Sunbeam', 'MP Regen II': 'Deep Humming II', 'Mage of Light - Bow': 'Honey-Light Archer',
- 'Maneater+ III': 'Honey Guard vs Humans III', 'Penalty Blue': 'Gloomy Raincloud', 'Quadruple Ability': 'Four Hums at Once', 'Souls Strike': 'Hunny Heart Strike',
- 'Sparkling Arrow': 'Firefly Arrow', 'Splash Arrow': 'Puddle Splash Arrow', 'Stone Killer+ III': 'Honey Guard vs Stone III', 'Surpassing Limits': 'Rumbly Tummy Rally',
- 'Triple Ability': 'Three Hums at Once', 'Two-Handed Attacker (MAG)': 'Two-Paw Honey Magic'},
 '777000517': {  # Popeye: spinach, punches, the sea
  'A Friend\'s Home Cooking': 'Spinach Supper', 'Aquan Killer+ III': 'Sea Brawler vs Aquans III', 'Attack': 'Sailor\'s Jab', 'Beast Killer+ III': 'Sea Brawler vs Beasts III',
  'Bird Killer+ III': 'Sea Brawler vs Birds III', 'Boost Skill': 'Can of Spinach', 'Bug Killer+ III': 'Sea Brawler vs Bugs III', 'Carefree Boy': 'Easygoing Old Salt',

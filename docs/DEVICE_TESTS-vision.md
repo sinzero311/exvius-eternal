@@ -5,8 +5,8 @@ You do not need to know anything technical. Do the steps in order and write down
 Note: the "Extras" button (top right) shows on the TITLE SCREEN only. Once you tap in and the game starts, it is gone on purpose. To open Extras again, close the game, open it, and tap Extras on the title screen BEFORE you tap to start.
 
 ## Before you start (do every step, in this order)
-The pack for u14 is "Vision Pack.zip": 9 units (Lion-O, Steamboat Mickey, Pooh Bear, Popeye, Voltron, Duke, Snake Eyes, Scarlett, Sgt. Slaughter), 9 banners and 4 boss events.
-1. BEFORE installing, if you own Lion-O, Mickey, Pooh Bear or Popeye, write down each one's level and form.
+The pack for u14 is "Vision Pack.zip": 8 units (Lion-O, Steamboat Mickey, Popeye, Voltron, Duke, Snake Eyes, Scarlett, Sgt. Slaughter), 8 banners and 4 boss events.
+1. BEFORE installing, if you own Lion-O, Mickey or Popeye, write down each one's level and form.
 2. Install "Exvius Eternal (u14).apk" OVER the old app (steps 1 to 6 of "Upgrading to u14" in README-ULTIMATE.md). Never tap Restore or Re-download Data.
 3. Check the update: the app opens, your save is still there (your name, rank and units), and there is only ONE Exvius Eternal on the phone.
 4. Check the look: the icon on the home screen is the silver EXVIUS ETERNAL icon with the red crystal, and the start screen shows the EXVIUS ETERNAL logo.
@@ -20,22 +20,22 @@ The pack for u14 is "Vision Pack.zip": 9 units (Lion-O, Steamboat Mickey, Pooh B
 3. Pass: it is never visible once the game has started. Fail: you see it during play. Tell me where. If Extras is still there during play, tell me.
 4. Close the game and open it again: Extras is back on the title screen.
 
-## Check 2: all 9 banners summon, and the old test banner is gone
+## Check 2: all 8 banners summon, and the old test banner is gone
 1. Go to Summon.
-2. On the first page (Permanent / Standard), look through the banners. You should see 9 Vision banners, each with its own picture: Lion-O, Steamboat Mickey, Pooh Bear, Popeye, Voltron, Duke, Snake Eyes, Scarlett and Sgt. Slaughter.
-3. Tap the "Season 4" filter and look again. The same 9 banners should be there.
+2. On the first page (Permanent / Standard), look through the banners. You should see 8 Vision banners, each with its own picture: Lion-O, Steamboat Mickey, Popeye, Voltron, Duke, Snake Eyes, Scarlett and Sgt. Slaughter.
+3. Tap the "Season 4" filter and look again. The same 8 banners should be there.
 4. The old test banner must NOT be there.
-5. For EACH of the 9 banners: open it, open its details/rates, and do ONE single pull (Infinite Lapis helps).
+5. For EACH of the 8 banners: open it, open its details/rates, and do ONE single pull (Infinite Lapis helps).
 6. Pass: every banner opens and pulls with no download prompt ("Downloading..." or a download question) and no kick back to the title screen. The pull animation plays and you get a unit.
 7. Fail: tell me which banner, and whether it asked to download, kicked you to the title, or showed a wrong picture. Send me the screen.
 
 ## Check 3: Lion-O and the other old units keep their levels
-1. Open Units and find Lion-O, Steamboat Mickey, Pooh Bear and Popeye, if you owned them before.
+1. Open Units and find Lion-O, Steamboat Mickey and Popeye, if you owned them before.
 2. Pass: each one is still there, at the same level and form you wrote down in step 1 of "Before you start".
 3. Fail: one is missing, or its level or form changed. Send me the screen.
 
 ## Check 4: each unit in NV and NVA (sprite, icon and list picture)
-1. For EACH of the 9 units, open the NV form and look at the sprite (the small fighting picture), the icon (the small square picture) and the list picture. None may be blank, a grey box, or another unit's picture.
+1. For EACH of the 8 units, open the NV form and look at the sprite (the small fighting picture), the icon (the small square picture) and the list picture. None may be blank, a grey box, or another unit's picture.
 2. Do the same for the NVA form of each unit.
 3. Mickey's icon is mostly black ON PURPOSE. That is not a fault.
 4. Fail: tell me which unit, which form (NV or NVA) and which picture is wrong, and send me the screen.

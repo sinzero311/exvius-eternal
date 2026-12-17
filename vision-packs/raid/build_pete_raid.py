@@ -8,7 +8,6 @@ ITEMS = {  # id: (name, reward kind, source)
     'coin': ('776900001', 'Pete Raid Coin', K_ITEM),
     'mickey_shard': ('776000304', "Mickey's Shard", K_ITEM),
     'lion_shard': ('776000204', "Lion-O's Shard", K_ITEM),
-    'pooh_shard': ('776000404', "Pooh's Shard", K_ITEM),
     'popeye_shard': ('776000504', "Popeye's Shard", K_ITEM),
     'snake_shard': ('776000704', "Snake Eyes's Shard", K_ITEM),
     'scarlett_shard': ('776000904', "Scarlett's Shard", K_ITEM),
@@ -76,7 +75,7 @@ difficulties = [{
 MS = [
  (500,'coin',3000),(625,'elixir',3),(1250,'quartz',3),(1875,'elixir',3),(2500,'elixir',5),(3750,'mickey_shard',5),
  (5000,'coin',4500),(7500,'elixir',5),(10000,'quartz',5),(15000,'kmm',3),(20000,'lion_shard',5),(27500,'tm5',1),
- (35000,'coin',5000),(45000,'pooh_shard',5),(55000,'tm5',1),(70000,'popeye_shard',5),(85000,'snake_shard',5),(100000,'coin',5500),
+ (35000,'coin',5000),(45000,'popeye_shard',5),(55000,'tm5',1),(70000,'popeye_shard',5),(85000,'snake_shard',5),(100000,'coin',5500),
  (125000,'tm5',1),(150000,'scarlett_shard',5),(175000,'tm5',1),(200000,'coin',7000),(225000,'kmm',10),(250000,'wilhelm_frag',5),
  (275000,'celeste_frag',5),(300000,'coin',8000),(325000,'kmm',5),(355000,'coin',12000),(385000,'mickey_shard',10),(420000,'quickstep',1),
  (455000,'quartz',10),(500000,'mickey_shard',10),(545000,'tough',1),(600000,'magi',1),(650000,'power',1),(700000,'rhythm',1),
@@ -98,25 +97,25 @@ boxes = [
          ('key',1,1,False), ('rhythm',1,1,False), ('omni',1,1,False), ('pearl',1,1,False),
          ('tough',1,3,False), ('magi',1,3,False), ('power',1,3,False), ('shield',1,3,False), ('smart',1,3,False), ('soul',1,3,False), ('burst',1,3,False),
          ('kmm',1,10,False), ('tm5',1,5,False), ('quartz',5,10,False), ('elixir',3,10,False),
-         ('lion_shard',5,20,False), ('pooh_shard',5,20,False), ('popeye_shard',5,20,False), ('snake_shard',5,20,False), ('scarlett_shard',5,20,False),
-         ('wilhelm_frag',5,20,False), ('celeste_frag',5,20,False), ('mickey_shard',5,98,False)]),
+         ('lion_shard',5,20,False), ('popeye_shard',5,20,False), ('snake_shard',5,20,False), ('scarlett_shard',5,20,False),
+         ('wilhelm_frag',5,20,False), ('celeste_frag',5,20,False), ('mickey_shard',5,118,False)]),
  box(2, [('mickey_shard',20,1,True), ('quickstep',1,1,True),
          ('lionmane',1,1,False), ('pridebound',1,1,False), ('pearl',1,1,False), ('tm10',1,3,False), ('burst',1,10,False),
          ('tough',1,5,False), ('magi',1,5,False), ('power',1,5,False), ('shield',1,5,False), ('smart',1,5,False), ('soul',1,5,False),
          ('kmm',1,10,False), ('quartz',5,10,False),
-         ('lion_shard',5,20,False), ('pooh_shard',5,20,False), ('popeye_shard',5,20,False), ('snake_shard',5,20,False), ('scarlett_shard',5,20,False),
-         ('wilhelm_frag',5,20,False), ('celeste_frag',5,20,False), ('mickey_shard',5,92,False)]),
+         ('lion_shard',5,20,False), ('popeye_shard',5,20,False), ('snake_shard',5,20,False), ('scarlett_shard',5,20,False),
+         ('wilhelm_frag',5,20,False), ('celeste_frag',5,20,False), ('mickey_shard',5,112,False)]),
 ]
-others_gear = [('hum',1),('bonnet',1),('whiffle',1),('oldsalt',1),('ring',1),('drills',1),('katana',1),('nightops',1),
+others_gear = [('whiffle',1),('oldsalt',1),('ring',1),('drills',1),('katana',1),('nightops',1),
                ('plating',1),('blazing',1),('crossbow',1),('coat',1),('swagger',1),('wings',1)]
-for n, feat_shard in ((3, 'lion_shard'), (4, 'pooh_shard'), (5, 'snake_shard')):
+for n, feat_shard in ((3, 'lion_shard'), (4, 'popeye_shard'), (5, 'snake_shard')):
     entries = [(feat_shard, 20, 1, True), ('mickey_shard', 30, 1, True)]
     entries += [(g, c, 1, False) for g, c in others_gear]
     entries += [('pearl',1,1,False), ('stm',1,1,False), ('burst',1,10,False),
                 ('tough',1,8,False), ('magi',1,8,False), ('power',1,8,False), ('shield',1,8,False), ('smart',1,8,False), ('soul',1,8,False),
                 ('tm10',1,5,False), ('kmm',1,15,False), ('quartz',5,15,False), ('elixir',3,15,False),
-                ('lion_shard',5,30,False), ('pooh_shard',5,30,False), ('popeye_shard',5,30,False), ('snake_shard',5,30,False), ('scarlett_shard',5,30,False),
-                ('wilhelm_frag',5,30,False), ('celeste_frag',5,30,False), ('mickey_shard',5,164,False)]
+                ('lion_shard',5,30,False), ('popeye_shard',5,30,False), ('snake_shard',5,30,False), ('scarlett_shard',5,30,False),
+                ('wilhelm_frag',5,30,False), ('celeste_frag',5,30,False), ('mickey_shard',5,196,False)]
     # featured shard should not also be a filler line with the same id? allowed, but merge to keep it simple
     merged = []
     for e in entries:
@@ -127,7 +126,7 @@ for n, feat_shard in ((3, 'lion_shard'), (4, 'pooh_shard'), (5, 'snake_shard')):
     boxes.append(box(n, merged))
 
 standard_pool = [
- ('mickey_shard',2), ('lion_shard',2), ('pooh_shard',2), ('popeye_shard',2), ('snake_shard',2), ('scarlett_shard',2),
+ ('mickey_shard',2), ('lion_shard',2), ('popeye_shard',2), ('snake_shard',2), ('scarlett_shard',2),
  ('wilhelm_frag',2), ('celeste_frag',2), ('kmm',1), ('tm',1), ('tm5',1), ('quartz',3), ('elixir',1),
  ('tough',1), ('magi',1), ('power',1), ('shield',1), ('smart',1), ('soul',1), ('burst',1), ('pearl',1),
 ]
@@ -135,13 +134,13 @@ std_rate = round(1/len(standard_pool), 6)
 
 # ---- exchange shop (design; no raid-coin exchange shop found in the game data)
 SHOP = [
- ('mickey_shard',10,1500,35), ('lion_shard',10,2000,25), ('pooh_shard',10,2000,25), ('popeye_shard',10,2000,25),
+ ('mickey_shard',10,1500,35), ('lion_shard',10,2000,25), ('popeye_shard',10,2000,25),
  ('snake_shard',10,2000,25), ('scarlett_shard',10,2000,25), ('wilhelm_frag',10,2000,25), ('celeste_frag',10,2000,25),
  ('pearl',1,20000,3), ('stm',1,15000,2), ('tm10',1,3000,10), ('tm5',1,1500,10),
  ('tough',1,1500,10), ('magi',1,1500,10), ('power',1,1500,10), ('shield',1,1500,10), ('smart',1,1500,10), ('soul',1,1500,10), ('burst',1,1500,10),
  ('kmm',5,2000,10), ('quartz',10,1000,20), ('elixir',5,300,30),
  ('rhythm',1,10000,1), ('key',1,20000,1), ('quickstep',1,25000,1),
- ('lionmane',1,15000,1), ('pridebound',1,25000,1), ('hum',1,15000,1), ('bonnet',1,25000,1), ('whiffle',1,15000,1), ('oldsalt',1,25000,1),
+ ('lionmane',1,15000,1), ('pridebound',1,25000,1), ('whiffle',1,15000,1), ('oldsalt',1,25000,1),
  ('ring',1,15000,1), ('drills',1,25000,1), ('katana',1,15000,1), ('nightops',1,25000,1), ('plating',1,15000,1), ('blazing',1,25000,1),
  ('crossbow',1,15000,1), ('coat',1,25000,1), ('swagger',1,15000,1), ('wings',1,25000,1),
 ]

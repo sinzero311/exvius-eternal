@@ -91,7 +91,7 @@ Game side (libgame.so UnitSubCategoryMstList / UnitSubCategoryMst; research/mst_
 - ExpPattern/GrowthType come from research/unit_curves.json (most common pair per MaxLv:NvType in real F_UNIT_MST); validator checks every pair exists in F_UNIT_GROW_MST / F_UNIT_EXP_PATTERN_MST.
 
 ## Voltron reservation (Dec 15 2026, 8:4x PM ET, Vision Forge Voltron job)
-- Creation **No. 8** (Nos. 3-5 left for Steamboat Mickey, Pooh Bear, Popeye; 6-7 left free as a gap, e.g. for Pete if he ever becomes a playable unit).
+- Creation **No. 8** (Nos. 3-5 left for Steamboat Mickey, Popeye; 6-7 left free as a gap, e.g. for Pete if he ever becomes a playable unit).
 - Units: NV **777000817**, NVA **777000827**. DispOrder/Index 9059 (NV), 9060 (NVA).
 - Items: 776000801 TMR, 776000802 STMR, 776000804 shard, 776000805 Vision Card, 776000806 EX+3 materia. Renamed skills 7710008NN, card skills 771000891-893.
 - Banner **7770008** ("Voltron Summon"), detail 77700081.

@@ -52,7 +52,7 @@ for n, z, ov in srcs:
         cvu = {u['unit_id']: u for u in json.loads((pk / 'vision_units.json').read_text())['units']}
         if LDOD:  # ldod_build adds leader_skill / overdrive and more 'renamed' pairs; everything else must be unchanged
             _strip = lambda u: {k: v for k, v in (u or {}).items() if k not in ('renamed', 'leader_skill', 'overdrive', 'stmr_name') and not k.endswith(('_copied_from', '_icon_from', 'tmr_desc', 'stmr_desc'))}  # ldod_post renames the stale STM label Kingdom Key to Riverboat Cutlass  # ldod_fit syncs trust descriptions (drops 'Works like the real ...')  # ldod_fit re-copies 3 trust items from other real items
-            ok(all(_strip(cvu.get(k)) == _strip(v) and set((v.get('renamed') or {}).items()) <= (set(((cvu.get(k) or {}).get('renamed') or {}).items()) | {p for p in (v.get('renamed') or {}).items() if p[0] in ('771000519', '771000520', '771040031')}) for k, v in vu.items()),  # ldod_post removes Popeye's old breaks and Pooh's Slow sub row,
+            ok(all(_strip(cvu.get(k)) == _strip(v) and set((v.get('renamed') or {}).items()) <= (set(((cvu.get(k) or {}).get('renamed') or {}).items()) | {p for p in (v.get('renamed') or {}).items() if p[0] in ('771000519', '771000520', '771040031')}) for k, v in vu.items()),  # ldod_post removes Popeye's old breaks and the Slow sub row,
                '%s vision_units entries all present (unchanged apart from the Leader Skill/Overdrive/rename additions)' % n)
         else:
             ok(all(cvu.get(k) == v for k, v in vu.items()), '%s vision_units entries all present unchanged' % n)

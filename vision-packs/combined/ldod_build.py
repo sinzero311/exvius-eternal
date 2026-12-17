@@ -22,7 +22,7 @@ REAL_NAMES = {v.strip().lower() for v in RN.values()}
 REF_POS = {('130',0),('157',0),('103',0),('1014',0),('100',0),('100',1),('132',0),('132',5),('136',0),('10007',0),('73',0),('73',1),('73',2),
            ('56',0),('1026',0),('1026',1),('1026',2),('168',2),('168',4),('71',0),('49',2),('50',2),('66',0),('1023',10),('160',0)} | {('102',i) for i in range(1,12)}
 PLAYER_CAT = '770800001'
-SERIES = ['777000217','777000317','777000417','777000517','777000817','777000617','777000717','777000917','777001017']
+SERIES = ['777000217','777000317','777000517','777000817','777000617','777000717','777000917','777001017']
 CODE = {s: s[5:7] for s in SERIES}  # 02..10
 
 def refs(row):
@@ -148,7 +148,6 @@ def main(src, dst):
     LS = {  # series: (template unit, template LS ability, ATK/MAG %, DEF/SPR %, name)
         '777000217': ('810001007 SeeD Elite Squall', '1800004287', 1500, 200, 'Lord of the Thundercats\' Rally'),
         '777000317': ('810002907 Thief Seeking Home Zidane', '1800017008', 1700, 200, 'Captain of the Riverboat'),
-        '777000417': ('810004707 Light that Weaves Bonds Fina', '1800017023', 2000, 200, 'Friends of the Quiet Wood'),
         '777000517': ('810001507 Papuwa', '1800015000', 1500, 200, 'Strength of the Seven Seas'),
         '777000817': ('401016607 Imperial Shield Wilhelm', '190000021', 1250, 200, 'Five Lions United'),
         '777000617': ('810001007 SeeD Elite Squall', '1800004287', 1500, 200, 'Squad Leader\'s Command'),
@@ -176,7 +175,6 @@ def main(src, dst):
     OD = {
         '777000217': ('810004907', 'Blades of Revolution Rhus', 'Thundera Rising'),
         '777000317': ('810003007', 'Innocent Black Mage Vivi', 'Steamboat Showtime'),
-        '777000417': ('810004707', 'Light that Weaves Bonds Fina', 'Hundred Acre Hug'),
         '777000517': ('810002407', 'Moon-Guided Paladin Cecil', 'Spinach Power Hour'),
         '777000817': ('401016607', 'Imperial Shield Wilhelm', 'Lions Assemble'),
         '777000617': ('810004807', 'Origin of Awakening Taivas', 'Full Squad Advance'),

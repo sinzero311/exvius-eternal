@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Preview sheets for Steamboat Mickey, Pooh Bear, Popeye: vf-preview-109.. (never overwrites; skips numbers in use, stops at 149)."""
+"""Preview sheets for Steamboat Mickey, Popeye: vf-preview-109.. (never overwrites; skips numbers in use, stops at 149)."""
 import os, zipfile, io
 from PIL import Image, ImageDraw
 VF='/workspace/vision-forge'; P=VF+'/previews'; PD=VF+'/pd-units'
@@ -18,7 +18,7 @@ def first(k,names):
         for e in ('png','jpg'):
             f='%s/%s/art/%s.%s'%(PD,k,n,e)
             if os.path.exists(f): return Image.open(f)
-U=[('mickey','Steamboat Mickey',3,'7770003','mickey/ref/sw_96.jpg','01-mickey-split'),('pooh','Pooh Bear',4,'7770004','pooh/ref/ref_pooh_crop.png','04-pooh-split'),('popeye','Popeye',5,'7770005','popeye/ref/ref_popeye_punch.png','07-popeye-split')]
+U=[('mickey','Steamboat Mickey',3,'7770003','mickey/ref/sw_96.jpg','01-mickey-split'),('popeye','Popeye',5,'7770005','popeye/ref/ref_popeye_punch.png','07-popeye-split')]
 for k,name,no,ban,ref,split in U:
     save(row([Image.open(PD+'/'+ref), first(k,['sprite']), first(k,['summon','sprite'])],title=name+': public-domain source (left) | Step-1 sprite | summon picture'),name+' source vs sprite')
     sp=Image.open('/tmp/pd_ui/%s.png'%split).crop((40,225,540,640)); aw=Image.open('/tmp/pd_ui/%s.png'%split.replace('split','awakened').replace('01-','03-').replace('04-','06-').replace('07-','09-')).crop((40,640,600,880))

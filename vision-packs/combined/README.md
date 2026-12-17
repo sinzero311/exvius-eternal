@@ -4,7 +4,7 @@ exports/Vision Pack.zip = exports/20261216-010722-combined.zip, sha256 39ef335e5
 Old shipping pack kept as exports/Vision Pack prev 7b950a2f.zip (copy, byte-identical).
 
 Built by combined/merge_packs.py from:
-- ship   exports/Vision Pack prev 7b950a2f.zip (Lion-O, Steamboat Mickey, Pooh Bear, Popeye; banners 7770002-7770005)
+- ship   exports/Vision Pack prev 7b950a2f.zip (Lion-O, Steamboat Mickey, Popeye; banners 7770002, 7770003 and 7770005)
 - lion   exports/20261216-010507-777000227.zip: Lion-O re-exported (tools-node/build_lion_refix.mjs). Packs restored into the maker keep the
          old NVA files in c.nvaSheet, so the 22:17 ship export still had the solid-silhouette NVA Hurt pose. The awakened look was toggled
          off and on to drop nvaSheet and rebuild with the fixed awakened.js. Only unit_anime/unit_cgg_777000227 differ; every row is identical.

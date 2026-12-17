@@ -144,7 +144,7 @@ for s in sh['items']:
 w("")
 w(f"Buy limits never reset (permanent event). Buying every slot out costs {fmt(sum(s['price_coins']*s['buy_limit'] for s in sh['items']))} coins.")
 w("")
-w("Shard items used: Mickey's Shard 776000304, Lion-O's Shard 776000204, Pooh's Shard 776000404, Popeye's Shard 776000504, Snake Eyes's Shard 776000704, Scarlett's Shard 776000904. Voltron and Duke use the real Imperial Shield Wilhelm Fragment 310001250, and Sgt. Slaughter uses the real Winged Officer Celeste Fragment 310001210, so those two fragments stand in for their shards.")
+w("Shard items used: Mickey's Shard 776000304, Lion-O's Shard 776000204, Popeye's Shard 776000504, Snake Eyes's Shard 776000704, Scarlett's Shard 776000904. Voltron and Duke use the real Imperial Shield Wilhelm Fragment 310001250, and Sgt. Slaughter uses the real Winged Officer Celeste Fragment 310001210, so those two fragments stand in for their shards.")
 w("")
 w("## 7. Raid banner art")
 w("")

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Post pass after ldod_fit (BetaBot review of be0af68a, Dec 16 2026, /workspace/betabot/pack-be0af68a-review.md). Vision Forge, sinzero311.
-2. Pooh 771040030/031 "Sticky Honey Slow" becomes a copy of the real Slow 241845 (all enemies: lower physical accuracy).
-3. Pooh 771040013 "Second Helping" gets a plain description; Popeye's old -45% ATK/DEF breaks 771000519/520 are removed.
+3. 771040013 "Second Helping" gets a plain description; Popeye's old -45% ATK/DEF breaks 771000519/520 are removed.
 4. Stale "Kingdom Key" / "Rhus" labels and the owner's first name / owner-art paths are replaced in the pack metadata.
 Also regenerates saveforge/vision_catalog.json.   python3 combined/ldod_post.py <in.zip> <out.zip>"""
 import json, sys, zipfile, copy, re, tempfile, shutil
@@ -42,7 +41,7 @@ def main(src, dst):
     for u in vu['units']:
         for key in ('renamed', 'card_skills_renamed'):
             if isinstance(u.get(key), dict): u[key].pop('771040031', None)
-    log['pooh_slow'] = '771040030 Sticky Honey Slow = copy of real Slow 241845; sub row 771040031 removed'
+    log['slow_fix'] = '771040030 Sticky Honey Slow = copy of real Slow 241845; sub row 771040031 removed'
 
     # 3a. Second Helping = real Boost Skill 1800018366 (Light that Weaves Bonds Fina): altema.jp/ffbe/boostskill
     setexpl('771040013', 'Boost Skill, active for 3 turns from the start of battle:<br>At the start of each turn: restore own MP fully<br>At the end of each turn: deal damage equal to 10% of their max HP to all enemies')

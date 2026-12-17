@@ -15,7 +15,7 @@ Elvlin's Exvius Offline v0.2.11 (data r54), re-packaged as its own app:
 - New name from u11: the app is now called **Exvius Eternal**, with a silver EXVIUS ETERNAL icon and a start screen with the logo. It is the SAME app (same package, same signing key): installing it replaces Exvius Ultimate on your phone instead of adding a second app, and your save stays.
 
 ## Upgrading to u14 (dummy-proof)
-u14 replaces u11 (u11 was never given to you). The Vision pack for u14 is "Vision Pack.zip": 9 units (Lion-O, Steamboat Mickey, Pooh Bear, Popeye, Voltron, Duke, Snake Eyes, Scarlett and Sgt. Slaughter), 9 summon banners and 4 boss events. Do these in order. Do not skip any.
+u14 replaces u11 (u11 was never given to you). The Vision pack for u14 is "Vision Pack.zip": 8 units (Lion-O, Steamboat Mickey, Popeye, Voltron, Duke, Snake Eyes, Scarlett and Sgt. Slaughter), 8 summon banners and 4 boss events. Do these in order. Do not skip any.
 1. Leave any battle and go to the game's home screen. Then close the game (swipe it away).
 2. Copy TWO files to the phone (USB cable, or Google Drive then "Download"): "Exvius Eternal (u14).apk" and "Vision Pack.zip" (both are in the releases folder). Put both in the phone's Download folder.
 3. Tap "Exvius Eternal (u14).apk" on the phone. If Android asks, allow "Install unknown apps" for the app you opened it from.

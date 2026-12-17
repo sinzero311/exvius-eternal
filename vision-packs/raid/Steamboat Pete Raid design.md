@@ -86,7 +86,6 @@ Bonus units: real later raids gave bonus units. The wiki for Destroy the Machine
 | 20,000 | Lion-O's Shard x5 |
 | 27,500 | Trust Moogle (5% All) x1 |
 | 35,000 | Pete Raid Coin x5,000 |
-| 45,000 | Pooh's Shard x5 |
 | 55,000 | Trust Moogle (5% All) x1 |
 | 70,000 | Popeye's Shard x5 |
 | 85,000 | Snake Eyes's Shard x5 |
@@ -174,13 +173,12 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 | Star Quartz x5 | 10 |  |
 | Elixir x3 | 10 |  |
 | Lion-O's Shard x5 | 20 |  |
-| Pooh's Shard x5 | 20 |  |
 | Popeye's Shard x5 | 20 |  |
 | Snake Eyes's Shard x5 | 20 |  |
 | Scarlett's Shard x5 | 20 |  |
 | Imperial Shield Wilhelm Fragment x5 | 20 |  |
 | Winged Officer Celeste Fragment x5 | 20 |  |
-| Mickey's Shard x5 | 98 |  |
+| Mickey's Shard x5 | 118 |  |
 
 ### Box 2: 300 prizes, 120,000 coins to empty
 
@@ -202,13 +200,12 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 | King Metal Minituar x1 | 10 |  |
 | Star Quartz x5 | 10 |  |
 | Lion-O's Shard x5 | 20 |  |
-| Pooh's Shard x5 | 20 |  |
 | Popeye's Shard x5 | 20 |  |
 | Snake Eyes's Shard x5 | 20 |  |
 | Scarlett's Shard x5 | 20 |  |
 | Imperial Shield Wilhelm Fragment x5 | 20 |  |
 | Winged Officer Celeste Fragment x5 | 20 |  |
-| Mickey's Shard x5 | 92 |  |
+| Mickey's Shard x5 | 112 |  |
 
 ### Box 3: 500 prizes, 200,000 coins to empty
 
@@ -216,8 +213,6 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 |---|---|---|
 | Lion-O's Shard x20 | 1 | yes |
 | Mickey's Shard x30 | 1 | yes |
-| Little Hum of Hope x1 | 1 |  |
-| Honeycomb Bonnet x1 | 1 |  |
 | Whiffle Hen Feather x1 | 1 |  |
 | Old Salt's Brawn x1 | 1 |  |
 | Commander's Field Ring x1 | 1 |  |
@@ -244,22 +239,19 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 | Star Quartz x5 | 15 |  |
 | Elixir x3 | 15 |  |
 | Lion-O's Shard x5 | 30 |  |
-| Pooh's Shard x5 | 30 |  |
 | Popeye's Shard x5 | 30 |  |
 | Snake Eyes's Shard x5 | 30 |  |
 | Scarlett's Shard x5 | 30 |  |
 | Imperial Shield Wilhelm Fragment x5 | 30 |  |
 | Winged Officer Celeste Fragment x5 | 30 |  |
-| Mickey's Shard x5 | 164 |  |
+| Mickey's Shard x5 | 196 |  |
 
 ### Box 4: 500 prizes, 200,000 coins to empty
 
 | Prize | Copies | Featured |
 |---|---|---|
-| Pooh's Shard x20 | 1 | yes |
+| Popeye's Shard x20 | 1 | yes |
 | Mickey's Shard x30 | 1 | yes |
-| Little Hum of Hope x1 | 1 |  |
-| Honeycomb Bonnet x1 | 1 |  |
 | Whiffle Hen Feather x1 | 1 |  |
 | Old Salt's Brawn x1 | 1 |  |
 | Commander's Field Ring x1 | 1 |  |
@@ -286,13 +278,12 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 | Star Quartz x5 | 15 |  |
 | Elixir x3 | 15 |  |
 | Lion-O's Shard x5 | 30 |  |
-| Pooh's Shard x5 | 30 |  |
 | Popeye's Shard x5 | 30 |  |
 | Snake Eyes's Shard x5 | 30 |  |
 | Scarlett's Shard x5 | 30 |  |
 | Imperial Shield Wilhelm Fragment x5 | 30 |  |
 | Winged Officer Celeste Fragment x5 | 30 |  |
-| Mickey's Shard x5 | 164 |  |
+| Mickey's Shard x5 | 196 |  |
 
 ### Box 5: 500 prizes, 200,000 coins to empty
 
@@ -300,8 +291,6 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 |---|---|---|
 | Snake Eyes's Shard x20 | 1 | yes |
 | Mickey's Shard x30 | 1 | yes |
-| Little Hum of Hope x1 | 1 |  |
-| Honeycomb Bonnet x1 | 1 |  |
 | Whiffle Hen Feather x1 | 1 |  |
 | Old Salt's Brawn x1 | 1 |  |
 | Commander's Field Ring x1 | 1 |  |
@@ -328,13 +317,12 @@ Rules (from the offline box code, server/gacha_box.py and raid_summon.py):
 | Star Quartz x5 | 15 |  |
 | Elixir x3 | 15 |  |
 | Lion-O's Shard x5 | 30 |  |
-| Pooh's Shard x5 | 30 |  |
 | Popeye's Shard x5 | 30 |  |
 | Snake Eyes's Shard x5 | 30 |  |
 | Scarlett's Shard x5 | 30 |  |
 | Imperial Shield Wilhelm Fragment x5 | 30 |  |
 | Winged Officer Celeste Fragment x5 | 30 |  |
-| Mickey's Shard x5 | 164 |  |
+| Mickey's Shard x5 | 196 |  |
 
 Emptying all five boxes costs 840,000 Pete Raid Coins, the same as the real 2022 layout.
 
@@ -348,7 +336,6 @@ Rates are a local even split across the entries, not a published rate (the real 
 |---|
 | Mickey's Shard x2 |
 | Lion-O's Shard x2 |
-| Pooh's Shard x2 |
 | Popeye's Shard x2 |
 | Snake Eyes's Shard x2 |
 | Scarlett's Shard x2 |
@@ -376,49 +363,46 @@ No raid-coin exchange shop was found in the game data (real raids spent coins in
 |---|---|---|---|
 | 1 | Mickey's Shard x10 | 1,500 | 35 |
 | 2 | Lion-O's Shard x10 | 2,000 | 25 |
-| 3 | Pooh's Shard x10 | 2,000 | 25 |
-| 4 | Popeye's Shard x10 | 2,000 | 25 |
-| 5 | Snake Eyes's Shard x10 | 2,000 | 25 |
-| 6 | Scarlett's Shard x10 | 2,000 | 25 |
-| 7 | Imperial Shield Wilhelm Fragment x10 | 2,000 | 25 |
-| 8 | Winged Officer Celeste Fragment x10 | 2,000 | 25 |
-| 9 | Transcension Pearl x1 | 20,000 | 3 |
-| 10 | Super Trust Moogle x1 | 15,000 | 2 |
-| 11 | Trust Moogle (10% All) x1 | 3,000 | 10 |
-| 12 | Trust Moogle (5% All) x1 | 1,500 | 10 |
-| 13 | King Tough Pot x1 | 1,500 | 10 |
-| 14 | King Magi Pot x1 | 1,500 | 10 |
-| 15 | King Power Pot x1 | 1,500 | 10 |
-| 16 | King Shield Pot x1 | 1,500 | 10 |
-| 17 | King Smart Pot x1 | 1,500 | 10 |
-| 18 | King Soul Pot x1 | 1,500 | 10 |
-| 19 | King Burst Pot x1 | 1,500 | 10 |
-| 20 | King Metal Minituar x5 | 2,000 | 10 |
-| 21 | Star Quartz x10 | 1,000 | 20 |
-| 22 | Elixir x5 | 300 | 30 |
-| 23 | Riverboat Rhythm x1 | 10,000 | 1 |
-| 24 | Riverboat Cutlass x1 | 20,000 | 1 |
-| 25 | Quickstep Heart x1 | 25,000 | 1 |
-| 26 | Lionmane Saber x1 | 15,000 | 1 |
-| 27 | Pridebound Greatblade x1 | 25,000 | 1 |
-| 28 | Little Hum of Hope x1 | 15,000 | 1 |
-| 29 | Honeycomb Bonnet x1 | 25,000 | 1 |
-| 30 | Whiffle Hen Feather x1 | 15,000 | 1 |
-| 31 | Old Salt's Brawn x1 | 25,000 | 1 |
-| 32 | Commander's Field Ring x1 | 15,000 | 1 |
-| 33 | Veteran's Combat Drills x1 | 25,000 | 1 |
-| 34 | Shadow Katana x1 | 15,000 | 1 |
-| 35 | Night Ops Armor x1 | 25,000 | 1 |
-| 36 | Lionguard Plating x1 | 15,000 | 1 |
-| 37 | Blazing Sword x1 | 25,000 | 1 |
-| 38 | Scarlett's Crossbow x1 | 15,000 | 1 |
-| 39 | Scarlet Field Coat x1 | 25,000 | 1 |
-| 40 | Swagger Stick Blade x1 | 15,000 | 1 |
-| 41 | Drill Instructor's Wings x1 | 25,000 | 1 |
+| 3 | Popeye's Shard x10 | 2,000 | 25 |
+| 4 | Snake Eyes's Shard x10 | 2,000 | 25 |
+| 5 | Scarlett's Shard x10 | 2,000 | 25 |
+| 6 | Imperial Shield Wilhelm Fragment x10 | 2,000 | 25 |
+| 7 | Winged Officer Celeste Fragment x10 | 2,000 | 25 |
+| 8 | Transcension Pearl x1 | 20,000 | 3 |
+| 9 | Super Trust Moogle x1 | 15,000 | 2 |
+| 10 | Trust Moogle (10% All) x1 | 3,000 | 10 |
+| 11 | Trust Moogle (5% All) x1 | 1,500 | 10 |
+| 12 | King Tough Pot x1 | 1,500 | 10 |
+| 13 | King Magi Pot x1 | 1,500 | 10 |
+| 14 | King Power Pot x1 | 1,500 | 10 |
+| 15 | King Shield Pot x1 | 1,500 | 10 |
+| 16 | King Smart Pot x1 | 1,500 | 10 |
+| 17 | King Soul Pot x1 | 1,500 | 10 |
+| 18 | King Burst Pot x1 | 1,500 | 10 |
+| 19 | King Metal Minituar x5 | 2,000 | 10 |
+| 20 | Star Quartz x10 | 1,000 | 20 |
+| 21 | Elixir x5 | 300 | 30 |
+| 22 | Riverboat Rhythm x1 | 10,000 | 1 |
+| 23 | Riverboat Cutlass x1 | 20,000 | 1 |
+| 24 | Quickstep Heart x1 | 25,000 | 1 |
+| 25 | Lionmane Saber x1 | 15,000 | 1 |
+| 26 | Pridebound Greatblade x1 | 25,000 | 1 |
+| 27 | Whiffle Hen Feather x1 | 15,000 | 1 |
+| 28 | Old Salt's Brawn x1 | 25,000 | 1 |
+| 29 | Commander's Field Ring x1 | 15,000 | 1 |
+| 30 | Veteran's Combat Drills x1 | 25,000 | 1 |
+| 31 | Shadow Katana x1 | 15,000 | 1 |
+| 32 | Night Ops Armor x1 | 25,000 | 1 |
+| 33 | Lionguard Plating x1 | 15,000 | 1 |
+| 34 | Blazing Sword x1 | 25,000 | 1 |
+| 35 | Scarlett's Crossbow x1 | 15,000 | 1 |
+| 36 | Scarlet Field Coat x1 | 25,000 | 1 |
+| 37 | Swagger Stick Blade x1 | 15,000 | 1 |
+| 38 | Drill Instructor's Wings x1 | 25,000 | 1 |
 
 Buy limits never reset (permanent event). Buying every slot out costs 1,066,500 coins.
 
-Shard items used: Mickey's Shard 776000304, Lion-O's Shard 776000204, Pooh's Shard 776000404, Popeye's Shard 776000504, Snake Eyes's Shard 776000704, Scarlett's Shard 776000904. Voltron and Duke use the real Imperial Shield Wilhelm Fragment 310001250, and Sgt. Slaughter uses the real Winged Officer Celeste Fragment 310001210, so those two fragments stand in for their shards.
+Shard items used: Mickey's Shard 776000304, Lion-O's Shard 776000204, Popeye's Shard 776000504, Snake Eyes's Shard 776000704, Scarlett's Shard 776000904. Voltron and Duke use the real Imperial Shield Wilhelm Fragment 310001250, and Sgt. Slaughter uses the real Winged Officer Celeste Fragment 310001210, so those two fragments stand in for their shards.
 
 ## 7. Raid banner art
 
