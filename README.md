@@ -103,12 +103,6 @@ Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace
 
 <sub>The two animations are drawn from the Vision Pack's own battle sprite files on an FFBE battle background. They are not a phone screen recording. The pixel art is made for this project.</sub>
 
-**New in the latest Vision Pack: unit list icons on pedestals**
-
-<img src="docs/images/23-unit-list-icons-on-pedestals.png" alt="Unit list icons standing on pedestals" width="760">
-
-<sub>The new units' icons in the unit list, each standing on a pedestal.</sub>
-
 **New in the latest Vision Pack: units stand on their podium**
 
 <img src="docs/images/24-units-standing-on-their-podium.png" alt="Units standing with their feet on the podium" width="760">
