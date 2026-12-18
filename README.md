@@ -182,7 +182,7 @@ The newest Vision Pack also adds more Visions and the Serpent & Skull Raid. You 
 
 ### More Visions, Banners and Events
 
-The newest Vision Pack has 76 Visions, 78 summon banners and 25 Vision events and raids.
+Here is art for the new Visions, summon banners and event tiles added in the newest Vision Pack.
 
 **New Vision summon art**
 
