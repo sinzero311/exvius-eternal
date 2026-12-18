@@ -27,6 +27,7 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 2. [See the new units in action](#2-see-the-new-units-in-action)
    - [Summon Banners](#summon-banners)
    - [Public Domain Cartoons](#public-domain-cartoons)
+   - [More Visions, Banners and Events](#more-visions-banners-and-events)
 3. [What you need](#3-what-you-need)
 4. [Download the APK](#4-download-the-apk)
 5. [Allow installs from unknown sources](#5-allow-installs-from-unknown-sources)
@@ -178,6 +179,34 @@ Steamboat Mickey, Steamboat Pete and Popeye use their 1928–1929 classic design
 <img src="docs/images/21-steamboat-pete-event-tiles-redesigned.png" alt="Redesigned event tiles: Steamboat Showdown, Riverboat Rumble, Clash of Wills: Steamboat Pete and Steamboat Pete Raid" width="480">
 
 The newest Vision Pack also adds more Visions and the Serpent & Skull Raid. You can see art for the rest of the Visions in the [Assets folder](https://github.com/sinzero311/exvius-eternal/tree/main/Assets).
+
+### More Visions, Banners and Events
+
+The newest Vision Pack has 76 Visions, 78 summon banners and 25 Vision events and raids.
+
+**New Vision summon art**
+
+<img src="docs/images/35-new-visions-pinky-he-man-fraggle-rock.png" alt="Summon art for Pinky and the Brain, He-Man, Skeletor, She-Ra, Cobra Commander, Beavis, Butt-Head and the Fraggle Rock Visions" width="760">
+
+<img src="docs/images/36-new-visions-mask-exosquad-cartoon-favorites-tmnt.png" alt="Summon art for the M.A.S.K., Exosquad, Samurai Jack, Courage, Johnny Bravo, Space Ghost and Teenage Mutant Ninja Turtles Visions" width="760">
+
+<img src="docs/images/37-new-visions-jem-golden-girls-thundercats.png" alt="Summon art for Jem, The Golden Girls, Cheetara and Panthro" width="760">
+
+<img src="docs/images/38-new-visions-wrestling-legends.png" alt="Summon art for the wrestling legend Visions" width="760">
+
+**New summon banners**
+
+<img src="docs/images/30-new-summon-banners-serpent-skull-and-fraggle-rock.png" alt="Summon banners for the Serpent & Skull Raid coin summon and the Fraggle Rock Visions" width="760">
+
+<img src="docs/images/31-new-summon-banners-mask-exosquad-and-cartoon-favorites.png" alt="Summon banners for the M.A.S.K., Exosquad, Samurai Jack, The Scotsman, Courage, Johnny Bravo, Carl and Space Ghost Visions" width="760">
+
+<img src="docs/images/32-new-summon-banners-tmnt-jem-golden-girls-thundercats.png" alt="Summon banners for the Teenage Mutant Ninja Turtles, Casey Jones, Jem, The Golden Girls, Cheetara and Panthro Visions" width="760">
+
+<img src="docs/images/33-new-summon-banners-wrestling-legends.png" alt="Summon banners for the wrestling legend Visions" width="760">
+
+**New event tiles**
+
+<img src="docs/images/34-new-vision-event-tiles.png" alt="Event tiles for the Serpent & Skull Raid and the new boss events" width="760">
 
 ## 3. What you need
 
