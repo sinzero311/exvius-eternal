@@ -208,6 +208,16 @@ Here is art for the new Visions, summon banners and event tiles added in the new
 
 <img src="docs/images/34-new-vision-event-tiles.png" alt="Event tiles for the Serpent & Skull Raid and the new boss events" width="760">
 
+**Latest Vision Pack previews: franchise summon banners, Vision Cards and podium alignment**
+
+<img src="docs/images/vision-pack-banners.png" alt="The combined franchise summon banners, including GI Joe, Thundercats, Masters of the Universe, Teenage Mutant Ninja Turtles, The Smurfs, Rescue Rangers, Looney Tunes, Hanna-Barbera Classics, Fraggle Rock, The Snorks, Wrestling Legends, Golden Girls, Exosquad, Cartoon Network, M.A.S.K. and Dino-Riders, The Tick, Beavis and Butt-Head, Public Domain Classics and Saturday Morning Favorites, plus the Serpent &amp; Skull Raid coin summon" width="760">
+
+<img src="docs/images/vision-pack-cards.png" alt="Upgraded Vision Cards for Beavis, Dale, Lion-O, Hulk Hogan, Bugs Bunny, Leonardo, He-Man, Duke, Popeye, Steamboat Mickey and Papa Smurf" width="640">
+
+<img src="docs/images/vision-pack-units.png" alt="Enhance Units podium alignment check: Beavis, Dale, Leonardo, Michelangelo, Steamboat Mickey, Gadget Hackwrench, Yogi Bear, Hulk Hogan, Macho Man Randy Savage, Lion-O and Bugs Bunny standing on their podiums" width="640">
+
+<sub>The combined franchise summon banners with the Serpent &amp; Skull Raid coin summon, a sample of the upgraded Vision Cards, and the podium alignment check for the custom units.</sub>
+
 ## 3. What you need
 
 - An **Android phone or tablet** with **Android 7.0 or newer**.
