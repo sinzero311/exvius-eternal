@@ -109,6 +109,9 @@ Take your time. Every screen you will see is described below, so you always know
 > [!NOTE]
 > **Only one Vision Pack can be installed at a time.** Pick **Vision Pack.zip** (the huge one) **or** **Sinzero Showcase Pack.zip**. If you install one and later install the other, the new one **replaces** the one you had. For everything in one pack, use **Vision Pack.zip**.
 
+> [!NOTE]
+> **GitHub changes the spaces in file names to dots.** On the release page the files appear as **Exvius.Eternal.u37.apk**, **Vision.Pack.zip** and **Sinzero.Showcase.Pack.zip**. They are exactly the same files. When they download, your phone may keep the dots or show spaces again. Either way, pick the file whose name starts with **Exvius.Eternal** (the game) or **Vision.Pack** (the pack).
+
 Where the files go: your phone's **Download** (or **Downloads**) folder.
 
 ---
