@@ -26,6 +26,10 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 
 — sinzero311
 
+Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for building **Exvius Offline** and sharing it with the community — Exvius Eternal wouldn't exist without his work!
+
+☕ **Want to support the project?** Optional tips are always appreciated on **[Ko-fi (ko-fi.com/sinzero311)](https://ko-fi.com/sinzero311)**.
+
 
 ## Contents
 
@@ -78,7 +82,6 @@ Take your time. Every screen you will see is described below, so you always know
 - A **64-bit ARM (arm64)** device. Almost every phone from the last several years is.
 - About **30 GB of free space**. On first launch the game downloads about 25 GB of game data, and the Vision Pack needs a little more room.
 - **Wi-Fi** for the first download. Keep the phone plugged in while it runs.
-- A **GitHub account that can open this repository**, if the repository is private. If a link below shows "404" or "Page not found", sign in to GitHub first.
 
 **Already have an older Exvius Eternal (or the old "Exvius Ultimate") installed?**
 
@@ -97,7 +100,8 @@ Take your time. Every screen you will see is described below, so you always know
    | File | Size | What it is |
    | --- | --- | --- |
    | **Exvius Eternal (u37).apk** | about 41 MB | **The game.** Everyone needs this. |
-   | **Vision Pack.zip** | about 204 MB | **The huge custom Vision Pack**: hundreds of new Vision units, summon banners, Vision Cards, raids and events. |
+   | **Christmas Mega Vision Pack.zip** | about 216 MB | **Recommended — the all-in-one Christmas Mega Pack**: everything in Vision Pack plus Sinzero & White Knight, upgraded Vision Cards & banners, Clash of Wills: Ascended Liquid Metal Dark Overlord, Siege of Castle Grayskull (Skeletor), and the 5-stage Final Battle. |
+| **Vision Pack.zip** | about 204 MB | *Previous mega pack* (use **Christmas Mega Vision Pack.zip** above for the newest content). |
    | **Sinzero Showcase Pack.zip** | about 10 MB | *Optional.* A smaller standalone showcase pack with Sinzero the Not So Benevolent, the White Knight, their shared summon banner and a Clash of Wills boss event. |
 
 4. If Chrome says *"This type of file can harm your device"*, that's normal for any app that isn't from the Play Store. Tap **Download anyway**.
@@ -657,7 +661,7 @@ No signing keys are included. An APK signed with a different key can't update an
 
 ## 10. Credits
 
-- **[Elvlin](https://github.com/Elvlin/exvius-offline)** for Exvius Offline, the base game and all the work behind it. Thank you!
+- **[Elvlin](https://github.com/Elvlin/exvius-offline)** for Exvius Offline, the base game, and all the incredible work behind it. Massive thank you!
 - **Exvius Eternal, Vision Maker and Exvius Save Forge:** sinzero311, built with the help of Grok Bots.
 - Final Fantasy Brave Exvius game art and data: © SQUARE ENIX.
 - Steamboat Mickey and Pete (1928) and Popeye are used in their original designs, which are in the public domain in the US.
