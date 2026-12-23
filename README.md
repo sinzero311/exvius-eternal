@@ -13,6 +13,11 @@
   <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis and Butt-Head against Steamboat Pete, then Beavis Brave Shifts into the Great Cornholio" width="560">
 </p>
 
+<p align="center">
+  <b>Current version: u37.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/latest">Latest Release page</a>.<br>
+  New here? Start with <a href="#start-here-install-everything-in-3-parts">Start Here</a>. It walks you through every tap.
+</p>
+
 ## A note from me
 
 After creating https://visions-of-lapis.pages.dev/  A FULL FF Resonance Guide, Walkthrough, Bestiary, Quiz etc. After using a single Grok Bot, at the Super Grok Subscription level., and working WITH one for 50 to 70 hours to make and maintain that entire site (offline and apk versions too) I ran across Elvlin's Exvius Offline. With all the ideas I have for Exvius Eternal I've ran straight through usage to the Ultra sub level 😆 I'm now up to 4 Grok Bots working around the clock pretty much. I have Ehlers Danlos Syndrome along with several other chronic health conditions, so I like to work on this on days I can😁
@@ -21,30 +26,300 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 
 — sinzero311
 
+
 ## Contents
+
+**Installing and playing (start here)**
+
+- [Start Here: install everything in 3 parts](#start-here-install-everything-in-3-parts)
+- [Before You Start](#before-you-start)
+- [Part 1: Download the files on your Android phone](#part-1-download-the-files-on-your-android-phone)
+- [Part 2: Install Exvius Eternal](#part-2-install-exvius-eternal)
+- [First launch: the big data download](#first-launch-the-big-data-download)
+- [Part 3: Install the Vision Pack through the Extras menu](#part-3-install-the-vision-pack-through-the-extras-menu)
+- [Part 4: The Extras menu, battle speed, Supply Drop and controller](#part-4-the-extras-menu-battle-speed-supply-drop-and-controller)
+- [Part 5: Troubleshooting and FAQ](#part-5-troubleshooting-and-faq)
+
+**More about the game**
 
 1. [What it is and what's new](#1-what-it-is-and-whats-new)
 2. [See the new units in action](#2-see-the-new-units-in-action)
-   - [Summon Banners](#summon-banners)
-   - [Public Domain Cartoons](#public-domain-cartoons)
-   - [More Visions, Banners and Events](#more-visions-banners-and-events)
-3. [What you need](#3-what-you-need)
-4. [Download the APK](#4-download-the-apk)
-5. [Allow installs from unknown sources](#5-allow-installs-from-unknown-sources)
-6. [Install the app](#6-install-the-app)
-7. [First launch](#7-first-launch)
-8. [Extras: battle speed, Lapis and Whale Mode](#8-extras-battle-speed-lapis-and-whale-mode)
-9. [Install or update a Vision Pack](#9-install-or-update-a-vision-pack)
-10. [Remove a Vision Pack](#10-remove-a-vision-pack)
-11. [Back up your save and move to a new phone](#11-back-up-your-save-and-move-to-a-new-phone)
-12. [Edit your save with Exvius Save Forge](#12-edit-your-save-with-exvius-save-forge)
-13. [Make your own unit with Vision Maker](#13-make-your-own-unit-with-vision-maker)
-14. [Play on a Windows PC (LDPlayer 14)](#14-play-on-a-windows-pc-ldplayer-14)
-15. [Update to a new version without losing progress](#15-update-to-a-new-version-without-losing-progress)
-16. [Troubleshooting and FAQ](#16-troubleshooting-and-faq)
-17. [What's in this repository](#17-whats-in-this-repository)
-18. [Credits](#18-credits)
-19. [Disclaimer](#19-disclaimer)
+3. [Remove a Vision Pack](#3-remove-a-vision-pack)
+4. [Back up your save and move to a new phone](#4-back-up-your-save-and-move-to-a-new-phone)
+5. [Edit your save with Exvius Save Forge](#5-edit-your-save-with-exvius-save-forge)
+6. [Make your own unit with Vision Maker](#6-make-your-own-unit-with-vision-maker)
+7. [Play on a Windows PC (LDPlayer 14)](#7-play-on-a-windows-pc-ldplayer-14)
+8. [Update to a new version without losing progress](#8-update-to-a-new-version-without-losing-progress)
+9. [What's in this repository](#9-whats-in-this-repository)
+10. [Credits](#10-credits)
+11. [Disclaimer](#11-disclaimer)
+
+---
+
+# Start Here: install everything in 3 parts
+
+You only need **3 things**, and you do them **in this order**:
+
+| Step | What you do | How long it takes |
+| --- | --- | --- |
+| **Part 1** | Download the game (**.apk**) and the **Vision Pack.zip** onto your phone. | A few minutes |
+| **Part 2** | Install the game, open it, and let it download its game data the first time. | The data download is about 25 GB, so give it a while on Wi-Fi |
+| **Part 3** | On the title screen, tap **Extras** → **Install a pack**, pick **Vision Pack.zip**, then close and reopen the game. | 1 to 2 minutes |
+
+Take your time. Every screen you will see is described below, so you always know what comes next.
+
+---
+
+## Before You Start
+
+**What you need**
+
+- An **Android phone or tablet** with **Android 7.0 or newer**.
+- A **64-bit ARM (arm64)** device. Almost every phone from the last several years is.
+- About **30 GB of free space**. On first launch the game downloads about 25 GB of game data, and the Vision Pack needs a little more room.
+- **Wi-Fi** for the first download. Keep the phone plugged in while it runs.
+- A **GitHub account that can open this repository**, if the repository is private. If a link below shows "404" or "Page not found", sign in to GitHub first.
+
+**Already have an older Exvius Eternal (or the old "Exvius Ultimate") installed?**
+
+- **To keep your progress:** do **not** uninstall. Just download the new .apk and install it on top. Android will say **Update**, and your save and game data stay. See [section 8](#8-update-to-a-new-version-without-losing-progress).
+- **To start completely fresh:** first back up your save if you want to keep it (see [section 4](#4-back-up-your-save-and-move-to-a-new-phone), or use [Exvius Save Forge](https://github.com/sinzero311/exvius-save-forge)). Then press and hold the **Exvius Eternal** icon → **Uninstall** → **Uninstall**. Uninstalling deletes the save **and** the 25 GB of game data, so the next first launch downloads it all again.
+- Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace it and does not touch its save.
+
+---
+
+## Part 1: Download the files on your Android phone
+
+1. On your phone, open this link in Chrome: **[Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest)**
+2. Scroll down to the **Assets** list at the bottom of the release. (If you don't see it, tap the small triangle or the word **Assets** to open it.)
+3. Tap these files, one at a time:
+
+   | File | Size | What it is |
+   | --- | --- | --- |
+   | **Exvius Eternal (u37).apk** | about 41 MB | **The game.** Everyone needs this. |
+   | **Vision Pack.zip** | about 204 MB | **The huge custom Vision Pack**: hundreds of new Vision units, summon banners, Vision Cards, raids and events. |
+   | **Sinzero Showcase Pack.zip** | about 10 MB | *Optional.* A smaller standalone showcase pack with Sinzero the Not So Benevolent, the White Knight, their shared summon banner and a Clash of Wills boss event. |
+
+4. If Chrome says *"This type of file can harm your device"*, that's normal for any app that isn't from the Play Store. Tap **Download anyway**.
+5. Wait until each download says it is finished.
+
+> [!IMPORTANT]
+> **Do NOT unzip Vision Pack.zip or Sinzero Showcase Pack.zip.** Leave them exactly as they are, as **.zip** files, in your **Downloads** folder. The game opens the .zip itself.
+
+> [!NOTE]
+> **Only one Vision Pack can be installed at a time.** Pick **Vision Pack.zip** (the huge one) **or** **Sinzero Showcase Pack.zip**. If you install one and later install the other, the new one **replaces** the one you had. For everything in one pack, use **Vision Pack.zip**.
+
+Where the files go: your phone's **Download** (or **Downloads**) folder.
+
+---
+
+## Part 2: Install Exvius Eternal
+
+1. Open your phone's **My Files** app (Samsung) or **Files** app, and tap **Downloads** (it may say **Download**).
+2. Tap **Exvius Eternal (u37).apk**.
+3. **If Android says** *"For your security, your phone isn't allowed to install unknown apps from this source"*:
+   1. Tap **Settings**.
+   2. Turn **Allow from this source** **ON**.
+   3. Tap the **Back** arrow. You return to the install screen.
+4. Tap **Install**.
+5. **If Google Play Protect pops up** with *"Unsafe app blocked"*, *"Unknown developer"* or *"App blocked to protect your device"*:
+   1. Tap **More details**.
+   2. Tap **Install anyway**.
+
+   This warning appears because Exvius Eternal is a fan-made app that isn't on the Google Play Store, so Play Protect has never seen it before. Only install the APK from this repository's Releases page.
+6. Wait for **App installed**, then tap **Open**.
+
+The app is called **Exvius Eternal**.
+
+### First launch: the big data download
+
+1. You'll see the start screen with the EXVIUS ETERNAL logo.
+2. **The first time only, the game downloads its data** (about 25 GB). Stay on Wi-Fi and keep the phone plugged in. If the download stops, just open the app again and it carries on.
+3. If Android asks for a permission, allow it.
+4. If you see a card that says **Preparing…** (*"Getting your save and Vision pack ready. The game opens by itself in a moment."*), don't tap anything. It opens by itself.
+5. You land on the **title screen**: the picture with the game's logo. Wait a few seconds for the built-in local server to finish starting.
+6. Look at the **top right corner**. You should see the **Extras** button, with a small round **×** just to its left. **Extras only shows on the title screen**, before you tap the screen to start playing.
+
+Now go to Part 3.
+
+---
+
+## Part 3: Install the Vision Pack through the Extras menu
+
+1. **Check:** **Vision Pack.zip** is in your **Downloads** folder and is still a **.zip** file (not unzipped).
+2. Open **Exvius Eternal** and wait for the **title screen**. Don't tap the middle of the screen yet.
+3. Tap **Extras** (top right). The **Game Settings** panel opens.
+4. Scroll down to the **VISION CREATION STATION** section.
+5. Tap **Install a pack**. The **Install a pack** screen opens.
+
+   <img src="docs/images/16-install-a-pack-screen.png" alt="The Install a pack screen" width="300">
+
+6. Tap the orange **Choose the pack file** button. (If a pack is already installed, this button says **Choose a different pack** instead.)
+7. Android's file picker opens, usually already in **Downloads**. If it isn't:
+   1. Tap the **☰** menu (three lines) in the top left.
+   2. Tap **Downloads**.
+8. Tap **Vision Pack.zip**.
+9. **Wait patiently.** The screen says **Installing…** (*"Checking the pack and getting it ready. This can take up to a minute the first time. Please keep this screen open."*). Because **Vision Pack.zip** is about 204 MB, it can take **30 to 90 seconds** depending on your phone. **Don't close the app** while it works.
+
+   <img src="docs/images/17-installing-card.png" alt="The Installing card" width="420">
+
+10. **If a WARNING card called "Switch to a different pack" appears,** you already had a pack installed. Read it before tapping. **Keep my current pack** changes nothing. **Switch anyway** replaces the old pack with the new one (a copy of your save is made first).
+11. When it's done, you'll see **ALL SET** and **Pack installed**, with *"Added to your game: …"* and *"Close the game completely and open it again to see your units."*
+12. Tap **Close the game now**. The game closes.
+13. **Open Exvius Eternal again** from your app list. If it didn't fully close, swipe it away from your recent apps first, then open it again.
+14. If you see **Preparing…**, wait for it to finish. Then tap the title screen to enter the game. Your custom summon banners, units, Vision Cards and events are now in the game!
+
+**How to check it worked**
+
+1. On the title screen, tap **Extras** and scroll to **VISION CREATION STATION**. It should say **"Pack active: …"**.
+2. Tap **Install a pack**, then **See what happened**. The log shows what the pack added.
+
+**Optional: the Sinzero Showcase Pack.** Install **Sinzero Showcase Pack.zip** exactly the same way (steps 3 to 13). Remember it **replaces** the huge Vision Pack if that one is installed.
+
+---
+
+## Part 4: The Extras menu, battle speed, Supply Drop and controller
+
+### The Extras menu
+
+Tap **Extras** on the title screen. The **Game Settings** panel opens, from top to bottom:
+
+| What you see | What it does | Starts as |
+| --- | --- | --- |
+| **BATTLE SPEED**: *"Fast-forward: 1x or 3x"* | Nothing to switch on here. In a battle, tap the game's own fast-forward (arrows) button. **1 arrow = normal (1x)**, **2 arrows = 3x**. Tap again to go back to normal. | n/a |
+| **Infinite Lapis & Gil** | *"Fills your Lapis and Gil to the top every time the game opens."* | **Off** |
+| **Full Whale Mode** | Opens its own screen where you choose what Whale gives you (units, levels, espers, materia, equipment and Vision Cards, items, and more). It never skips or unlocks story progress, and turning it off takes nothing away. The **WHAT WHALE GIVES** switches all start **On**, with **All on** / **All off** buttons and **Apply Whale (restarts the game)**. | **Off** |
+| **Apply now (restarts the game)** | Applies Infinite Lapis & Gil or Full Whale Mode with a quick restart. The game closes and opens again by itself. Don't tap anything while it restarts. | n/a |
+| **CONTROLLER**: **Controller Support (PS5 / Gamepad)** | Turns the gamepad controls below on or off. | **On** |
+| **VISION CREATION STATION** | Shows which pack is installed, with the **Open the creator** and **Install a pack** buttons. | **No pack installed** |
+| **Done** | Closes the panel. | n/a |
+| **Hide Extras (until restart)** | Hides the **Extras** button until the next time you start the game. The small **×** next to **Extras** does the same thing. | n/a |
+
+### Eternal Supply Drop
+
+Once a day, on the title screen, the **ETERNAL SUPPLY DROP** appears. It's a daily bundle you can buy with in-game money only: **420 Gil** or **311 Lapis** (you pick one). A brand-new game starts with exactly 420 Gil and 311 Lapis, so you can buy the first one right away. It never blocks play. Tap **Close** to skip it.
+
+### PS5 DualSense / Bluetooth gamepad
+
+Pair your controller with your phone over Bluetooth (or plug it in by USB). Make sure **Controller Support (PS5 / Gamepad)** is on in **Extras**. The controller starts in **Battle Mode**. Other Android gamepads use the same buttons.
+
+**Battle Mode**
+
+| Button | What it does |
+| --- | --- |
+| **L1** | Send **Unit 1** (top left) |
+| **□** (Square) | Send **Unit 2** (middle left) |
+| **✕** (Cross) | Send **Unit 3** (bottom left) |
+| **R1** | Send **Unit 4** (top right) |
+| **△** (Triangle) | Send **Unit 5** (middle right) |
+| **○** (Circle) | Send **Unit 6** (bottom right) |
+| Two send buttons held together | Both units are pressed at the same time, for **Spark Chains** |
+| **L2** | **Repeat** |
+| **R2** | **Reload** (reset) |
+| **D-Pad Left** | **Auto** |
+| **D-Pad Right** | Switch battle speed **1x / 3x** |
+| **D-Pad Up / Down** or **Right Stick** up / down | Scroll up and down (for example, a unit's ability list) |
+| **Options** | Switch between **Battle Mode** and **Menu Mode** |
+| **Share / Create** | Show or hide the one-line button guide on screen |
+
+**Menu Mode**
+
+| Button | What it does |
+| --- | --- |
+| **Left Stick** | Move the pointer |
+| **✕** (Cross) | Tap |
+| **○** (Circle) | Back |
+| **L2** | Move the pointer to the center |
+| **D-Pad** or **Right Stick** | Swipe |
+| **Options** | Switch back to **Battle Mode** |
+
+Touching the screen with your finger hides the controller pointer. It stays off when no controller is connected.
+
+---
+
+## Part 5: Troubleshooting and FAQ
+
+<details>
+<summary><b>"App not installed" or "package conflicts with an existing package"</b></summary>
+
+The phone already has a copy of the app that was signed with a different key, or the download is damaged.
+
+1. Download **Exvius Eternal (u37).apk** again from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest) and check the download finished.
+2. If it still fails and you want to keep your progress, **export your save first** ([section 4](#4-back-up-your-save-and-move-to-a-new-phone)).
+3. Uninstall the older Exvius Eternal (press and hold its icon → **Uninstall**), then install the new APK again.
+</details>
+
+<details>
+<summary><b>I can't find Vision Pack.zip in the file picker</b></summary>
+
+1. Tap the **☰** menu in the picker, then **Downloads**. Also look under **Chrome** downloads if you used Chrome.
+2. Open **My Files** → **Downloads** and check the file is there and finished downloading (about 204 MB).
+3. Make sure it is still a **.zip**. If your phone unzipped it into a folder, download **Vision Pack.zip** again and don't open it.
+4. If the name ends in "(1)", like "Vision Pack (1).zip", that's fine. Pick that one.
+</details>
+
+<details>
+<summary><b>My custom units, banners or events aren't showing after I installed the pack</b></summary>
+
+1. **Close the game completely and open it again.** Swipe it away from recent apps, then open it. The game only loads the pack when it starts.
+2. Make sure the first 25 GB data download is finished. A pack waits until it is.
+3. On the title screen, tap **Extras** → **VISION CREATION STATION**. It should say **"Pack active: …"**.
+4. Vision events are in the Vortex under the **Vision Events** tile.
+</details>
+
+<details>
+<summary><b>The phone closed the game while it said "Installing…"</b></summary>
+
+Just open the game again. It finishes or repairs the install by itself.
+</details>
+
+<details>
+<summary><b>It says "This Vision Pack needs a newer Exvius Eternal"</b></summary>
+
+The pack was made for a newer version of the app. Install the newest APK from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest) (see [section 8](#8-update-to-a-new-version-without-losing-progress)), then install the pack again.
+</details>
+
+<details>
+<summary><b>Where did the Extras button go?</b></summary>
+
+It only shows on the **title screen**, before you tap to start. If you tapped **Hide Extras (until restart)** or the small **×**, close the game completely and open it again, and **Extras** comes back.
+</details>
+
+<details>
+<summary><b>The game says "isn't responding" on the title screen</b></summary>
+
+Tap **Wait**, or close the game and open it again. If you see *"Exvius Eternal is still setting up. Close the game and open it again to finish."*, do exactly that.
+</details>
+
+<details>
+<summary><b>Can I install two Vision Packs at once?</b></summary>
+
+No, one at a time. A single pack can hold many units, banners and events. Installing another pack replaces the first, and the game warns you first if your save owns things from the current pack.
+</details>
+
+<details>
+<summary><b>How do I back up or edit my save?</b></summary>
+
+Back it up with the game's **Manage saves** → **Export save** ([section 4](#4-back-up-your-save-and-move-to-a-new-phone)). To edit it, use **[Exvius Save Forge](https://github.com/sinzero311/exvius-save-forge)** ([section 5](#5-edit-your-save-with-exvius-save-forge)).
+</details>
+
+<details>
+<summary><b>Does Whale Mode skip the story?</b></summary>
+
+No. It never skips or unlocks story progress, and turning it off takes nothing away.
+</details>
+
+<details>
+<summary><b>Is my save safe?</b></summary>
+
+The app backs up your save before top-ups and before installing, switching or removing a pack, and keeps the last 5 copies of each slot. Still, export your save now and then and keep a copy off the phone.
+</details>
+
+<details>
+<summary><b>A link shows "404" or "Page not found"</b></summary>
+
+If this repository is private, only GitHub accounts that have been given access can open it and its downloads. Sign in to GitHub with an account that has access, then try the link again.
+</details>
 
 ---
 
@@ -56,12 +331,15 @@ Exvius Eternal is its own Android app. It is built on Elvlin's Exvius Offline (v
 - **Vision Packs.** A Vision Pack is one .zip file. You install it from the title screen, and you can remove it again. The loader only adds its own rows and keeps a copy of every game file before it changes it.
 - **Brave Shift and Duo units.** Some Visions can Brave Shift into another form in battle, and one is a Duo unit. See [Brave Shift and Duo Visions](#brave-shift-and-duo-visions) below.
 - **Raids: the Steamboat Pete raid and the Serpent & Skull Raid.** The Steamboat Pete raid is an event with its own Pete Raid Coins, a coin summon and a coin exchange shop. There is also a Clash of Wills and other Steamboat Pete events. Vision events show in the Vortex under the **Vision Events** tile.
-- **Battle speed 1x / 3x / 5x.** The game's own fast-forward button in battle now goes up to 5x.
+- **Battle speed 1x / 3x.** The game's own fast-forward button in battle switches between normal speed and 3x.
 - **Infinite Lapis & Gil and Full Whale Mode**, switched on from **Extras** on the title screen. Whale Mode never skips or unlocks story progress.
+- **Runs offline with a built-in local server**, so there is no online account or internet connection needed after the first data download.
+- **PS5 DualSense / gamepad support** in battle and menus (see [Part 4](#part-4-the-extras-menu-battle-speed-supply-drop-and-controller)).
 - **Vision Maker**, a separate app for Windows and Android, lets you build your own unit from your own picture and turn it into a Vision Pack.
 - **Exvius Save Forge**, a separate picture-based save editor, works with the saves this game exports.
 
 Exvius Eternal installs **next to** Elvlin's Exvius Offline. It does not replace it and does not touch its save.
+
 
 ## 2. See the new units in action
 
@@ -218,118 +496,7 @@ Here is art for the new Visions, summon banners and event tiles added in the new
 
 <sub>The combined franchise summon banners with the Serpent &amp; Skull Raid coin summon, a sample of the upgraded Vision Cards, and the podium alignment check for the custom units.</sub>
 
-## 3. What you need
-
-- An **Android phone or tablet** with **Android 7.0 or newer**.
-- A **64-bit ARM (arm64)** device. Almost every phone from the last several years is. The game's engine is ARM 64-bit only, so it will not run on older 32-bit phones.
-- About **30 GB of free space**. On first launch the game downloads about 25 GB of game data. If you also have Elvlin's Exvius Offline, it keeps its own separate copy, so you need room for both.
-- **Wi-Fi** for that first download. Keep the phone plugged in while it runs.
-
-## 4. Download the APK
-
-1. On your phone, open the **[Releases](https://github.com/sinzero311/exvius-eternal/releases)** page.
-2. Under the newest release, open **Assets** and tap the **.apk** file (for example **Exvius.Eternal.u22.apk**).
-3. Chrome may warn that this type of file can harm your device. That's normal for any app that isn't from the Play Store. Tap **Download anyway**.
-4. When it finishes, the file is in your phone's **Download** folder.
-
-> [!NOTE]
-> Right now the Releases page has the game APK only. The Vision Pack and Vision Maker downloads aren't posted there yet.
-
-## 5. Allow installs from unknown sources
-
-Android only installs apps from the Play Store until you allow one other app to install them. You only do this once.
-
-1. Open your phone's **Files** app (on Samsung: **My Files**) and go to **Download**.
-2. Tap the .apk file.
-3. If Android says your phone isn't allowed to install unknown apps from this source, tap **Settings**.
-4. Turn on **Allow from this source**, then tap Back. You're returned to the install screen.
-
-<details>
-<summary><b>Google Play Protect says it doesn't recognize or can't scan the app</b></summary>
-
-Exvius Eternal is not on the Play Store, so Google Play Protect has never seen it. It may show a warning, or offer to send the app for a scan.
-
-- If you see **Install anyway**, tap it. On some phones you tap **More details** first.
-- If it asks to scan the app, you can let it scan or skip the scan. Either way you can still install.
-
-If you'd rather not see these warnings, you can only get the app from this repository's Releases page. Never install a copy of the APK from somewhere else.
-</details>
-
-## 6. Install the app
-
-1. Tap **Install**.
-2. Wait for **App installed**, then tap **Open** (or tap Done and open it later from your app list).
-3. The app is called **Exvius Eternal**. Its icon is silver **EXVIUS ETERNAL** lettering with the red FFBE crystal.
-
-**Can it sit next to my other FFBE apps?**
-
-- **Elvlin's Exvius Offline:** yes. They are separate apps with separate saves and separate game data.
-- **An older Exvius Eternal, or the old "Exvius Ultimate" test builds:** they are the same app. Android shows **Update** instead of Install, and your save stays. See [section 15](#15-update-to-a-new-version-without-losing-progress).
-
-## 7. First launch
-
-1. Open **Exvius Eternal**. You'll see the start screen with the EXVIUS ETERNAL logo.
-2. **The game downloads its data the first time.** It's about 25 GB, so this takes a while. Stay on Wi-Fi and keep the phone plugged in. If the download stops, just open the app again and it carries on.
-3. **The Preparing card.** When the game has something to set up first (a Vision Pack, a Whale top-up or a save check), you'll see a card that says **Preparing…** with *"Getting your save and Vision pack ready. The game opens by itself in a moment."* Don't tap anything. The game opens by itself.
-4. You land on the **title screen**. In the top right corner there is an **⚡ Extras** button. It only shows here, on the title screen. Once you tap the screen to start playing, it hides. That's on purpose.
-
-> [!TIP]
-> To use Extras again later, close the game, open it again, and tap **Extras** on the title screen.
-
-## 8. Extras: battle speed, Lapis and Whale Mode
-
-Tap **⚡ Extras** on the title screen to open **Game Settings**.
-
-- **Battle speed.** There's nothing to switch on. In any battle, tap the game's own fast-forward (arrows) button. 1 arrow = normal, 2 arrows = 3x, 3 arrows = 5x, and the next tap goes back to normal.
-- **Infinite Lapis & Gil.** *"Fills your Lapis and Gil to the top every time the game opens."*
-- **Full Whale Mode.** Gives you plenty of Lapis, gil and the other currencies, maxes your units' levels and stats, and adds strong Vision Cards and equipment. It never skips or unlocks story progress. In u24 and newer, a **WHAT WHALE GIVES** list lets you turn each category on or off, with **All on** and **All off** buttons. Turning Whale off takes nothing away.
-- **Apply now (restarts the game).** The game keeps your save in memory, so changes are applied with a quick restart. Finish or leave any battle first. You'll see **Saving, then restarting…**, and the game closes and opens again by itself. Don't tap anything while it does.
-
-Your save is backed up before every top-up. The app keeps the last 5 copies of each save slot.
-
-## 9. Install or update a Vision Pack
-
-A Vision Pack is a single **.zip** file, for example **Vision Pack.zip**. You can only have **one pack installed at a time**. A pack can hold many units, banners and events, and installing a new pack replaces the old one.
-
-**Before you start:** the game must have finished its first data download. If it hasn't, the pack waits and switches on after the download is done.
-
-1. Put the pack's .zip in your phone's **Download** folder.
-2. Open **Exvius Eternal** and wait for the **title screen**. Don't tap the screen yet.
-3. Tap **⚡ Extras** and scroll down to **VISION CREATION STATION**.
-4. Tap **Install a pack**.
-
-   <img src="docs/images/16-install-a-pack-screen.png" alt="The Install a pack screen" width="300">
-
-5. Tap the orange **Choose the pack file** button. The phone opens your Download folder. Tap the pack's .zip.
-6. **If a WARNING card called "Switch to a different pack" appears,** read it before you tap anything. It means your save owns units or items from the pack you have now that the new pack doesn't have. The app makes a copy of your save first.
-    - **Keep my current pack** stops here and changes nothing. This is the safe choice.
-    - **Switch anyway** goes ahead.
-7. Wait on the **Installing…** card. The first time can take up to a minute. Keep this screen open.
-
-   <img src="docs/images/17-installing-card.png" alt="The Installing card" width="420">
-
-8. You'll see **ALL SET** and **Pack installed**, with *"Added to your game: …"* and *"Everything was set up."* Tap **Close the game now**.
-9. Open Exvius Eternal again. Your new units are in the game, and the new banners are in Summon.
-
-**How to check it worked:** on the title screen, tap **Extras**, then **VISION CREATION STATION**, then **See what happened**. The last line should read **"Done: … steps, 0 skipped."** The pack status reads **"Vision pack ready (…)"**.
-
-<details>
-<summary><b>What the other messages mean</b></summary>
-
-| You see | What it means | What to do |
-| --- | --- | --- |
-| **Pack installed (partly)**, or *"Vision pack partly applied: … step(s) skipped, see log."* | Some parts didn't go in. | Close the game and open it again. If it still says so, tap **See what happened** and keep a screenshot of the log. |
-| *"This Vision Pack needs a newer Exvius Eternal. Please install the latest APK first. Nothing was changed."* | The pack was made for a newer version of the app. | Install the newest APK from Releases (see [section 15](#15-update-to-a-new-version-without-losing-progress)), then install the pack again. |
-| *"The game's own data is not downloaded yet, so the pack will switch on after that finishes."* | The first data download isn't finished. | Let the download finish. The pack switches on by itself. |
-| The phone closes the game while it says **Installing…** | Android closed it. | Just open the game again. It finishes or repairs the install by itself. |
-
-</details>
-
-**Updating a pack** works the same way: install the newer pack's .zip. It replaces the old one.
-
-**Miss Lion-O? A Lion-O download is coming soon.** When it's here, it will install like any other Vision Pack.
-
-## 10. Remove a Vision Pack
+## 3. Remove a Vision Pack
 
 1. On the title screen, tap **Extras**, then **VISION CREATION STATION**, then **Install a pack**.
 2. Tap **Remove the pack**.
@@ -339,7 +506,7 @@ A Vision Pack is a single **.zip** file, for example **Vision Pack.zip**. You ca
 
 The app copies your save before it removes anything, and it puts the game's own files back exactly as they were.
 
-## 11. Back up your save and move to a new phone
+## 4. Back up your save and move to a new phone
 
 The game's **Manage saves** screen exports your save as a .zip file you can keep or move.
 
@@ -356,8 +523,8 @@ The game's **Manage saves** screen exports your save as a .zip file you can keep
 **Move to a new phone**
 
 1. On the old phone, export your save (above).
-2. On the new phone, install Exvius Eternal ([sections 4–7](#4-download-the-apk)) and let it finish the first data download.
-3. To be safe, install the same Vision Pack you had on the old phone ([section 9](#9-install-or-update-a-vision-pack)) before you bring your save over.
+2. On the new phone, install Exvius Eternal ([Part 1 and Part 2](#part-1-download-the-files-on-your-android-phone)) and let it finish the first data download.
+3. To be safe, install the same Vision Pack you had on the old phone ([Part 3](#part-3-install-the-vision-pack-through-the-extras-menu)) before you bring your save over.
 4. Copy the exported .zip to the new phone's **Download/Exvius Saves/** folder.
 5. Open **Manage saves**, choose **Import save**, and pick the .zip.
 6. Choose **New save** the first time, so nothing is replaced. If you choose **Replace** instead, the game asks *"Replace … with …? A recovery copy will be kept."*
@@ -365,13 +532,13 @@ The game's **Manage saves** screen exports your save as a .zip file you can keep
 
 **Coming from Elvlin's Exvius Offline?** Do the same thing: export from Exvius Offline, then import into Exvius Eternal. The old app and its save stay exactly as they were.
 
-## 12. Edit your save with Exvius Save Forge
+## 5. Edit your save with Exvius Save Forge
 
 **[Exvius Save Forge](https://exvius-save-forge.pages.dev)** is a free, picture-based save editor. Use it in your browser, or get the Android or Windows app from its [GitHub page](https://github.com/sinzero311/exvius-save-forge).
 
 <img src="docs/images/14-save-forge-home.png" alt="Exvius Save Forge start page" width="640">
 
-1. In Exvius Eternal, export your save ([section 11](#11-back-up-your-save-and-move-to-a-new-phone)). Keep a spare copy.
+1. In Exvius Eternal, export your save ([section 4](#4-back-up-your-save-and-move-to-a-new-phone)). Keep a spare copy.
 2. Open Save Forge and choose **Edit my Exvius Offline save**, or tap **Open** and pick the .zip.
 3. Add units, gear, materia, Vision Cards, espers, items or Lapis by picking pictures.
 4. Press **Save**. Save Forge checks the save before it gives you the new file. Your original file is never changed.
@@ -381,7 +548,7 @@ The game's **Manage saves** screen exports your save as a .zip file you can keep
 
 The web version reads your file inside your browser and never uploads it.
 
-## 13. Make your own unit with Vision Maker
+## 6. Make your own unit with Vision Maker
 
 **Vision Maker** is a separate app for **Windows** and **Android**. You build a unit, give it your own picture (it becomes an animated battle sprite), and it makes the **Vision Pack.zip** you install in the game. Vision Maker comes with a built-in Vision Pack, and your units are added next to the units already in it.
 
@@ -407,7 +574,7 @@ The web version reads your file inside your browser and never uploads it.
 4. Use the **Stats**, **Skills**, **Gear** and **Trust** tabs to set rarity, stats, abilities, Limit Burst, equipment and trust rewards.
 5. Tap **Save to My Units** so you don't lose your work. **Back Up / Restore** on the home screen saves your units to a file.
 6. On the **Finish** tab, tap **Make Vision Pack**. Vision Maker checks everything against the real game data. When every check passes, it saves **Vision Pack.zip** in your **Downloads** folder.
-7. Install that **Vision Pack.zip** in the game ([section 9](#9-install-or-update-a-vision-pack)).
+7. Install that **Vision Pack.zip** in the game ([Part 3](#part-3-install-the-vision-pack-through-the-extras-menu)).
 
 > [!NOTE]
 > Vision Maker's download isn't on the Releases page yet.
@@ -428,7 +595,7 @@ The game also has an **Open the creator** button under **Extras > VISION CREATIO
 No cable? Make the pack in Vision Maker and use **Install a pack** instead.
 </details>
 
-## 14. Play on a Windows PC (LDPlayer 14)
+## 7. Play on a Windows PC (LDPlayer 14)
 
 > [!WARNING]
 > **Not fully tested yet.** Players report that Elvlin's Exvius Offline works on LDPlayer 14, but Exvius Eternal itself hasn't been fully tested on any emulator. Try it with a **copy** of your save, never your only copy.
@@ -441,83 +608,27 @@ There's no Windows version of the game. It runs in an Android emulator. The game
 2. Start LDPlayer 14 and set the window to portrait.
 3. Drag the Exvius Eternal .apk onto the LDPlayer window, or use **Install APK** (Ctrl+3).
 4. Open the game with internet on and let it download its data. If the download stops, open the app again to continue.
-5. **To bring your phone save over:** export it on the phone ([section 11](#11-back-up-your-save-and-move-to-a-new-phone)), then put the .zip in LDPlayer's PC shared folder (Ctrl+F5). In the emulator, the file shows up in the **Pictures** folder. In the game, open **Manage saves > Import save**, pick the .zip, and choose **New save**.
-6. **Controller:** the game is touch-only. Use LDPlayer's gamepad mapping to turn controller buttons into screen taps.
+5. **To bring your phone save over:** export it on the phone ([section 4](#4-back-up-your-save-and-move-to-a-new-phone)), then put the .zip in LDPlayer's PC shared folder (Ctrl+F5). In the emulator, the file shows up in the **Pictures** folder. In the game, open **Manage saves > Import save**, pick the .zip, and choose **New save**.
+6. **Controller:** u37 adds built-in PS5 DualSense / gamepad support (see [Part 4](#part-4-the-extras-menu-battle-speed-supply-drop-and-controller)). If the emulator doesn't pass the controller through, use LDPlayer's gamepad mapping to turn controller buttons into screen taps.
 
 **If the game closes right after the loading screen,** try **BlueStacks 5** instead. Create a new **64-bit** instance and set it to use **ARM** libraries (also not fully tested).
 
 **Playing on both the phone and the PC?** Each device keeps its own save. When you switch, close the game, export, copy the .zip to the other device, and import it there. Always check which export is newest before you replace anything.
 
-## 15. Update to a new version without losing progress
+## 8. Update to a new version without losing progress
 
 1. Leave any battle, go to the home screen, and close the game.
-2. **Export your save first** ([section 11](#11-back-up-your-save-and-move-to-a-new-phone)), just in case.
-3. Download the newer .apk from [Releases](https://github.com/sinzero311/exvius-eternal/releases) and tap it.
+2. **Export your save first** ([section 4](#4-back-up-your-save-and-move-to-a-new-phone)), just in case.
+3. Download the newer .apk from [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest) and tap it.
 4. Android asks if you want to update the app. **It must say Update.** Tap **Update**.
 5. **Never uninstall the old app first.** Uninstalling deletes your save and the 25 GB of game data.
 6. **Never tap Restore or Re-download Data** in the game's menus after an update. The update keeps your game data and save by itself.
-7. Open the game. If the release notes say a new Vision Pack is needed, install it ([section 9](#9-install-or-update-a-vision-pack)).
+7. Open the game. If the release notes say a new Vision Pack is needed, install it ([Part 3](#part-3-install-the-vision-pack-through-the-extras-menu)).
 
 > [!IMPORTANT]
 > Only install updates from this repository's Releases page. An APK signed by someone else can't update your install. Android refuses it, and you'd have to uninstall, which loses your save.
 
-## 16. Troubleshooting and FAQ
-
-<details>
-<summary><b>The game says "isn't responding" on the title screen</b></summary>
-
-This was fixed in u22: the game now does its start-up work in the background and shows the **Preparing…** card instead of freezing. Update to the newest APK. If you still see it, tap **Wait**, or close the game and open it again.
-
-If you see *"Exvius Eternal is still setting up. Close the game and open it again to finish."*, do exactly that.
-</details>
-
-<details>
-<summary><b>My new units are missing</b></summary>
-
-1. Did you close the game completely and open it again after installing the pack? You have to.
-2. Is the first data download finished? A pack waits until it is.
-3. Check **Extras > VISION CREATION STATION > See what happened**. The last line should say **0 skipped**.
-4. Was the pack made for a newer app? Look for the *"needs a newer Exvius Eternal"* message, then update the app.
-5. Vision events are in the Vortex under the **Vision Events** tile.
-</details>
-
-<details>
-<summary><b>A connection or download error on a summon or event</b></summary>
-
-Close the game completely and open it again, then check **See what happened** for skipped steps. Make sure you're on the newest APK and the matching Vision Pack. If it keeps happening, open an [issue](https://github.com/sinzero311/exvius-eternal/issues) with a screenshot of the error and of the log.
-</details>
-
-<details>
-<summary><b>Where did the Extras button go?</b></summary>
-
-It only shows on the title screen, before you tap to start. Close the game and open it again to see it.
-</details>
-
-<details>
-<summary><b>Android says "App not installed" or that the package conflicts</b></summary>
-
-Your installed copy was signed by someone else, or the APK is damaged. Download the APK again from Releases. Don't uninstall until you've exported your save.
-</details>
-
-<details>
-<summary><b>Can I install two Vision Packs at once?</b></summary>
-
-No, one at a time. A single pack can hold many units, banners and events. Installing another pack replaces the first, and the game warns you first if your save owns things from the current pack.
-</details>
-
-<details>
-<summary><b>Does Whale Mode skip the story?</b></summary>
-
-No. It never skips or unlocks story progress, and turning it off takes nothing away.
-</details>
-
-<details>
-<summary><b>Is my save safe?</b></summary>
-
-The app backs up your save before top-ups and before installing, switching or removing a pack, and keeps the last 5 copies of each slot. Still, export your save now and then and keep a copy off the phone.
-</details>
-
-## 17. What's in this repository
+## 9. What's in this repository
 
 | Folder | What it is |
 | --- | --- |
@@ -534,14 +645,14 @@ The app backs up your save before top-ups and before installing, switching or re
 The build scripts in `mod/` expect the decoded base APK in `work/dec/` (made with apktool from `base/release/exvius-offline-v0.2.11.apk`, which you can get from Elvlin's releases), a JDK, and the Android SDK build tools. They sign with **your own** signing key:
 
 ```
-export EXVIUS_KEYSTORE_PASSWORD='your keystore password'
+export EXVIUS_SIGNING_PASSWORD='your signing password'
 bash mod/build_u22.sh u22
 ```
 
 No signing keys are included. An APK signed with a different key can't update an existing install.
 </details>
 
-## 18. Credits
+## 10. Credits
 
 - **[Elvlin](https://github.com/Elvlin/exvius-offline)** for Exvius Offline, the base game and all the work behind it. Thank you!
 - **Exvius Eternal, Vision Maker and Exvius Save Forge:** sinzero311, built with the help of Grok Bots.
@@ -549,7 +660,7 @@ No signing keys are included. An APK signed with a different key can't update an
 - Steamboat Mickey and Pete (1928) and Popeye are used in their original designs, which are in the public domain in the US.
 - Logo lettering: the Cinzel font (SIL Open Font License, included in `mod/icon/`).
 
-## 19. Disclaimer
+## 11. Disclaimer
 
 Exvius Eternal is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Square Enix or gumi. Final Fantasy Brave Exvius and all related names, art and content belong to Square Enix and gumi.
 
