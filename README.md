@@ -79,7 +79,7 @@ Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for the
 
 And a massive thank-you to **Grok Bots** for helping build, debug, test, and bring Exvius Eternal, Exvius Save Forge, and the Vision Packs to life!
 
-☕ Optional tip jar: **[ko-fi.com/sinzero311](https://ko-fi.com/sinzero311)**
+🐥 Feed the Chocobo (optional tip jar): **[ko-fi.com/sinzero311](https://ko-fi.com/sinzero311)**
 
 ---
 
@@ -93,7 +93,7 @@ The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cart
 
 Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for building **Exvius Offline** and sharing it with the community — Exvius Eternal wouldn't exist without his work!
 
-☕ **Want to support the project?** Optional tips are always appreciated on **[Ko-fi (ko-fi.com/sinzero311)](https://ko-fi.com/sinzero311)**.
+🐥 **Feed the Chocobo:** Optional tips are always appreciated on **[Ko-fi (ko-fi.com/sinzero311)](https://ko-fi.com/sinzero311)**.
 
 
 ## Contents
