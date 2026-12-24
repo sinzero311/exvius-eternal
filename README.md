@@ -77,6 +77,8 @@ Full step-by-step guide with pictures: [Start Here](#start-here-install-everythi
 
 Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for the offline server foundation. Exvius Eternal wouldn't exist without his work!
 
+And a massive thank-you to **Grok Bots** for helping build, debug, test, and bring Exvius Eternal, Exvius Save Forge, and the Vision Packs to life!
+
 ☕ Optional tip jar: **[ko-fi.com/sinzero311](https://ko-fi.com/sinzero311)**
 
 ---
