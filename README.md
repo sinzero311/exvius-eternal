@@ -53,7 +53,7 @@
 **Step 2: Add the optional pack (only if you downloaded it)**
 
 1. Make sure **Expanded Christmas Vision Pack.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
-2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded Christmas Vision Pack.zip**.
+2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded Christmas Vision Pack.zip**. *(Note: the **Open the creator** button next to it is still in development — you only need **Install a pack**.)*
 3. Wait for **Pack installed** (about 1 to 2 minutes), tap **Close the game now**, then open Exvius Eternal again. Done!
 
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
@@ -263,7 +263,7 @@ Tap **Extras** on the title screen. The **Game Settings** panel opens, from top 
 | **Full Whale Mode** | Opens its own screen where you choose what Whale gives you (units, levels, espers, materia, equipment and Vision Cards, items, and more). It never skips or unlocks story progress, and turning it off takes nothing away. Every Whale switch starts **Off** by default so nothing changes until you turn it on, with **All on** / **All off** buttons and **Apply Whale (restarts the game)**. | **Off** |
 | **Apply now (restarts the game)** | Applies Infinite Lapis & Gil or Full Whale Mode with a quick restart. The game closes and opens again by itself. Don't tap anything while it restarts. | n/a |
 | **CONTROLLER**: **Controller Support (PS5 / Gamepad)** | Turns the gamepad controls below on or off. | **On** |
-| **VISION CREATION STATION** | Shows which pack is installed, with the **Open the creator** and **Install a pack** buttons. | **No pack installed** |
+| **VISION CREATION STATION** | Shows which pack is installed, with **Install a pack** (for loading `.zip` packs on your phone) and **Open the creator** (**still in development** — connects to a PC-hosted creator server, not needed to play or install packs). | **No pack installed** |
 | **Done** | Closes the panel. | n/a |
 | **Hide Extras (until restart)** | Hides the **Extras** button until the next time you start the game. The small **×** next to **Extras** does the same thing. | n/a |
 
@@ -652,9 +652,12 @@ The web version reads your file inside your browser and never uploads it.
 > Vision Maker's download isn't on the Releases page yet.
 
 <details>
-<summary><b>Advanced: the in-game creator (PC + USB cable)</b></summary>
+<summary><b>Advanced: the in-game creator (still in development — PC + USB cable)</b></summary>
 
-The game also has an **Open the creator** button under **Extras > VISION CREATION STATION**. It opens the Vision Creation Station creator, which runs on your PC from this repository (`vision-station/server.py`, port 8777).
+> [!NOTE]
+> **Still in development:** The **Open the creator** button under **Extras > VISION CREATION STATION** is a work-in-progress PC companion bridge. Regular phone players don't need it — just use **Install a pack** right next to it.
+
+It opens the Vision Creation Station creator, which runs on your PC from this repository (`vision-station/server.py`, port 8777).
 
 1. Start the creator on your PC.
 2. Plug the phone in with USB, then on the PC run:
