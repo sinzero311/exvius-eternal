@@ -14,29 +14,29 @@
 </p>
 
 <p align="center">
-  <b>Current version: v1.2.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/tag/v1.2">v1.2 Release page</a>.<br>
+  <b>Current version: v1.3.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/tag/v1.3">v1.3 Release page</a>.<br>
   New here? Use the download buttons right below, or start with <a href="#start-here-install-everything-in-3-parts">Start Here</a>. It walks you through every tap.
 </p>
 
-<h2 align="center">⬇️ Download Exvius Eternal v1.2 ⬇️</h2>
+<h2 align="center">⬇️ Download Exvius Eternal v1.3 ⬇️</h2>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.2/Exvius.Eternal.v1.0.apk"><img src="https://img.shields.io/badge/STEP%201%20(REQUIRED)-Download%20Exvius%20Eternal%20v1.0.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Step 1 (Required): Download Exvius Eternal v1.0.apk" height="60"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.3/Exvius.Eternal.v1.0.apk"><img src="https://img.shields.io/badge/STEP%201%20(REQUIRED)-Download%20Exvius%20Eternal%20v1.0.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Step 1 (Required): Download Exvius Eternal v1.0.apk" height="60"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.2/Exvius.Eternal.v1.0.apk">STEP 1 (REQUIRED): Download Exvius Eternal v1.0.apk</a></b> (about 41 MB). This is the game. Everyone needs this one.
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.3/Exvius.Eternal.v1.0.apk">STEP 1 (REQUIRED): Download Exvius Eternal v1.0.apk</a></b> (about 41 MB). This is the game. Everyone needs this one.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.2/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/STEP%202%20(OPTIONAL%20FAN%20ADD--ON)-Download%20Expanded%20Christmas%20Vision%20Pack.zip-8250df?style=for-the-badge&logo=github&logoColor=white" alt="Step 2 (Optional Fan Add-On): Download Expanded Christmas Vision Pack.zip" height="60"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.3/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/STEP%202%20(OPTIONAL%20FAN%20ADD--ON)-Download%20Expanded%20Christmas%20Vision%20Pack.zip-8250df?style=for-the-badge&logo=github&logoColor=white" alt="Step 2 (Optional Fan Add-On): Download Expanded Christmas Vision Pack.zip" height="60"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.2/Expanded.Christmas.Vision.Pack.zip">STEP 2 (OPTIONAL FAN ADD-ON): Download Expanded Christmas Vision Pack.zip</a></b> (about 262 MB)
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.3/Expanded.Christmas.Vision.Pack.zip">STEP 2 (OPTIONAL FAN ADD-ON): Download Expanded Christmas Vision Pack.zip</a></b> (about 275 MB)
 </p>
 
-> **Already on v1.0, v1.1 or v1.1.1?** You do **not** need to reinstall the app. The v1.2 app is the same v1.0 APK. Just download the updated **Expanded Christmas Vision Pack.zip** and install it again (Step 2 below).
+> **Already on v1.0, v1.1, v1.1.1 or v1.2?** You do **not** need to reinstall the app. The v1.3 app is the same v1.0 APK. Just download the updated **Expanded Christmas Vision Pack.zip** and install it again (Step 2 below).
 
 > **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
 
@@ -59,6 +59,13 @@
 3. Wait for **Pack installed** (about 1 to 2 minutes), tap **Close the game now**, then open Exvius Eternal again. Done!
 
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
+
+### What's New in v1.3
+
+- **Home-screen Vision Card size fix:** custom Vision Cards on the Home screen are now drawn at the normal card size.
+- **144 individualized Vision Card stats & passives:** every custom Vision Card has its own stat line and role-matched passives.
+- **38 upgraded cinematic Vision Card artworks:** Paddlewheel Captain and 37 cards that had flat navy backgrounds now have full cinematic art with the gold Vision Card frame.
+- The app itself is unchanged from v1.0.
 
 ### What's New in v1.2
 
