@@ -14,9 +14,72 @@
 </p>
 
 <p align="center">
-  <b>Current version: u37.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/latest">Latest Release page</a>.<br>
-  New here? Start with <a href="#start-here-install-everything-in-3-parts">Start Here</a>. It walks you through every tap.
+  <b>Current version: v1.0.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/latest">Latest Release page</a>.<br>
+  New here? Use the download buttons right below, or start with <a href="#start-here-install-everything-in-3-parts">Start Here</a>. It walks you through every tap.
 </p>
+
+<h2 align="center">⬇️ Download Exvius Eternal v1.0 ⬇️</h2>
+
+<p align="center">
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Exvius.Eternal.v1.0.apk"><img src="https://img.shields.io/badge/STEP%201%20(REQUIRED)-Download%20Exvius%20Eternal%20v1.0.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Step 1 (Required): Download Exvius Eternal v1.0.apk" height="60"></a>
+</p>
+
+<p align="center">
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Exvius.Eternal.v1.0.apk">STEP 1 (REQUIRED): Download Exvius Eternal v1.0.apk</a></b> (about 41 MB). This is the game. Everyone needs this one.
+</p>
+
+<p align="center">
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/STEP%202%20(OPTIONAL%20FAN%20ADD--ON)-Download%20Expanded%20Christmas%20Vision%20Pack.zip-8250df?style=for-the-badge&logo=github&logoColor=white" alt="Step 2 (Optional Fan Add-On): Download Expanded Christmas Vision Pack.zip" height="60"></a>
+</p>
+
+<p align="center">
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Expanded.Christmas.Vision.Pack.zip">STEP 2 (OPTIONAL FAN ADD-ON): Download Expanded Christmas Vision Pack.zip</a></b> (about 253 MB)
+</p>
+
+> **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
+
+> **GitHub shows spaces in file names as dots.** On the release page the files look like **Exvius.Eternal.v1.0.apk** and **Expanded.Christmas.Vision.Pack.zip**. They are exactly the same files.
+
+### Quick install (plain and simple)
+
+**Step 1: Install the game (required)**
+
+1. Tap the green **STEP 1** button above on your Android phone. If Chrome says *"This type of file can harm your device"*, tap **Download anyway**.
+2. Open your **My Files** (Samsung) or **Files** app, go to **Downloads**, and tap **Exvius Eternal v1.0.apk**.
+3. If Android says it isn't allowed to install unknown apps from this source, tap **Settings**, turn **Allow from this source** **ON**, and go **Back**. Then tap **Install**. (Already have an older Exvius Eternal? Just install on top. It says **Update** and your save stays.)
+4. If Google Play Protect warns you, tap **More details**, then **Install anyway**.
+5. Tap **Open** and play! The very first launch downloads about 25 GB of game data, so use Wi-Fi.
+
+**Step 2: Add the optional pack (only if you downloaded it)**
+
+1. Make sure **Expanded Christmas Vision Pack.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
+2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded Christmas Vision Pack.zip**.
+3. Wait for **Pack installed** (about 1 to 2 minutes), tap **Close the game now**, then open Exvius Eternal again. Done!
+
+Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
+
+### What's New in v1.0
+
+- **Offline Android FFBE client** with a built-in local server, a **1x / 2x / 3x** battle speed button, a clean **Extras** menu on the title screen, and **all Whale Mode toggles safely OFF by default**. Turn on only what you want!
+- **Holiday Mailbox gifts for everyone:** **Santa Claus** + the **Star of Bethlehem** Nativity Vision Card (endgame Lv.10 stats).
+- **PS5 DualSense Bluetooth controller support** in battle: **L2 / L1 / Square** send the left party slots, **R2 / R1 / Triangle** send the right party slots, calibrated for modern tall Android screens.
+- **Optional Expanded Christmas Vision Pack:** 80s Saturday Morning / retro crossover units, **Classic Pulls** banners under **Collab**, 4 custom Vortex wave events (**Rita's Revenge**, **Snake Mountain Assault**, **Technodrome Lab**, **Decepticon Strike**), **Siege of Castle Grayskull**, and the **Final Battle** against **Sinzero the Not So Benevolent**, with **10× boosted stage challenge Lapis rewards!**
+
+### What's Coming Next
+
+- **Darkwing Duck, Gizmoduck & Launchpad McQuack** joining the roster!
+- **Beavis** summon banner art refresh + a true EX+1 **Brave Shift** into **The Great Cornholio**!
+- Battle sprite size pass, trimming oversized custom units and Mousers to match the classic FFBE scale.
+- Custom painted event banners and dungeon header polish.
+- **Future Story Arc Teaser:** the mystery behind the masked **Dark Knight (Sinzero)** and the **White Knight**. Who is really under the armor?
+
+### Credits & Support
+
+Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for the offline server foundation. Exvius Eternal wouldn't exist without his work!
+
+☕ Optional tip jar: **[ko-fi.com/sinzero311](https://ko-fi.com/sinzero311)**
+
+---
 
 ## A note from me
 
