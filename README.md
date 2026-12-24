@@ -14,27 +14,29 @@
 </p>
 
 <p align="center">
-  <b>Current version: v1.0.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/latest">Latest Release page</a>.<br>
+  <b>Current version: v1.1.</b> Get it on the <a href="https://github.com/sinzero311/exvius-eternal/releases/tag/v1.1">v1.1 Release page</a>.<br>
   New here? Use the download buttons right below, or start with <a href="#start-here-install-everything-in-3-parts">Start Here</a>. It walks you through every tap.
 </p>
 
-<h2 align="center">⬇️ Download Exvius Eternal v1.0 ⬇️</h2>
+<h2 align="center">⬇️ Download Exvius Eternal v1.1 ⬇️</h2>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Exvius.Eternal.v1.0.apk"><img src="https://img.shields.io/badge/STEP%201%20(REQUIRED)-Download%20Exvius%20Eternal%20v1.0.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Step 1 (Required): Download Exvius Eternal v1.0.apk" height="60"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.1/Exvius.Eternal.v1.0.apk"><img src="https://img.shields.io/badge/STEP%201%20(REQUIRED)-Download%20Exvius%20Eternal%20v1.0.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Step 1 (Required): Download Exvius Eternal v1.0.apk" height="60"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Exvius.Eternal.v1.0.apk">STEP 1 (REQUIRED): Download Exvius Eternal v1.0.apk</a></b> (about 41 MB). This is the game. Everyone needs this one.
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.1/Exvius.Eternal.v1.0.apk">STEP 1 (REQUIRED): Download Exvius Eternal v1.0.apk</a></b> (about 41 MB). This is the game. Everyone needs this one.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/STEP%202%20(OPTIONAL%20FAN%20ADD--ON)-Download%20Expanded%20Christmas%20Vision%20Pack.zip-8250df?style=for-the-badge&logo=github&logoColor=white" alt="Step 2 (Optional Fan Add-On): Download Expanded Christmas Vision Pack.zip" height="60"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.1/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/STEP%202%20(OPTIONAL%20FAN%20ADD--ON)-Download%20Expanded%20Christmas%20Vision%20Pack.zip-8250df?style=for-the-badge&logo=github&logoColor=white" alt="Step 2 (Optional Fan Add-On): Download Expanded Christmas Vision Pack.zip" height="60"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.0/Expanded.Christmas.Vision.Pack.zip">STEP 2 (OPTIONAL FAN ADD-ON): Download Expanded Christmas Vision Pack.zip</a></b> (about 253 MB)
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.1/Expanded.Christmas.Vision.Pack.zip">STEP 2 (OPTIONAL FAN ADD-ON): Download Expanded Christmas Vision Pack.zip</a></b> (about 262 MB)
 </p>
+
+> **Already on v1.0?** You do **not** need to reinstall the app. The v1.1 app is the same v1.0 APK. Just download the updated **Expanded Christmas Vision Pack.zip** and install it again (Step 2 below).
 
 > **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
 
@@ -58,6 +60,14 @@
 
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
 
+### What's New in v1.1
+
+- **Darkwing Duck, Gizmoduck & Launchpad McQuack** are now playable NV / NV+ units, with their own **Darkwing Duck – St. Canard Heroes** featured summon banner.
+- **Battle sprite size pass:** oversized heroes scaled to 75% and the Mousers to 50%.
+- **Refreshed banners:** new wave event tiles (Rita's Revenge, Snake Mountain Assault, Technodrome Lab, Decepticon Strike) and a new Beavis & Butt-Head / The Great Cornholio summon banner.
+- **Beavis Brave Shift** into **The Great Cornholio** is included.
+- The app itself is unchanged from v1.0.
+
 ### What's New in v1.0
 
 - **Offline Android FFBE client** with a built-in local server, a **1x / 2x / 3x** battle speed button, a clean **Extras** menu on the title screen, and **all Whale Mode toggles safely OFF by default**. Turn on only what you want!
@@ -67,10 +77,8 @@ Full step-by-step guide with pictures: [Start Here](#start-here-install-everythi
 
 ### What's Coming Next
 
-- **Darkwing Duck, Gizmoduck & Launchpad McQuack** joining the roster!
-- **Beavis** summon banner art refresh + a true EX+1 **Brave Shift** into **The Great Cornholio**!
-- Battle sprite size pass, trimming oversized custom units and Mousers to match the classic FFBE scale.
-- Custom painted event banners and dungeon header polish.
+- Boss fight scripts and event story arcs for the crossover events.
+- Dungeon header polish.
 - **Future Story Arc Teaser:** the mystery behind the masked **Dark Knight (Sinzero)** and the **White Knight**. Who is really under the armor?
 
 ### Credits & Support
