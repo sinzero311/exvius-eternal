@@ -258,9 +258,9 @@ Tap **Extras** on the title screen. The **Game Settings** panel opens, from top 
 
 | What you see | What it does | Starts as |
 | --- | --- | --- |
-| **BATTLE SPEED**: *"Fast-forward: 1x or 3x"* | Nothing to switch on here. In a battle, tap the game's own fast-forward (arrows) button. **1 arrow = normal (1x)**, **2 arrows = 3x**. Tap again to go back to normal. | n/a |
+| **BATTLE SPEED**: *"Fast-forward: 1x, 2x, or 3x"* | Nothing to switch on here. In a battle, tap the game's own fast-forward (arrows) button on the bottom bar. **1 arrow (▶) = 1x**, **2 arrows (▶▶) = 2x**, **3 arrows (▶▶▶) = 3x**. | n/a |
 | **Infinite Lapis & Gil** | *"Fills your Lapis and Gil to the top every time the game opens."* | **Off** |
-| **Full Whale Mode** | Opens its own screen where you choose what Whale gives you (units, levels, espers, materia, equipment and Vision Cards, items, and more). It never skips or unlocks story progress, and turning it off takes nothing away. The **WHAT WHALE GIVES** switches all start **On**, with **All on** / **All off** buttons and **Apply Whale (restarts the game)**. | **Off** |
+| **Full Whale Mode** | Opens its own screen where you choose what Whale gives you (units, levels, espers, materia, equipment and Vision Cards, items, and more). It never skips or unlocks story progress, and turning it off takes nothing away. Every Whale switch starts **Off** by default so nothing changes until you turn it on, with **All on** / **All off** buttons and **Apply Whale (restarts the game)**. | **Off** |
 | **Apply now (restarts the game)** | Applies Infinite Lapis & Gil or Full Whale Mode with a quick restart. The game closes and opens again by itself. Don't tap anything while it restarts. | n/a |
 | **CONTROLLER**: **Controller Support (PS5 / Gamepad)** | Turns the gamepad controls below on or off. | **On** |
 | **VISION CREATION STATION** | Shows which pack is installed, with the **Open the creator** and **Install a pack** buttons. | **No pack installed** |
@@ -279,17 +279,16 @@ Pair your controller with your phone over Bluetooth (or plug it in by USB). Make
 
 | Button | What it does |
 | --- | --- |
-| **L1** | Send **Unit 1** (top left) |
-| **□** (Square) | Send **Unit 2** (middle left) |
-| **✕** (Cross) | Send **Unit 3** (bottom left) |
-| **R1** | Send **Unit 4** (top right) |
-| **△** (Triangle) | Send **Unit 5** (middle right) |
-| **○** (Circle) | Send **Unit 6** (bottom right) |
+| **L2** | Send **Unit 1** (top left) |
+| **L1** | Send **Unit 2** (middle left) |
+| **□** (Square) | Send **Unit 3** (bottom left) |
+| **R2** | Send **Unit 4** (top right) |
+| **R1** | Send **Unit 5** (middle right) |
+| **△** (Triangle) | Send **Unit 6** (bottom right) |
 | Two send buttons held together | Both units are pressed at the same time, for **Spark Chains** |
-| **L2** | **Repeat** |
-| **R2** | **Reload** (reset) |
+| **✕** (Cross) / **○** (Circle) | Disabled in Battle Mode so Circle never triggers Back (tap Repeat / Reload on screen) |
 | **D-Pad Left** | **Auto** |
-| **D-Pad Right** | Switch battle speed **1x / 3x** |
+| **D-Pad Right** | Switch battle speed **1x / 2x / 3x** |
 | **D-Pad Up / Down** or **Right Stick** up / down | Scroll up and down (for example, a unit's ability list) |
 | **Options** | Switch between **Battle Mode** and **Menu Mode** |
 | **Share / Create** | Show or hide the one-line button guide on screen |
@@ -403,7 +402,7 @@ Exvius Eternal is its own Android app. It is built on Elvlin's Exvius Offline (v
 - **Vision Packs.** A Vision Pack is one .zip file. You install it from the title screen, and you can remove it again. The loader only adds its own rows and keeps a copy of every game file before it changes it.
 - **Brave Shift and Duo units.** Some Visions can Brave Shift into another form in battle, and one is a Duo unit. See [Brave Shift and Duo Visions](#brave-shift-and-duo-visions) below.
 - **Raids: the Steamboat Pete raid and the Serpent & Skull Raid.** The Steamboat Pete raid is an event with its own Pete Raid Coins, a coin summon and a coin exchange shop. There is also a Clash of Wills and other Steamboat Pete events. Vision events show in the Vortex under the **Vision Events** tile.
-- **Battle speed 1x / 3x.** The game's own fast-forward button in battle switches between normal speed and 3x.
+- **Battle speed 1x / 2x / 3x.** The game's own fast-forward button on the bottom battle bar cycles 1x (▶), 2x (▶▶), and 3x (▶▶▶).
 - **Infinite Lapis & Gil and Full Whale Mode**, switched on from **Extras** on the title screen. Whale Mode never skips or unlocks story progress.
 - **Runs offline with a built-in local server**, so there is no online account or internet connection needed after the first data download.
 - **PS5 DualSense / gamepad support** in battle and menus (see [Part 4](#part-4-the-extras-menu-battle-speed-supply-drop-and-controller)).
