@@ -289,6 +289,7 @@ Pair your controller with your phone over Bluetooth (or plug it in by USB). Make
 | **✕** (Cross) / **○** (Circle) | Disabled in Battle Mode so Circle never triggers Back (tap Repeat / Reload on screen) |
 | **D-Pad Left** | **Auto** |
 | **D-Pad Right** | Switch battle speed **1x / 2x / 3x** |
+| **Touchpad** (center mouse pad) | Move pointer & swipe units to open abilities/actions (Android built-in trackpad) |
 | **D-Pad Up / Down** or **Right Stick** up / down | Scroll up and down (for example, a unit's ability list) |
 | **Options** | Switch between **Battle Mode** and **Menu Mode** |
 | **Share / Create** | Show or hide the one-line button guide on screen |
