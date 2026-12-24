@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.1/Expanded.Christmas.Vision.Pack.zip"><img src="https://img.shields.io/badge/2.%20THE%20VISION%20PACK%20(ZIP)-Download%20Expanded%20Christmas%20Vision%20Pack.zip%20(v1.5.1)-8250df?style=for-the-badge&logo=github&logoColor=white" alt="2. The Vision Pack (ZIP): Download Expanded Christmas Vision Pack.zip (v1.5.1)" height="64"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.1/Expanded.Christmas.Vision.Pack.v1.5.1.zip"><img src="https://img.shields.io/badge/2.%20THE%20VISION%20PACK%20(ZIP)-Download%20Expanded%20Christmas%20Vision%20Pack.zip%20(v1.5.1)-8250df?style=for-the-badge&logo=github&logoColor=white" alt="2. The Vision Pack (ZIP): Download Expanded.Christmas.Vision.Pack.v1.5.1.zip (v1.5.1)" height="64"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.1/Expanded.Christmas.Vision.Pack.zip">2. Download the Vision Pack — Expanded Christmas Vision Pack.zip (v1.5.1)</a></b> (~275 MB, optional add-on — do NOT unzip)
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.1/Expanded.Christmas.Vision.Pack.v1.5.1.zip">2. Download the Vision Pack — Expanded.Christmas.Vision.Pack.v1.5.1.zip (v1.5.1)</a></b> (~275 MB, optional add-on — do NOT unzip)
 </p>
 
 <p align="center">
@@ -35,11 +35,11 @@
   <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis and Butt-Head against Steamboat Pete, then Beavis Brave Shifts into the Great Cornholio" width="560">
 </p>
 
-> **Already on v1.0, v1.1, v1.1.1, v1.2, v1.3, v1.4 or v1.5?** You do **not** need to reinstall the app. The v1.5.1 app is the same v1.0 APK, and if you already installed v1.5 you only need to re-import the new Vision Pack ZIP. Just download the updated **Expanded Christmas Vision Pack.zip** and install it again (Step 2 below).
+> **Already on v1.0, v1.1, v1.1.1, v1.2, v1.3, v1.4 or v1.5?** You do **not** need to reinstall the app. The v1.5.1 app is the same v1.0 APK, and if you already installed v1.5 you only need to re-import the new Vision Pack ZIP. Just download the updated **Expanded.Christmas.Vision.Pack.v1.5.1.zip** and install it again (Step 2 below).
 
 > **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
 
-> **GitHub shows spaces in file names as dots.** On the release page the files look like **Exvius.Eternal.v1.0.apk** and **Expanded.Christmas.Vision.Pack.zip**. They are exactly the same files.
+> **GitHub shows spaces in file names as dots.** On the release page the files look like **Exvius.Eternal.v1.0.apk** and **Expanded.Christmas.Vision.Pack.v1.5.1.zip**. They are exactly the same files.
 
 ### Quick install (plain and simple)
 
@@ -53,8 +53,8 @@
 
 **Step 2: Add the optional pack (only if you downloaded it)**
 
-1. Make sure **Expanded Christmas Vision Pack.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
-2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded Christmas Vision Pack.zip**. *(Note: the **Open the creator** button next to it is still in development — you only need **Install a pack**.)*
+1. Make sure **Expanded.Christmas.Vision.Pack.v1.5.1.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
+2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded.Christmas.Vision.Pack.v1.5.1.zip**. *(Note: the **Open the creator** button next to it is still in development — you only need **Install a pack**.)*
 3. Wait for **Pack installed** (about 1 to 2 minutes), tap **Close the game now**, then open Exvius Eternal again. Done!
 
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
