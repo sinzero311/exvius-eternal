@@ -80,7 +80,6 @@ Full step-by-step guide with pictures: [Start Here](#start-here-install-everythi
 
 Huge thank-you to **[Elvlin](https://github.com/Elvlin/exvius-offline)** for the offline server foundation. Exvius Eternal wouldn't exist without his work!
 
-And a massive thank-you to **Grok Bots** for helping build, debug, test, and bring Exvius Eternal, Exvius Save Forge, and the Vision Packs to life!
 
 🐥 Feed the Chocobo (optional tip jar): **[ko-fi.com/sinzero311](https://ko-fi.com/sinzero311)**
 
@@ -88,7 +87,7 @@ And a massive thank-you to **Grok Bots** for helping build, debug, test, and bri
 
 ## A note from me
 
-I'm just one person doing this as a passion project, and I only started building Exvius Eternal on December 15, 2026 (less than two weeks ago!). After creating https://visions-of-lapis.pages.dev/  A FULL FF Resonance Guide, Walkthrough, Bestiary, Quiz etc. After using a single Grok Bot, at the Super Grok Subscription level., and working WITH one for 50 to 70 hours to make and maintain that entire site (offline and apk versions too) I ran across Elvlin's Exvius Offline. With all the ideas I have for Exvius Eternal I've ran straight through usage to the Ultra sub level 😆 I'm now up to 4 Grok Bots working around the clock pretty much. I live with Ehlers-Danlos Syndrome along with several other chronic conditions and am in in-home hospice care, so not every day is a day I can get to the computer or work on updates. I build this on my good days because I love FFBE and want to keep it alive for everyone, so thank you for your patience and support 😁
+I'm just one person doing this as a passion project, and I only started building Exvius Eternal on December 15, 2026 (less than two weeks ago!). After building my full FF Resonance Guide, Walkthrough, Bestiary & Quiz at https://visions-of-lapis.pages.dev/ (plus offline and APK versions), I ran across Elvlin's Exvius Offline and jumped right in. I live with Ehlers-Danlos Syndrome along with several other chronic conditions and am in in-home hospice care, so not every day is a day I can get to the computer or work on updates. I build this on my good days because I love FFBE and want to keep it alive for everyone, so thank you for your patience and support 😁
 
 The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cartoons, and I miss characters like Voltron, Thundercats, GI Joe and so on.
 
@@ -733,7 +732,7 @@ No signing keys are included. An APK signed with a different key can't update an
 ## 10. Credits
 
 - **[Elvlin](https://github.com/Elvlin/exvius-offline)** for Exvius Offline, the base game, and all the incredible work behind it. Massive thank you!
-- **Exvius Eternal, Vision Maker and Exvius Save Forge:** sinzero311, built with the help of Grok Bots.
+- **Exvius Eternal, Vision Maker and Exvius Save Forge:** sinzero311.
 - Final Fantasy Brave Exvius game art and data: © SQUARE ENIX.
 - Steamboat Mickey and Pete (1928) and Popeye are used in their original designs, which are in the public domain in the US.
 - Logo lettering: the Cinzel font (SIL Open Font License, included in `mod/icon/`).
