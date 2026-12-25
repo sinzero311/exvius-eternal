@@ -35,6 +35,8 @@
   <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis and Butt-Head against Steamboat Pete, then Beavis Brave Shifts into the Great Cornholio" width="560">
 </p>
 
+> **Merry Christmas, everyone!** Sorry for any confusion from all the quick updates yesterday. I've cleaned up the Releases page so only the latest version is listed, and going forward I'll bundle changes into bigger, less frequent updates so you aren't constantly re-downloading. **You only ever need the 2 files above** (everything from earlier versions is already included).
+
 > **Everyone should update to Exvius.Eternal.v1.0.1.apk (v1.0.1).**
 >
 > **Already installed v1.0 of the APK?** This is ONLY an update (~41 MB APK + ~286 MB Vision Pack), NOT the full multi-GB base game download again. Install **Exvius.Eternal.v1.0.1.apk** right over v1.0 (your save stays intact) and load **Expanded.Christmas.Vision.Pack.v1.5.3.zip** under **Extras**. Do NOT unzip the pack.
