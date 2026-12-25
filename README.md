@@ -37,11 +37,8 @@
 
 > **Merry Christmas, everyone!** Sorry for any confusion from all the quick updates yesterday. I've cleaned up the Releases page so only the latest version is listed, and going forward I'll bundle changes into bigger, less frequent updates so you aren't constantly re-downloading. **You only ever need the 2 files above** (everything from earlier versions is already included).
 
-> **Everyone should update to Exvius.Eternal.v1.0.1.apk (v1.0.1).**
->
-> **Already installed v1.0 of the APK?** This is ONLY an update (~41 MB APK + ~286 MB Vision Pack), NOT the full multi-GB base game download again. Install **Exvius.Eternal.v1.0.1.apk** right over v1.0 (your save stays intact) and load **Expanded.Christmas.Vision.Pack.v1.5.3.zip** under **Extras**. Do NOT unzip the pack.
->
-> If you already installed **Exvius.Eternal.v1.0.1.apk** from v1.5.2, you do not need to install the APK again. Just load the v1.5.3 Vision Pack under Extras.
+- **Brand new to Exvius Eternal?** Download both files above, install **Exvius.Eternal.v1.0.1.apk**, let the game finish its one-time ~25 GB data download on Wi-Fi, then load **Expanded.Christmas.Vision.Pack.v1.5.3.zip** under **Extras** (do NOT unzip).
+- **Already have Exvius Eternal installed?** You do **NOT** have to re-download the huge 25 GB base game! Just install **Exvius.Eternal.v1.0.1.apk** right over your current app (your save stays intact), then load **Expanded.Christmas.Vision.Pack.v1.5.3.zip** under **Extras** (do NOT unzip).
 
 > **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
 
@@ -143,7 +140,7 @@ And a massive thank-you to **Grok Bots** for helping build, debug, test, and bri
 
 ## A note from me
 
-After creating https://visions-of-lapis.pages.dev/  A FULL FF Resonance Guide, Walkthrough, Bestiary, Quiz etc. After using a single Grok Bot, at the Super Grok Subscription level., and working WITH one for 50 to 70 hours to make and maintain that entire site (offline and apk versions too) I ran across Elvlin's Exvius Offline. With all the ideas I have for Exvius Eternal I've ran straight through usage to the Ultra sub level 😆 I'm now up to 4 Grok Bots working around the clock pretty much. I have Ehlers Danlos Syndrome along with several other chronic health conditions, so I like to work on this on days I can😁
+I'm just one person doing this as a passion project, and I only started building Exvius Eternal on December 15, 2026 (less than two weeks ago!). After creating https://visions-of-lapis.pages.dev/  A FULL FF Resonance Guide, Walkthrough, Bestiary, Quiz etc. After using a single Grok Bot, at the Super Grok Subscription level., and working WITH one for 50 to 70 hours to make and maintain that entire site (offline and apk versions too) I ran across Elvlin's Exvius Offline. With all the ideas I have for Exvius Eternal I've ran straight through usage to the Ultra sub level 😆 I'm now up to 4 Grok Bots working around the clock pretty much. I have Ehlers Danlos Syndrome along with several other chronic health conditions, so I like to work on this on days I can😁
 
 The new units come from a simple wish: I LOVED 80s and 90s Saturday morning cartoons, and I miss characters like Voltron, Thundercats, GI Joe and so on.
 
