@@ -63,64 +63,12 @@
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
 ### What's New in v1.5.3
 
-- **4 Transformers Brave Shifts (tested live on Android):** Optimus Prime (Robot Physical Tank <-> 1986 Battle Rig Magic Tank), Beast Wars Megatron (Robot <-> T-Rex), G1 Megatron (Robot <-> Tank), and Starscream (Robot <-> F-15 Jet), with matching custom Robot + Alt sprites.
-- **16 upgraded character & boss pixel sprites** + **11 brand-new custom event banners** across the Vortex.
-- **Tuned Summon Pull Rates:** 20% featured NV, 3% off-banner NV, and 100% guaranteed featured unit on slot 11 (plus 0.5% Ultra-Rare Masked Sinzero on the showcase banner).
-- **Major QA & Polish Pass:** fixed duplicate Santa Claus unit IDs, added missing NV->NV+ awakenings across 38 units, fixed text keys, rewrote all 105 generic skill descriptions, and updated all Sinzero art to Masked Sinzero.
-- The **Open the creator** button under Extras (Vision Creation Station) is still in development. Use **Install a pack** next to it.
-- The app itself is unchanged from v1.0.1.
-
-### What's New in v1.5.2
-
-- **APK v1.0.1 - Extras button fix:** the Extras button no longer disappears on the first touch of the screen. It stays visible until you tap the small **X** button beside it, or **Hide Extras (until restart)** inside the Extras menu. Installs directly over v1.0 without losing your save.
-- **Vision Pack v1.5.1:** unchanged from v1.5.1.
-
-### What's New in v1.5.1
-
-- **Clean custom unit sprites:** removed the colored aura outlines and baked-in glow halos across 578 custom unit sprite sheets, icons and illustrations (battle sprites and 7-star/NV+ unit pictures).
-- **Rulon Warlord Assault description fixed:** now properly references Emperor Krulos, the Rulons and the Dino-Riders / Valorian resistance instead of Exosquad.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.5
-
-- **Split crossover fights combined into bigger events:** 39 Vortex events became 28. Looney Tunes: ACME Rift Takedown, Steamboat Showdown: Riverboat Gauntlet, TMNT: Shredder's Technodrome Siege, Decepticon Assault: Soundwave to Megatron, Siege of Castle Grayskull and Fraggle Rock: Decree of the Gorgs now hold every stage and reward from the events they absorbed. Rulon Warlord Assault is correctly tagged as Dino-Riders.
-- **11 event banners upgraded** to bold, full-color painted art, including the merged events, both Steamboat Pete tiles, Rita's Revenge, Shadow of Aku and Katz's Castle Trap.
-- **Enemy backup waves added** to Neosapien Uprising, Serpent & Skull Raid, Mayhem Heist, Shadow of Aku and Voltron Lion Trials.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.4
-
-- **All remaining 103 custom Vision Cards upgraded:** full cinematic artwork with the gold Vision Card frame and matching item icons. Every custom Vision Card in the pack is now upgraded; Masked Sinzero, Star of Bethlehem and Aegis of the White Knight keep their own art, unchanged.
-- **32 Part 3C retro crossover events upgraded with Gemini Balanced fight rules:** custom boss stats, elemental rules, HP thresholds and turn rotations across 128 stages, with 1,039 new boss skills. Sinzero stays untouched at the top.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.3
-
-- **Home-screen Vision Card size fix:** custom Vision Cards on the Home screen are now drawn at the normal card size.
-- **144 individualized Vision Card stats & passives:** every custom Vision Card has its own stat line and role-matched passives.
-- **38 upgraded cinematic Vision Card artworks:** Paddlewheel Captain and 37 cards that had flat navy backgrounds now have full cinematic art with the gold Vision Card frame.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.2
-
-- **Balanced big fights:** new boss stats, resistances, named skills and threshold or turn-based AI for Rita's Revenge, Snake Mountain, Technodrome Lab, the third crossover strike event, Siege of Castle Grayskull and Clash of Wills. Sinzero is unchanged and is still the hardest fight.
-- **Story arcs:** scripts for all six events are written into the pack. The app does not show them in game yet.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.1.1
-
-- **Darkwing Duck, Gizmoduck & Launchpad McQuack** are now playable NV / NV+ units, with their own **Darkwing Duck – St. Canard Heroes** featured summon banner.
-- **Battle sprite size pass:** oversized heroes scaled to 75% and the Mousers to 50%.
-- **Refreshed banners:** new wave event tiles (Rita's Revenge, Snake Mountain Assault, Technodrome Lab, a third crossover strike event) and a new Beavis & Butt-Head / The Great Cornholio summon banner.
-- **Beavis Brave Shift** into **The Great Cornholio** is included.
-- The app itself is unchanged from v1.0.
-
-### What's New in v1.0
-
-- **Offline Android FFBE client** with a built-in local server, a **1x / 2x / 3x** battle speed button, a clean **Extras** menu on the title screen, and **all Whale Mode toggles safely OFF by default**. Turn on only what you want!
-- **Holiday Mailbox gifts for everyone:** **Santa Claus** + the **Star of Bethlehem** Nativity Vision Card (endgame Lv.10 stats).
-- **PS5 DualSense Bluetooth controller support** in battle: **L2 / L1 / Square** send the left party slots, **R2 / R1 / Triangle** send the right party slots, calibrated for modern tall Android screens.
-- **Optional Expanded Christmas Vision Pack:** 80s Saturday Morning / retro crossover units, **Classic Pulls** banners under **Collab**, 4 custom Vortex wave events (**Rita's Revenge**, **Snake Mountain Assault**, **Technodrome Lab**, **a third crossover strike event**), **Siege of Castle Grayskull**, and the **Final Battle** against **Sinzero the Not So Benevolent**, with **10× boosted stage challenge Lapis rewards!**
+- **Manual Transformers Brave Shifts:** Optimus Prime (Robot <-> 1986 Battle Rig), Beast Wars Megatron (T-Rex), G1 Megatron (Tank), and Starscream (F-15 Jet).
+- **Art & Event Overhaul:** 16 upgraded pixel sprites, 11 new painted event banners, all 144 custom Vision Cards upgraded, and 28 merged Vortex crossover events.
+- **Tuned Summon Rates:** 20% featured NV, 100% guaranteed featured unit on slot 11, and 0.5% Ultra-Rare Masked Sinzero.
+- **Built-in Quality of Life:** PS5 DualSense Bluetooth controller support, 1x/2x/3x battle speed, clean Extras menu (APK `v1.0.1`), and all Whale toggles OFF by default.
+- **Big QA Polish:** Fixed unit IDs, added 38 missing NV+ awakenings, and rewrote skill descriptions.
+- **Note:** The **Open the creator** button under Extras is still in development (use **Install a pack** next to it).
 
 ### What's Coming Next
 
