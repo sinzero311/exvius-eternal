@@ -9,37 +9,41 @@
   Built on <a href="https://github.com/Elvlin/exvius-offline">Elvlin's Exvius Offline</a>.
 </p>
 
-<h2 align="center">⬇️ Download Exvius Eternal v1.5.2 (Only 2 Files Needed) ⬇️</h2>
+<h2 align="center">⬇️ Download Exvius Eternal v1.5.3 (Only 2 Files Needed) ⬇️</h2>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.2/Exvius.Eternal.v1.0.1.apk"><img src="https://img.shields.io/badge/1.%20THE%20GAME%20(APK)-Download%20Exvius%20Eternal%20v1.0.1.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="1. The Game (APK): Download Exvius Eternal v1.0.1.apk" height="64"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.3/Exvius.Eternal.v1.0.1.apk"><img src="https://img.shields.io/badge/1.%20THE%20GAME%20(APK)-Download%20Exvius%20Eternal%20v1.0.1.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="1. The Game (APK): Download Exvius Eternal v1.0.1.apk" height="64"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.2/Exvius.Eternal.v1.0.1.apk">1. Download the Game — Exvius Eternal v1.0.1.apk</a></b> (~41 MB, required for everyone)
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.3/Exvius.Eternal.v1.0.1.apk">1. Download the Game — Exvius Eternal v1.0.1.apk</a></b> (~41 MB, required for everyone)
 </p>
 
 <p align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.2/Expanded.Christmas.Vision.Pack.v1.5.1.zip"><img src="https://img.shields.io/badge/2.%20THE%20VISION%20PACK%20(ZIP)-Download%20Expanded%20Christmas%20Vision%20Pack.zip%20(v1.5.1)-8250df?style=for-the-badge&logo=github&logoColor=white" alt="2. The Vision Pack (ZIP): Download Expanded.Christmas.Vision.Pack.v1.5.1.zip (v1.5.1)" height="64"></a>
+  <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.3/Expanded.Christmas.Vision.Pack.v1.5.3.zip"><img src="https://img.shields.io/badge/2.%20THE%20VISION%20PACK%20(ZIP)-Download%20Expanded%20Christmas%20Vision%20Pack.zip%20(v1.5.3)-8250df?style=for-the-badge&logo=github&logoColor=white" alt="2. The Vision Pack (ZIP): Download Expanded.Christmas.Vision.Pack.v1.5.3.zip (v1.5.3)" height="64"></a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.2/Expanded.Christmas.Vision.Pack.v1.5.1.zip">2. Download the Vision Pack — Expanded.Christmas.Vision.Pack.v1.5.1.zip (v1.5.1)</a></b> (~275 MB, optional add-on — do NOT unzip)
+  <b>👉 <a href="https://github.com/sinzero311/exvius-eternal/releases/download/v1.5.3/Expanded.Christmas.Vision.Pack.v1.5.3.zip">2. Download the Vision Pack — Expanded.Christmas.Vision.Pack.v1.5.3.zip (v1.5.3)</a></b> (~286 MB, optional add-on — do NOT unzip)
 </p>
 
 <p align="center">
-  <b>Current version: v1.5.2.</b> Standalone pack — brand-new players and anyone on v1.0–v1.5.1 can jump straight to v1.5.2. See all releases on the <a href="https://github.com/sinzero311/exvius-eternal/releases/tag/v1.5.2">v1.5.2 Release page</a>, or read <a href="#start-here-install-everything-in-3-parts">Start Here</a> for step-by-step screenshots.
+  <b>Current version: v1.5.3.</b> Standalone pack — brand-new players and anyone on v1.0–v1.5.2 can jump straight to v1.5.3. See all releases on the <a href="https://github.com/sinzero311/exvius-eternal/releases/tag/v1.5.3">v1.5.3 Release page</a>, or read <a href="#start-here-install-everything-in-3-parts">Start Here</a> for step-by-step screenshots.
 </p>
 
 <p align="center">
   <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis and Butt-Head against Steamboat Pete, then Beavis Brave Shifts into the Great Cornholio" width="560">
 </p>
 
-> **Already on v1.0?** Just download **Exvius.Eternal.v1.0.1.apk** and install it on top. It says **Update** and your save stays. If you already imported **Expanded.Christmas.Vision.Pack.v1.5.1.zip**, you do not need to import the pack again.
+> **Everyone should update to Exvius.Eternal.v1.0.1.apk (v1.0.1).**
+>
+> **Already installed v1.0 of the APK?** This is ONLY an update (~41 MB APK + ~286 MB Vision Pack), NOT the full multi-GB base game download again. Install **Exvius.Eternal.v1.0.1.apk** right over v1.0 (your save stays intact) and load **Expanded.Christmas.Vision.Pack.v1.5.3.zip** under **Extras**. Do NOT unzip the pack.
+>
+> If you already installed **Exvius.Eternal.v1.0.1.apk** from v1.5.2, you do not need to install the APK again. Just load the v1.5.3 Vision Pack under Extras.
 
 > **About the optional pack:** this is an optional, fan-made custom content pack. The base app works great on its own! If you'd like the extra crossover units, banners and events, install it for fun, at your own risk. It's a hobby project, so no responsibility if anything goes sideways. 😄
 
-> **GitHub shows spaces in file names as dots.** On the release page the files look like **Exvius.Eternal.v1.0.1.apk** and **Expanded.Christmas.Vision.Pack.v1.5.1.zip**. They are exactly the same files.
+> **GitHub shows spaces in file names as dots.** On the release page the files look like **Exvius.Eternal.v1.0.1.apk** and **Expanded.Christmas.Vision.Pack.v1.5.3.zip**. They are exactly the same files.
 
 ### Quick install (plain and simple)
 
@@ -53,11 +57,20 @@
 
 **Step 2: Add the optional pack (only if you downloaded it)**
 
-1. Make sure **Expanded.Christmas.Vision.Pack.v1.5.1.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
-2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded.Christmas.Vision.Pack.v1.5.1.zip**. *(Note: the **Open the creator** button next to it is still in development — you only need **Install a pack**.)*
+1. Make sure **Expanded.Christmas.Vision.Pack.v1.5.3.zip** is in your **Downloads** folder. **Do NOT unzip it.** The game opens the .zip itself.
+2. Open Exvius Eternal and stay on the **title screen**. Tap **Extras** (top right), scroll down to **VISION CREATION STATION**, tap **Install a pack**, then tap **Choose the pack file**, and pick **Expanded.Christmas.Vision.Pack.v1.5.3.zip**. *(Note: the **Open the creator** button next to it is still in development — you only need **Install a pack**.)*
 3. Wait for **Pack installed** (about 1 to 2 minutes), tap **Close the game now**, then open Exvius Eternal again. Done!
 
 Full step-by-step guide with pictures: [Start Here](#start-here-install-everything-in-3-parts).
+### What's New in v1.5.3
+
+- **4 Transformers Brave Shifts (tested live on Android):** Optimus Prime (Robot Physical Tank <-> 1986 Battle Rig Magic Tank), Beast Wars Megatron (Robot <-> T-Rex), G1 Megatron (Robot <-> Tank), and Starscream (Robot <-> F-15 Jet), with matching custom Robot + Alt sprites.
+- **16 upgraded character & boss pixel sprites** + **11 brand-new custom event banners** across the Vortex.
+- **Tuned Summon Pull Rates:** 20% featured NV, 3% off-banner NV, and 100% guaranteed featured unit on slot 11 (plus 0.5% Ultra-Rare Masked Sinzero on the showcase banner).
+- **Major QA & Polish Pass:** fixed duplicate Santa Claus unit IDs, added missing NV->NV+ awakenings across 38 units, fixed text keys, rewrote all 105 generic skill descriptions, and updated all Sinzero art to Masked Sinzero.
+- The **Open the creator** button under Extras (Vision Creation Station) is still in development. Use **Install a pack** next to it.
+- The app itself is unchanged from v1.0.1.
+
 ### What's New in v1.5.2
 
 - **APK v1.0.1 - Extras button fix:** the Extras button no longer disappears on the first touch of the screen. It stays visible until you tap the small **X** button beside it, or **Hide Extras (until restart)** inside the Extras menu. Installs directly over v1.0 without losing your save.
