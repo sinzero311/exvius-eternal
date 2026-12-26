@@ -35,7 +35,7 @@ The **Open the creator** button in Extras is still in development, so you can le
 ## What's in it
 
 <p align="center">
-  <img src="docs/images/29-beavis-and-butt-head-brave-shift-into-great-cornholio.gif" alt="Beavis Brave Shifts into the Great Cornholio" width="480">
+  <img src="docs/images/39-brave-shift-showcase-beavis-and-transformers.gif" alt="Beavis Brave Shifts into the Great Cornholio, with Voltron and more Brave Shifts" width="480">
 </p>
 
 - Over 100 custom units with their own summon banners and Vision Cards.
