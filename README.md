@@ -11,6 +11,10 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
+## Coming Next Version
+
+![84 Transformers Movie / The Hate Plague](Assets/Events/hate_plague_coming_next.png)
+
 ## Before you start
 
 - Android 7.0 or newer on a 64-bit ARM device (most phones from the last several years).
