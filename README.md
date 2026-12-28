@@ -13,7 +13,7 @@ Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eter
 
 ## Coming Next Version
 
-![84 Transformers Movie / The Hate Plague](Assets/Events/hate_plague_coming_next.png)
+![Transformers G1: The Hate Plague](Assets/Events/hate_plague_coming_next.png)
 
 ## Before you start
 
