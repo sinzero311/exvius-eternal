@@ -5,10 +5,10 @@
 A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banners and boss fights. Built on [Elvlin's Exvius Offline](https://github.com/Elvlin/exvius-offline).
 
 <div align="center">
-  <a href="https://github.com/sinzero311/exvius-eternal/raw/main/media/hate-plague-promo.mp4">
+  <a href="https://cdn.jsdelivr.net/gh/sinzero311/exvius-eternal@e99f8d0614e8774cf93cd682ab2536fec026dd75/media/hate-plague-promo.mp4">
     <img src="media/hate-plague-poster.png" alt="Watch: Exvius Eternal v1.5.5 - The Hate Plague Promo" width="100%">
   </a>
-  <p><a href="https://github.com/sinzero311/exvius-eternal/raw/main/media/hate-plague-promo.mp4"><strong>Watch The Hate Plague promo</strong></a></p>
+  <p><a href="https://cdn.jsdelivr.net/gh/sinzero311/exvius-eternal@e99f8d0614e8774cf93cd682ab2536fec026dd75/media/hate-plague-promo.mp4"><strong>Watch The Hate Plague promo</strong></a> | <a href="https://github.com/sinzero311/exvius-eternal/raw/main/media/hate-plague-promo.mp4">Download video</a></p>
 </div>
 
 ## Download
