@@ -82,6 +82,10 @@ Updates come in bigger, less frequent releases so you don't have to keep updatin
 
 The app changes are in `mod/`, the pack tools in `vision-packs/`, and extra art and notes in `Assets/` and `docs/`. No signing keys are included, so an APK you build yourself can't update this one.
 
+## Coming Soon: Exvius Eternal Studio
+
+A unified web and Android companion studio where you can build your own custom NV/NV+ units (with Brave Shifts, custom sprites, and Vision Cards), forge custom weapons, armor, and TMRs/STMRs with real custom icons, edit your save, and export ready-to-play Vision Packs straight into Exvius Eternal with zero coding or manual file editing.
+
 ## Support
 
 Totally optional, and there are no donation links in the game.
