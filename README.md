@@ -6,8 +6,8 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 
 ## Download
 
-1. **The game:** [Exvius.Eternal.v1.0.1.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v1.0.1.apk) (about 41 MB)
-2. **The Vision Pack:** [Vision.Pack.v1.5.4.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.5.4.zip) (about 290 MB, do not unzip)
+1. **The game:** [Exvius.Eternal.v1.0.2.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v1.0.2.apk) (about 47 MB)
+2. **The Vision Pack:** [Vision.Pack.v1.5.5.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.5.5.zip) (about 311 MB, do not unzip)
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
@@ -24,15 +24,15 @@ Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eter
 ## Install
 
 1. Download the two files on your phone. If your browser warns you about the file, choose **Download anyway**.
-2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v1.0.1.apk`.
+2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v1.0.2.apk`.
 3. If Android blocks it, tap **Settings**, turn on **Allow from this source**, go back, and tap **Install**.
 4. If Play Protect warns you, tap **More details**, then **Install anyway**.
 5. Open the game and let the first download finish.
 6. On the title screen, tap **Extras**, then **Import Vision Pack** (**Install a pack**, under Vision Creation Station).
-7. Tap **Choose the pack file** and pick `Vision.Pack.v1.5.4.zip`.
+7. Tap **Choose the pack file** and pick `Vision.Pack.v1.5.5.zip`.
 8. Wait for **Pack installed**, tap **Close the game now**, then open the game again.
 
-Already on v1.0.1? Skip the APK and just import the new pack. It includes everything from earlier packs.
+Already on v1.0.1 or older? Install v1.0.2 over your current version before importing the new pack. Already on v1.0.2? Just import the new pack. It includes everything from earlier packs.
 
 The **Open the creator** button in Extras is still in development, so you can leave it alone for now.
 
