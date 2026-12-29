@@ -93,3 +93,7 @@ Totally optional, and there are no donation links in the game.
 Huge thanks to [Elvlin](https://github.com/Elvlin) for [Exvius Offline](https://github.com/Elvlin/exvius-offline), the base this is built on. Logo lettering uses the Cinzel font (SIL Open Font License).
 
 Exvius Eternal is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Square Enix or gumi. Final Fantasy Brave Exvius and its art belong to Square Enix and gumi. Other characters belong to their respective owners.
+
+## Two Weeks In (Dec 15 - Dec 28, 2026)
+
+On Dec 28, I asked my Lead Grok Bot how much we had actually built with AI's help since starting two weeks earlier. Counting the Android fork, 100+ custom NV/NV+ units and events, and the companion tools, it stacked up to roughly **450 to 630 hours** of traditional studio work: about **a 3-person indie game studio working full-time for a month**, or **one solo dev for 3 to 4 months straight**, all done in 14 days from home.
