@@ -14,11 +14,20 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 ## Download
 
 1. **The game:** [Exvius.Eternal.v1.0.3.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v1.0.3.apk) (about 47 MB)
-2. **The Vision Pack:** [Vision.Pack.v1.6.0.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.6.0.zip) (about 321 MB, do not unzip)
+2. **The Vision Pack:** [Vision.Pack.v1.6.1.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.6.1.zip) (about 321 MB, do not unzip)
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
-## New in APK v1.0.3 and Vision Pack v1.6.0
+## New in Vision Pack v1.6.1
+
+- Sinzero's sword and shield passives now only work on Sinzero.
+- All 140 placeholder materia now give real passives that fit each unit's role.
+- Lowered some extreme innate elemental resistances.
+- Fixed a typo in one of Questar's skills, updated Fisto and Ram Man's skill icons, and cleaned up some text.
+
+Already on APK v1.0.3? No need to reinstall the app. Just import the new Vision Pack.
+
+## Added in APK v1.0.3 and Vision Pack v1.6.0
 
 - **Party Cap Inspector:** open it under Extras to see each party member's live stat caps, killers, LB damage, chain cap, and active buffs and gear.
 - **The Hate Plague:** play the crossover event and collect its units.
@@ -39,7 +48,7 @@ Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eter
 4. If Play Protect warns you, tap **More details**, then **Install anyway**.
 5. Open the game and let the first download finish.
 6. On the title screen, tap **Extras**, then **Import Vision Pack** (**Install a pack**, under Vision Creation Station).
-7. Tap **Choose the pack file** and pick `Vision.Pack.v1.6.0.zip`.
+7. Tap **Choose the pack file** and pick `Vision.Pack.v1.6.1.zip`.
 8. Wait for **Pack installed**, tap **Close the game now**, then open the game again.
 
 Already playing an older version? Install v1.0.3 over your current version (your save stays intact), then import the new pack. It includes everything from earlier packs.
