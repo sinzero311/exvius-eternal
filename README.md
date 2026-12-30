@@ -18,6 +18,8 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
+[![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sinzero311)
+
 ## New in Vision Pack v1.6.1
 
 - Sinzero's sword and shield passives now only work on Sinzero.
@@ -109,7 +111,7 @@ A unified web and Android companion studio where you can build your own custom N
 
 Totally optional, and there are no donation links in the game.
 
-[🐥 Feed the Chocobo](https://ko-fi.com/sinzero311)
+[🐥 Feed a Chocobo](https://ko-fi.com/sinzero311)
 
 ## Credits
 
