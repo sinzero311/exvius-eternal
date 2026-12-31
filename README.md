@@ -4,6 +4,10 @@
 
 A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banners and boss fights. Built on [Elvlin's Exvius Offline](https://github.com/Elvlin/exvius-offline).
 
+> ### 🎮 Play wirelessly with your PS5 DualSense!
+>
+> **Bluetooth PS5 DualSense controller support is built into Exvius Eternal.** Pair your DualSense with your Android phone and use the controller buttons to send your units into action in battle. This is one of my favorite things I've added!
+
 <div align="center">
   <a href="https://cdn.jsdelivr.net/gh/sinzero311/exvius-eternal@e99f8d0614e8774cf93cd682ab2536fec026dd75/media/hate-plague-promo.mp4">
     <img src="media/hate-plague-poster.png" alt="Watch: Exvius Eternal v1.5.5 - The Hate Plague Promo" width="100%">
@@ -80,7 +84,7 @@ The **Open the creator** button in Extras is still in development, so you can le
 - Over 100 custom units with their own summon banners and Vision Cards.
 - Brave Shifts, including G1 Bumblebee and Goldbug, Optimus Prime, Starscream and the two Megatrons.
 - Extremely difficult Vortex boss fights, including the new MOTU Wave 2 events.
-- PS5 DualSense controller support.
+- **Native Bluetooth PS5 DualSense controller support.**
 - 1x, 2x and 3x battle speed using the game's own fast-forward button.
 - Optional Whale toggles, all off by default on a fresh install.
 
