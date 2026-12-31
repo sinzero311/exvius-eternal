@@ -20,6 +20,12 @@ Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eter
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sinzero311)
 
+## Community
+
+**[Join the FF Exvius Eternal Discord](https://discord.gg/jvqKG4wX5Z)**
+
+Come hang out, get updates, report bugs, or share ideas for new units. I'd love to see what you're playing.
+
 ## New in Vision Pack v1.6.2 and APK v3.0.4
 
 - All 20 Transformers now have their own TMR and STMR equipment or materia, with custom icons.
