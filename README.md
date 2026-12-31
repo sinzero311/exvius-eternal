@@ -13,21 +13,29 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 
 ## Download
 
-1. **The game:** [Exvius.Eternal.v1.0.3.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v1.0.3.apk) (about 47 MB)
-2. **The Vision Pack:** [Vision.Pack.v1.6.1.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.6.1.zip) (about 321 MB, do not unzip)
+1. **The game:** [Exvius.Eternal.v3.0.4.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v3.0.4.apk) (about 49 MB)
+2. **The Vision Pack:** [Vision.Pack.v1.6.2.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.6.2.zip) (about 204 MB, do not unzip)
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sinzero311)
 
-## New in Vision Pack v1.6.1
+## New in Vision Pack v1.6.2 and APK v3.0.4
+
+- All 20 Transformers now have their own TMR and STMR equipment or materia, with custom icons.
+- Added Clash of Wills: Hate-Plagued Metroplex, at the top of Nemeses -> Challenges and Exvius Eternal Fights. It has two exclusive Clash trophies: "I Beat Lv. 99 for This?" and The Matrix of Leadership.
+- Fixed 77 multi-cast abilities and checked the stats on all 359 units.
+- The Vision Pack is now about 204 MB, down from about 335 MB, with nothing removed.
+- Fixed some sprites and abilities for Sinzero, White Knight, and the Transformers.
+
+Install APK v3.0.4 over your current version, then import the new Vision Pack.
+
+## Added in Vision Pack v1.6.1
 
 - Sinzero's sword and shield passives now only work on Sinzero.
 - All 140 placeholder materia now give real passives that fit each unit's role.
 - Lowered some extreme innate elemental resistances.
 - Fixed a typo in one of Questar's skills, updated Fisto and Ram Man's skill icons, and cleaned up some text.
-
-Already on APK v1.0.3? No need to reinstall the app. Just import the new Vision Pack.
 
 ## Added in APK v1.0.3 and Vision Pack v1.6.0
 
@@ -45,15 +53,15 @@ Already on APK v1.0.3? No need to reinstall the app. Just import the new Vision 
 ## Install
 
 1. Download the two files on your phone. If your browser warns you about the file, choose **Download anyway**.
-2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v1.0.3.apk`.
+2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v3.0.4.apk`.
 3. If Android blocks it, tap **Settings**, turn on **Allow from this source**, go back, and tap **Install**.
 4. If Play Protect warns you, tap **More details**, then **Install anyway**.
 5. Open the game and let the first download finish.
 6. On the title screen, tap **Extras**, then **Import Vision Pack** (**Install a pack**, under Vision Creation Station).
-7. Tap **Choose the pack file** and pick `Vision.Pack.v1.6.1.zip`.
+7. Tap **Choose the pack file** and pick `Vision.Pack.v1.6.2.zip`.
 8. Wait for **Pack installed**, tap **Close the game now**, then open the game again.
 
-Already playing an older version? Install v1.0.3 over your current version (your save stays intact), then import the new pack. It includes everything from earlier packs.
+Already playing an older version? Install v3.0.4 over your current version (your save stays intact), then import the new pack. It includes everything from earlier packs.
 
 The **Open the creator** button in Extras is still in development, so you can leave it alone for now.
 
