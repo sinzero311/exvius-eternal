@@ -21,8 +21,10 @@ A fan-made, offline Final Fantasy Brave Exvius for Android with new units, banne
 
 ## Download
 
-1. **The game:** [Exvius.Eternal.v3.0.4.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v3.0.4.apk) (about 49 MB)
-2. **The Vision Pack:** [Vision.Pack.v1.6.2.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.6.2.zip) (about 204 MB, do not unzip)
+1. **The game:** [Exvius.Eternal.v3.0.5.apk](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Exvius.Eternal.v3.0.5.apk) (about 42 MB)
+2. **The Vision Pack:** [Vision.Pack.v1.7.0.zip](https://github.com/sinzero311/exvius-eternal/releases/latest/download/Vision.Pack.v1.7.0.zip) (about 363 MB, do not unzip)
+
+Already on APK v3.0.4? Vision Pack v1.7.0 works straight on v3.0.4. **APK v3.0.5 is an optional update** with interface improvements. You can also get [APK v3.0.4 from the previous release](https://github.com/sinzero311/exvius-eternal/releases/download/v1.6.2/Exvius.Eternal.v3.0.4.apk).
 
 Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eternal/releases/latest). The pack is optional, but it's where the custom stuff lives.
 
@@ -34,7 +36,22 @@ Or grab them from the [Latest Release](https://github.com/sinzero311/exvius-eter
 
 Come hang out, get updates, report bugs, or share ideas for new units. I'd love to see what you're playing.
 
-## New in Vision Pack v1.6.2 and APK v3.0.4
+## New in Vision Pack v1.7.0: Shellshocked
+
+- **33 new TMNT NV+ units across 55 forms**, with full end-game kits: 14 distinct active moves per form, real FFBE chaining families, 18 individually named passives, distinct Brave Shift kits, and real Magic spells.
+- **5 custom TMNT battle backgrounds** and **6 TMNT Vortex events, raids, and Clash of Wills fights**.
+- **382 custom equipment icons**, with padding so they fit inside the item slots.
+- Custom Featured Group Summons are now under **Limited Time**. Actual Raid Summons stay under **Raid Summon**.
+
+**Optional APK v3.0.5:** Boss Info hides outside battle, drag-to-trash, edge snapping that stays clear of the HUD with idle fading, color-coded elements and ailments, a sticky Apply now footer, and a cleaner Extras menu.
+
+### A note on difficulty
+
+Going forward, I'm rebalancing the difficulty to match what real DLC would do. That includes tuning the stats around the upcoming new **MYTHIC** tier, which sits above NV+. The one exception is the fight against **Sinzero**. That fight is supposed to be hard, and I'm keeping it that way on purpose.
+
+Import Vision Pack v1.7.0 without unzipping it, then close and reopen the game. Installing APK v3.0.5 over your current version is optional.
+
+## Added in Vision Pack v1.6.2 and APK v3.0.4
 
 - All 20 Transformers now have their own TMR and STMR equipment or materia, with custom icons.
 - Added Clash of Wills: Hate-Plagued Metroplex, at the top of Nemeses -> Challenges and Exvius Eternal Fights. It has two exclusive Clash trophies: "I Beat Lv. 99 for This?" and The Matrix of Leadership.
@@ -67,15 +84,15 @@ Install APK v3.0.4 over your current version, then import the new Vision Pack.
 ## Install
 
 1. Download the two files on your phone. If your browser warns you about the file, choose **Download anyway**.
-2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v3.0.4.apk`.
+2. Open **My Files** (or **Files**), go to **Downloads**, and tap `Exvius.Eternal.v3.0.5.apk`.
 3. If Android blocks it, tap **Settings**, turn on **Allow from this source**, go back, and tap **Install**.
 4. If Play Protect warns you, tap **More details**, then **Install anyway**.
 5. Open the game and let the first download finish.
 6. On the title screen, tap **Extras**, then **Import Vision Pack** (**Install a pack**, under Vision Creation Station).
-7. Tap **Choose the pack file** and pick `Vision.Pack.v1.6.2.zip`.
+7. Tap **Choose the pack file** and pick `Vision.Pack.v1.7.0.zip`.
 8. Wait for **Pack installed**, tap **Close the game now**, then open the game again.
 
-Already playing an older version? Install v3.0.4 over your current version (your save stays intact), then import the new pack. It includes everything from earlier packs.
+Already playing v3.0.4? Just import Vision Pack v1.7.0. If you're on an older version or want the optional interface improvements, install v3.0.5 over your current version (your save stays intact), then import the new pack. It includes everything from earlier packs.
 
 The **Open the creator** button in Extras is still in development, so you can leave it alone for now.
 
